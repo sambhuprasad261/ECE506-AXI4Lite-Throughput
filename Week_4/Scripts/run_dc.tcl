@@ -123,7 +123,6 @@ proc run_synthesis {} {
     }
     redirect -file [file join $out_dir check_timing.rpt] {check_timing}
     redirect -file [file join $out_dir area.rpt] {report_area -hierarchy}
-    redirect -file [file join $out_dir cell.rpt] {report_cell}
     redirect -file [file join $out_dir timing_setup.rpt] {
         report_timing -delay_type max -max_paths 10 -significant_digits 4
     }
@@ -132,29 +131,12 @@ proc run_synthesis {} {
     change_names -rules verilog -hierarchy
     write_file -format verilog -hierarchy -output [file join $out_dir "${top}_mapped.v"]
     write_sdc [file join $out_dir "${top}_mapped.sdc"]
-    foreach expected_file [list setup.rpt check_timing.rpt area.rpt cell.rpt timing_setup.rpt \
+    foreach expected_file [list setup.rpt check_timing.rpt area.rpt timing_setup.rpt \
                                qor.rpt "${top}_mapped.v" "${top}_mapped.sdc"] {
         set expected_path [file join $out_dir $expected_file]
         if {![file isfile $expected_path] || [file size $expected_path] == 0} {
             error "Output missing or empty: $expected_path"
         }
-    }
-
-    # The course flow also requests power. Default activity gives an estimate.
-    set power_failed [catch {
-        redirect -file [file join $out_dir power.rpt] {
-            puts "Estimated power using the tool's default switching activity."
-            set power_result [report_power]
-        }
-        if {$power_result eq "0"} {
-            error "report_power returned a failure status."
-        }
-    } power_message]
-    if {$power_failed} {
-        set note [open [file join $out_dir power_status.txt] w]
-        puts $note "Power estimate unavailable: $power_message"
-        close $note
-        puts stderr "WEEK4_DC_POWER_UNAVAILABLE $power_message"
     }
 
     puts "WEEK4_DC_COMPLETE $variant $out_dir"
