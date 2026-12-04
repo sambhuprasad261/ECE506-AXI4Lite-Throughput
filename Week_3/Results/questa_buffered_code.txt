@@ -1,0 +1,549 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /tb_week3/dut/g_buffered/impl/aw_fifo
+=== Design Unit: work.fifo2
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         9         9         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_week3/dut/g_buffered/impl/aw_fifo
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File RTL/fifo2.sv
+------------------------------------IF Branch------------------------------------
+    28                                      1432     Count coming in to IF
+    28              1                         18     
+    34              1                       1414     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    35                                      1414     Count coming in to IF
+    35              1                        664     
+                                             750     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    39                                      1414     Count coming in to IF
+    39              1                        661     
+                                             753     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    42                                      1414     Count coming in to CASE
+    43              1                        362     
+    44              1                        359     
+    45              1                        693     
+Branch totals: 3 hits of 3 branches = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      6         6         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /tb_week3/dut/g_buffered/impl/aw_fifo --
+
+  File RTL/fifo2.sv
+----------------Focused Expression View-----------------
+Line       21 Item    1  (count == 0)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       22 Item    1  (count == 2)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       24 Item    1  (push && ~full)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       25 Item    1  (pop && ~empty)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      16        16         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_week3/dut/g_buffered/impl/aw_fifo --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File RTL/fifo2.sv
+    21              1                        733     
+    22              1                        733     
+    23              1                        936     
+    24              1                        987     
+    25              1                       1325     
+    27              1                       1432     
+    29              1                         18     
+    30              1                         18     
+    31              1                         18     
+    32              1                         18     
+    33              1                         18     
+    36              1                        664     
+    37              1                        664     
+    40              1                        661     
+    43              1                        362     
+    44              1                        359     
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                         56        40        16    71.42%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /tb_week3/dut/g_buffered/impl/aw_fifo --
+
+                                              Node      1H->0L      0L->1H  "Coverage"
+                                              ---------------------------------------
+                                        in_data[0]           0           0        0.00 
+                                      in_data[5-7]           0           0        0.00 
+                                       out_data[0]           0           0        0.00 
+                                     out_data[5-7]           0           0        0.00 
+
+Total Node Count     =         28 
+Toggled Node Count   =         20 
+Untoggled Node Count =          8 
+
+Toggle Coverage      =      71.42% (40 of 56 bins)
+
+=================================================================================
+=== Instance: /tb_week3/dut/g_buffered/impl/w_fifo
+=== Design Unit: work.fifo2
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         9         9         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_week3/dut/g_buffered/impl/w_fifo
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File RTL/fifo2.sv
+------------------------------------IF Branch------------------------------------
+    28                                      1450     Count coming in to IF
+    28              1                         18     
+    34              1                       1432     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    35                                      1432     Count coming in to IF
+    35              1                        664     
+                                             768     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    39                                      1432     Count coming in to IF
+    39              1                        661     
+                                             771     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    42                                      1432     Count coming in to CASE
+    43              1                        348     
+    44              1                        345     
+    45              1                        739     
+Branch totals: 3 hits of 3 branches = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      6         6         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /tb_week3/dut/g_buffered/impl/w_fifo --
+
+  File RTL/fifo2.sv
+----------------Focused Expression View-----------------
+Line       21 Item    1  (count == 0)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       22 Item    1  (count == 2)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       24 Item    1  (push && ~full)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       25 Item    1  (pop && ~empty)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      16        16         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_week3/dut/g_buffered/impl/w_fifo --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File RTL/fifo2.sv
+    21              1                        705     
+    22              1                        705     
+    23              1                       1001     
+    24              1                        983     
+    25              1                       1311     
+    27              1                       1450     
+    29              1                         18     
+    30              1                         18     
+    31              1                         18     
+    32              1                         18     
+    33              1                         18     
+    36              1                        664     
+    37              1                        664     
+    40              1                        661     
+    43              1                        348     
+    44              1                        345     
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                        168       168         0   100.00%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /tb_week3/dut/g_buffered/impl/w_fifo --
+
+                                              Node      1H->0L      0L->1H  "Coverage"
+                                              ---------------------------------------
+
+Total Node Count     =         84 
+Toggled Node Count   =         84 
+Untoggled Node Count =          0 
+
+Toggle Coverage      =     100.00% (168 of 168 bins)
+
+=================================================================================
+=== Instance: /tb_week3/dut/g_buffered/impl/b_fifo
+=== Design Unit: work.fifo2
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         9         9         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_week3/dut/g_buffered/impl/b_fifo
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File RTL/fifo2.sv
+------------------------------------IF Branch------------------------------------
+    28                                      1341     Count coming in to IF
+    28              1                         18     
+    34              1                       1323     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    35                                      1323     Count coming in to IF
+    35              1                        661     
+                                             662     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    39                                      1323     Count coming in to IF
+    39              1                        658     
+                                             665     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    42                                      1323     Count coming in to CASE
+    43              1                        357     
+    44              1                        354     
+    45              1                        612     
+Branch totals: 3 hits of 3 branches = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      6         6         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /tb_week3/dut/g_buffered/impl/b_fifo --
+
+  File RTL/fifo2.sv
+----------------Focused Expression View-----------------
+Line       21 Item    1  (count == 0)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       22 Item    1  (count == 2)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       24 Item    1  (push && ~full)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       25 Item    1  (pop && ~empty)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      16        16         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_week3/dut/g_buffered/impl/b_fifo --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File RTL/fifo2.sv
+    21              1                        723     
+    22              1                        723     
+    23              1                        772     
+    24              1                       1027     
+    25              1                       1215     
+    27              1                       1341     
+    29              1                         18     
+    30              1                         18     
+    31              1                         18     
+    32              1                         18     
+    33              1                         18     
+    36              1                        661     
+    37              1                        661     
+    40              1                        658     
+    43              1                        357     
+    44              1                        354     
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                         32        28         4    87.50%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /tb_week3/dut/g_buffered/impl/b_fifo --
+
+                                              Node      1H->0L      0L->1H  "Coverage"
+                                              ---------------------------------------
+                                        in_data[0]           0           0        0.00 
+                                       out_data[0]           0           0        0.00 
+
+Total Node Count     =         16 
+Toggled Node Count   =         14 
+Untoggled Node Count =          2 
+
+Toggle Coverage      =      87.50% (28 of 32 bins)
+
+=================================================================================
+=== Instance: /tb_week3/dut/g_buffered/impl
+=== Design Unit: work.axi_lite_buffered
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        16        16         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_week3/dut/g_buffered/impl
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File RTL/axi_lite_buffered.sv
+------------------------------------IF Branch------------------------------------
+    49                                       709     Count coming in to IF
+    49              1                        574     
+    49              2                        135     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    73                                      2193     Count coming in to IF
+    73              1                         18     
+    78              1                       2175     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    79                                      2175     Count coming in to IF
+    79              1                        559     
+                                            1616     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    81                                      2236     Count coming in to IF
+    81              1                       1266     
+                                             970     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    86                                      2175     Count coming in to IF
+    86              1                        590     
+                                            1585     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    87                                      2175     Count coming in to IF
+    87              1                        591     
+                                            1584     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    89                                       591     Count coming in to IF
+    89              1                        423     
+    89              2                        168     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    91                                       591     Count coming in to IF
+    91              1                        423     
+    91              2                        168     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       6         6         0   100.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /tb_week3/dut/g_buffered/impl --
+
+  File RTL/axi_lite_buffered.sv
+----------------Focused Condition View-------------------
+Line       79 Item    1  (commit_write && mapped(next_addr))
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       86 Item    1  (rvalid && rready)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       87 Item    1  (arvalid && arready)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                     18        18         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /tb_week3/dut/g_buffered/impl --
+
+  File RTL/axi_lite_buffered.sv
+----------------Focused Expression View-----------------
+Line       42 Item    1  (aresetn && ~aw_full)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       43 Item    1  (aresetn && ~w_full)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       44 Item    1  (aresetn && ~b_empty)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       45 Item    1  (aresetn && ~rvalid)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       48 Item    1  (((aresetn && ~aw_empty) && ~w_empty) && ~b_full)
+Expression totals: 4 of 4 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       53 Item    1  (awvalid && awready)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       60 Item    1  (wvalid && wready)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       68 Item    1  (bvalid && bready)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      21        21         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_week3/dut/g_buffered/impl --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File RTL/axi_lite_buffered.sv
+    37              1                       2557     
+    42              1                        238     
+    43              1                        224     
+    44              1                        526     
+    45              1                       1210     
+    48              1                        929     
+    49              1                        714     
+    72              1                       2193     
+    74              1                         18     
+    74              2                         72     
+    74              3                         72     
+    75              1                         18     
+    76              1                         18     
+    77              1                         18     
+    80              1                        559     
+    80              2                       2236     
+    82              1                       1266     
+    86              1                        590     
+    88              1                        591     
+    89              1                        591     
+    91              1                        591     
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                        318       276        42    86.79%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /tb_week3/dut/g_buffered/impl --
+
+                                              Node      1H->0L      0L->1H  "Coverage"
+                                              ---------------------------------------
+                                         araddr[0]           0           0        0.00 
+                                       araddr[5-7]           0           0        0.00 
+                                       arprot[0-2]           0           0        0.00 
+                                         awaddr[0]           0           0        0.00 
+                                       awaddr[5-7]           0           0        0.00 
+                                       awprot[0-2]           0           0        0.00 
+                                          bresp[0]           0           0        0.00 
+                                      next_addr[0]           0           0        0.00 
+                                    next_addr[5-7]           0           0        0.00 
+                                     next_bresp[0]           0           0        0.00 
+                                          rresp[0]           0           0        0.00 
+
+Total Node Count     =        159 
+Toggled Node Count   =        138 
+Untoggled Node Count =         21 
+
+Toggle Coverage      =      86.79% (276 of 318 bins)
+
+
+Total Coverage By Instance (filtered view): 97.72%
+

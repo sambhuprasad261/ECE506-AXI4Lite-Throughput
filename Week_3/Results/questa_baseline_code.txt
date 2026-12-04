@@ -1,0 +1,243 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /tb_week3/dut/g_baseline/impl
+=== Design Unit: work.axi_lite_baseline
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        24        24         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_week3/dut/g_baseline/impl
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File RTL/axi_lite_baseline.sv
+------------------------------------IF Branch------------------------------------
+    45                                      3280     Count coming in to IF
+    45              1                         16     
+    57              1                       3264     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    58                                      3264     Count coming in to IF
+    58              1                        651     
+                                            2613     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    62                                      3264     Count coming in to IF
+    62              1                        651     
+                                            2613     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    67                                      3264     Count coming in to IF
+    67              1                        649     
+                                            2615     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    68                                      3264     Count coming in to IF
+    68              1                        650     
+                                            2614     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    72                                       650     Count coming in to IF
+    72              1                        551     
+    72              2                         99     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    73                                       650     Count coming in to IF
+    73              1                        551     
+                                              99     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    75                                      2204     Count coming in to IF
+    75              1                       1234     
+                                             970     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    81                                      3264     Count coming in to IF
+    81              1                        574     
+                                            2690     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    82                                      3264     Count coming in to IF
+    82              1                        575     
+                                            2689     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    84                                       575     Count coming in to IF
+    84              1                        407     
+    84              2                        168     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    86                                       575     Count coming in to IF
+    86              1                        407     
+    86              2                        168     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                      10        10         0   100.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /tb_week3/dut/g_baseline/impl --
+
+  File RTL/axi_lite_baseline.sv
+----------------Focused Condition View-------------------
+Line       58 Item    1  (awvalid && awready)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       62 Item    1  (wvalid && wready)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       67 Item    1  (bvalid && bready)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       81 Item    1  (rvalid && rready)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       82 Item    1  (arvalid && arready)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                     11        10         1    90.90%
+
+================================Expression Details================================
+
+Expression Coverage for instance /tb_week3/dut/g_baseline/impl --
+
+  File RTL/axi_lite_baseline.sv
+----------------Focused Expression View-----------------
+Line       39 Item    1  ((aresetn && ~aw_pending) && ~bvalid)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       40 Item    1  ((aresetn && ~w_pending) && ~bvalid)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       41 Item    1  (aresetn && ~rvalid)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       42 Item    1  ((aw_pending && w_pending) && ~bvalid)
+Expression totals: 2 of 3 input terms covered = 66.66%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+  aw_pending         Y
+   w_pending         Y
+      bvalid         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          5  aw_pending_0          -                             
+  Row   2:          5  aw_pending_1          (~bvalid && w_pending)        
+  Row   3:          4  w_pending_0           aw_pending                    
+  Row   4:          5  w_pending_1           (~bvalid && aw_pending)       
+  Row   5:          5  bvalid_0              (aw_pending && w_pending)     
+  Row   6:    ***0***  bvalid_1              (aw_pending && w_pending)     
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      36        36         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_week3/dut/g_baseline/impl --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File RTL/axi_lite_baseline.sv
+    36              1                       2450     
+    39              1                       1978     
+    40              1                       1978     
+    41              1                       1176     
+    42              1                       1999     
+    44              1                       3280     
+    46              1                         16     
+    46              2                         64     
+    46              3                         64     
+    47              1                         16     
+    48              1                         16     
+    49              1                         16     
+    50              1                         16     
+    51              1                         16     
+    52              1                         16     
+    53              1                         16     
+    54              1                         16     
+    55              1                         16     
+    56              1                         16     
+    59              1                        651     
+    60              1                        651     
+    63              1                        651     
+    64              1                        651     
+    65              1                        651     
+    67              1                        649     
+    69              1                        650     
+    70              1                        650     
+    71              1                        650     
+    72              1                        650     
+    74              1                        551     
+    74              2                       2204     
+    76              1                       1234     
+    81              1                        574     
+    83              1                        575     
+    84              1                        575     
+    86              1                        575     
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                        306       266        40    86.92%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /tb_week3/dut/g_baseline/impl --
+
+                                              Node      1H->0L      0L->1H  "Coverage"
+                                              ---------------------------------------
+                                         araddr[0]           0           0        0.00 
+                                       araddr[5-7]           0           0        0.00 
+                                       arprot[0-2]           0           0        0.00 
+                                         awaddr[0]           0           0        0.00 
+                                       awaddr[5-7]           0           0        0.00 
+                                       awprot[0-2]           0           0        0.00 
+                                          bresp[0]           0           0        0.00 
+                                          rresp[0]           0           0        0.00 
+                                     saved_addr[0]           0           0        0.00 
+                                   saved_addr[5-7]           0           0        0.00 
+
+Total Node Count     =        153 
+Toggled Node Count   =        133 
+Untoggled Node Count =         20 
+
+Toggle Coverage      =      86.92% (266 of 306 bins)
+
+
+Total Coverage By Instance (filtered view): 95.56%
+

@@ -1,0 +1,50 @@
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# WEEK3_DESIGN buffered TEST axi_week3_smoke
+# UVM_INFO @ 0: reporter [RNTST] Running test axi_week3_smoke...
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 180000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_3/Testbench/axi_lite_coverage.sv(96) @ 180000: uvm_test_top.env.coverage [FUNCTIONAL_COVERAGE] Write 30.99%  Read 58.33%  Events 20.00%
+# UVM_INFO /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_3/Testbench/axi_lite_coverage.sv(101) @ 180000: uvm_test_top.env.coverage [FUNCTIONAL_COVERAGE] Buffered queues 20.00%
+# UVM_INFO /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_3/Testbench/axi_lite_scoreboard.sv(248) @ 180000: uvm_test_top.env.scoreboard [SCOREBOARD] Checked B=1 R=5 resets=1
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :    7
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [FUNCTIONAL_COVERAGE]     2
+# [Questa UVM]     2
+# [RNTST]     1
+# [SCOREBOARD]     1
+# [TEST_DONE]     1
+# WEEK3_PASS
+# ** Note: $finish    : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_3/Testbench/tb_week3.sv(54)
+#    Time: 180 ns  Iteration: 62  Instance: /tb_week3
+# Break in Module tb_week3 at /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_3/Testbench/tb_week3.sv line 54
+# Stopped at /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_3/Testbench/tb_week3.sv line 54
+# if {$week3_batch_mode} {quit -f -code 0}
+# End time: 23:39:18 on Dec 03,2026, Elapsed time: 0:00:08
+# Errors: 0, Warnings: 0

@@ -1,0 +1,65 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /tb_week3/protocol_checks
+=== Design Unit: work.axi_lite_protocol_sva
+=================================================================================
+
+Assertion Coverage:
+    Assertions                       7         7         0   100.00%
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/tb_week3/protocol_checks/a_b_hold
+                     Assertions/axi_lite_protocol_sva.sv(42)
+                                                        0          4
+/tb_week3/protocol_checks/a_r_hold
+                     Assertions/axi_lite_protocol_sva.sv(46)
+                                                        0          4
+/tb_week3/protocol_checks/a_reset_ready
+                     Assertions/axi_lite_protocol_sva.sv(50)
+                                                        0          5
+/tb_week3/protocol_checks/a_reset_responses
+                     Assertions/axi_lite_protocol_sva.sv(54)
+                                                        0          5
+/tb_week3/protocol_checks/g_driver_checks/a_aw_hold
+                     Assertions/axi_lite_protocol_sva.sv(33)
+                                                        0          4
+/tb_week3/protocol_checks/g_driver_checks/a_w_hold
+                     Assertions/axi_lite_protocol_sva.sv(35)
+                                                        0          4
+/tb_week3/protocol_checks/g_driver_checks/a_ar_hold
+                     Assertions/axi_lite_protocol_sva.sv(37)
+                                                        0          5
+
+
+ASSERTION RESULTS:
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/tb_week3/protocol_checks/a_b_hold
+                     Assertions/axi_lite_protocol_sva.sv(42)
+                                                        0          4
+/tb_week3/protocol_checks/a_r_hold
+                     Assertions/axi_lite_protocol_sva.sv(46)
+                                                        0          4
+/tb_week3/protocol_checks/a_reset_ready
+                     Assertions/axi_lite_protocol_sva.sv(50)
+                                                        0          5
+/tb_week3/protocol_checks/a_reset_responses
+                     Assertions/axi_lite_protocol_sva.sv(54)
+                                                        0          5
+/tb_week3/protocol_checks/g_driver_checks/a_aw_hold
+                     Assertions/axi_lite_protocol_sva.sv(33)
+                                                        0          4
+/tb_week3/protocol_checks/g_driver_checks/a_w_hold
+                     Assertions/axi_lite_protocol_sva.sv(35)
+                                                        0          4
+/tb_week3/protocol_checks/g_driver_checks/a_ar_hold
+                     Assertions/axi_lite_protocol_sva.sv(37)
+                                                        0          5
+
+Total Coverage By Instance (filtered view): 100.00%
+
