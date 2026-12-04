@@ -1,0 +1,8 @@
+"/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv"
+"/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv"
+"/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv"
+"/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Assertions/axi_lite_dut.sv"
+"/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Assertions/axi_lite_protocol_sva.sv"
+"/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Assertions/axi_lite_fifo_sva.sv"
+"/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Formal_Apps/axi_lite_reference.sv"
+"/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Formal_Apps/axi_lite_fpv.sv"

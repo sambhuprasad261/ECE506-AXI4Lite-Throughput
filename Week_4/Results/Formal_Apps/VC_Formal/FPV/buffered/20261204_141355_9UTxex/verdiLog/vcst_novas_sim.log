@@ -1,0 +1,181 @@
+                                   VC Static 
+              Version V-2023.12-SP2-3 for linux64 - Oct 12, 2024
+                    Copyright (c) 2010 - 2024 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+#MasterSourceFile /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/VC_Formal/FPV/run.tcl
+source [file join $::env(WEEK4_ROOT) VC_Formal common.tcl]
+vcf_application FPV
+5M
+write_sv_filelist fpv_sources.f $formal_sources $formal_defines
+read_file -top axi_lite_fpv -format sverilog -sva -vcs {-f fpv_sources.f}
+Info: Invoking New SVA Compiler Instrument...
+Info: SVAC-NC Start
+Info: SVAC-NC Finished
+Info: Invoking Simon...
+Info: Simon VCS Start
+Warning-[SM_UST] Unsupported System Task
+/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Assertions/axi_lite_protocol_sva.sv, 43
+  Unsupported system task '$fatal' will be ignored for synthesis
+Warning-[SM_UST] Unsupported System Task
+/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Assertions/axi_lite_protocol_sva.sv, 47
+  Unsupported system task '$fatal' will be ignored for synthesis
+Warning-[SM_UST] Unsupported System Task
+/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Assertions/axi_lite_protocol_sva.sv, 51
+  Unsupported system task '$fatal' will be ignored for synthesis
+Warning-[SM_UST] Unsupported System Task
+/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Assertions/axi_lite_fifo_sva.sv, 10
+  Unsupported system task '$fatal' will be ignored for synthesis
+Warning-[SM_UST] Unsupported System Task
+/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Assertions/axi_lite_protocol_sva.sv, 55
+  Unsupported system task '$fatal' will be ignored for synthesis
+Warning-[SM_UST] Unsupported System Task
+/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Assertions/axi_lite_fifo_sva.sv, 14
+  Unsupported system task '$fatal' will be ignored for synthesis
+Warning-[SM_UST] Unsupported System Task
+/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Assertions/axi_lite_fifo_sva.sv, 18
+  Unsupported system task '$fatal' will be ignored for synthesis
+Warning-[SM_UST] Unsupported System Task
+/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Assertions/axi_lite_fifo_sva.sv, 22
+  Unsupported system task '$fatal' will be ignored for synthesis
+Warning-[SM_UST] Unsupported System Task
+/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Assertions/axi_lite_fifo_sva.sv, 26
+  Unsupported system task '$fatal' will be ignored for synthesis
+Warning-[SM_UST] Unsupported System Task
+/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Assertions/axi_lite_fifo_sva.sv, 30
+  Unsupported system task '$fatal' will be ignored for synthesis
+Warning-[SM_UST] Unsupported System Task
+/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Assertions/axi_lite_fifo_sva.sv, 34
+  Unsupported system task '$fatal' will be ignored for synthesis
+Warning-[SM_UST] Unsupported System Task
+/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Assertions/axi_lite_fifo_sva.sv, 38
+  Unsupported system task '$fatal' will be ignored for synthesis
+Warning-[SM_UST] Unsupported System Task
+/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Assertions/axi_lite_fifo_sva.sv, 42
+  Unsupported system task '$fatal' will be ignored for synthesis
+Warning-[SM_UST] Unsupported System Task
+/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Assertions/axi_lite_fifo_sva.sv, 10
+  Unsupported system task '$fatal' will be ignored for synthesis
+Warning-[SM_UST] Unsupported System Task
+/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Assertions/axi_lite_fifo_sva.sv, 14
+  Unsupported system task '$fatal' will be ignored for synthesis
+Warning-[SM_UST] Unsupported System Task
+/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Assertions/axi_lite_fifo_sva.sv, 18
+  Unsupported system task '$fatal' will be ignored for synthesis
+Warning-[SM_UST] Unsupported System Task
+/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Assertions/axi_lite_fifo_sva.sv, 22
+  Unsupported system task '$fatal' will be ignored for synthesis
+Warning-[SM_UST] Unsupported System Task
+/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Assertions/axi_lite_fifo_sva.sv, 26
+  Unsupported system task '$fatal' will be ignored for synthesis
+Warning-[SM_UST] Unsupported System Task
+/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Assertions/axi_lite_fifo_sva.sv, 30
+  Unsupported system task '$fatal' will be ignored for synthesis
+Warning-[SM_UST] Unsupported System Task
+/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Assertions/axi_lite_fifo_sva.sv, 34
+  Unsupported system task '$fatal' will be ignored for synthesis
+Warning-[SM_UST] Unsupported System Task
+/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Assertions/axi_lite_fifo_sva.sv, 38
+  Unsupported system task '$fatal' will be ignored for synthesis
+Warning-[SM_UST] Unsupported System Task
+/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Assertions/axi_lite_fifo_sva.sv, 42
+  Unsupported system task '$fatal' will be ignored for synthesis
+Warning-[SM_UST] Unsupported System Task
+/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Assertions/axi_lite_fifo_sva.sv, 10
+  Unsupported system task '$fatal' will be ignored for synthesis
+Warning-[SM_UST] Unsupported System Task
+/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Assertions/axi_lite_fifo_sva.sv, 14
+  Unsupported system task '$fatal' will be ignored for synthesis
+Warning-[SM_UST] Unsupported System Task
+/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Assertions/axi_lite_fifo_sva.sv, 18
+  Unsupported system task '$fatal' will be ignored for synthesis
+Warning-[SM_UST] Unsupported System Task
+/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Assertions/axi_lite_fifo_sva.sv, 22
+  Unsupported system task '$fatal' will be ignored for synthesis
+Warning-[SM_UST] Unsupported System Task
+/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Assertions/axi_lite_fifo_sva.sv, 26
+  Unsupported system task '$fatal' will be ignored for synthesis
+Warning-[SM_UST] Unsupported System Task
+/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Assertions/axi_lite_fifo_sva.sv, 30
+  Unsupported system task '$fatal' will be ignored for synthesis
+Warning-[SM_UST] Unsupported System Task
+/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Assertions/axi_lite_fifo_sva.sv, 34
+  Unsupported system task '$fatal' will be ignored for synthesis
+Warning-[SM_UST] Unsupported System Task
+/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Assertions/axi_lite_fifo_sva.sv, 38
+  Unsupported system task '$fatal' will be ignored for synthesis
+Warning-[SM_UST] Unsupported System Task
+/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Assertions/axi_lite_fifo_sva.sv, 42
+  Unsupported system task '$fatal' will be ignored for synthesis
+=======================================================
+VCS CPU Time(s)     :0.59
+SIMON CPU Time(s)   :0.98
+SIMON Total Time(s) :0.29
+Peak Memory(MB)     :422
+=======================================================
+Info: Simon VCS Finished
+Info: Simon call complete 
+Info: Exiting after Simon Analysis 
+Verdi KDB elaboration done and the database successfully generated: 0 error(s), 0 warning(s)
+[Info] DB_COPT045: Vcs analyzer task has finished.
+[Info] PROP_I_COLLECT: Collecting Source Properties from the view:axi_lite_fpv.
+# Gate Counts 
+Number of Flat Instances = 4247
+Number of Operator = 4247
+Number of Libcells = 0
+Number of Black-Box Instances = 0
+Number of FlipFlop BitWise = 1009
+Number of Latch Bitwise = 0
+Number of Nand BitWise = 0
+Number of Comb logic = 1989
+1
+save_single_reset boot_resetn
+[Warning] CLOCK_W_UNIT_ADJUST: The clock unit for formal check is 10X zoomed in to avoid period round-off such that the relative frequency of the clock remains the same
+	Users can adjust the time unit in Verdi display to retrieve the original periods
+[Info] SIM_I_CREATE: Create Simulation Model.
+1
+check_fv -block
+[Info] FORMAL_I_CREATE: Create Formal Model:axi_lite_fpv.
+[Warning] POTENTIAL_SETUP_ISSUES: There are potential setup issues. Please run check_fv_setup to confirm.
+	  Reset: 1  Clock: 0  Glitch: 0  Osc_loop: 0  Osc_seq: 0
+[Info] FORMAL_I_RUN: Starting formal verification for check_fv
+	  Id: 0  Goals: 113  Constraints: 3  Block Mode: true
+[Info] LIC_UNUSED_WORKERS: 8 unused worker(s) based 1 licenses needed to support 4 workers requested.
+	Use 'set_grid_usage' to maximize worker usage and improve performance, if there are sufficient compute resources to support more workers.
+	Each runtime license supports 12 workers.
+[Info] LIC_RT_CHECKOUT: VC Formal run time license checkout. Base:1  FPV:1.
+[Warning] LEARNED_DATA_NOT_FOUND: No existing learned data found in 'axi_lite_fpv_learn_dir'
+[Info] BITLEVEL_MODEL_STATS: Generated model with 14224 gates, 270 inputs, 938 registers, 0 initial constraints, 3 constraints.
+[Info] BITLEVEL_MODEL_STATS: Generated model with 12396 gates, 216 inputs, 908 registers, 0 initial constraints, 3 constraints.
+1
+redirect -file assertions.rpt {report_fv -list -type assert}
+redirect -file reachability.rpt {report_fv -list -type cover}
+redirect -file proof_details.rpt {report_fv -verbose}
+redirect -file coi.rpt {
+    report_assertion_density -top $dut_top -structural -list_uncovered
+}
+Error: Errors detected during redirect
+	Use error_info for more info. (CMD-013)
+Information: script '/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/VC_Formal/FPV/run.tcl'
+	stopped at line 11 due to error. (CMD-081)
+Extended error info:
+    while executing
+"report_assertion_density -top $dut_top -structural -list_uncovered"
+    ("redirect" body line 2)
+    invoked from within
+"redirect -file coi.rpt {
+    report_assertion_density -top $dut_top -structural -list_uncovered
+}"
+    (file "/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/VC_Formal/FPV/run.tcl" line 11)
+ -- End Extended Error Info

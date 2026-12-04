@@ -1,0 +1,20 @@
+Session exit code is 3 (Abnormal termination - termination trapped by software)
+
+
+Capturing stack trace for signal [ SIGPIPE (Broken Pipe) ] for pid : 31124 ..
+
+
+--- pstack for process 31124 is dumped to ./crash_31124.log
+
+#/lib64/libpthread.so.0 : ()+0xf62f
+#/lib64/libc.so.6 : __write()+0x2d
+#/lib64/libc.so.6 : _IO_file_write()+0x42
+#/lib64/libc.so.6 : _IO_do_write()+0xbd
+#/lib64/libc.so.6 : _IO_file_overflow()+0xf2
+#/lib64/libc.so.6 : _IO_putc()+0xb8
+#/pkgs/synopsys/current/vc_static/linux64/vcst/bin/svi : std::ostream::put(char)()+0x68
+#/pkgs/synopsys/current/vc_static/linux64/vcst/bin/svi : std::basic_ostream<char, std::char_traits<char> >& std::endl<char, std::char_traits<char> >(std::basic_ostream<char, std::char_traits<char> >&)()+0x33
+#/pkgs/synopsys/current/vc_static/linux64/vcst/bin/svi : Monet::ClientMgr::Startup(int, char**)()+0xffa
+#/pkgs/synopsys/current/vc_static/linux64/vcst/bin/svi : main()+0x13b
+#/lib64/libc.so.6 : __libc_start_main()+0xf4
+#/pkgs/synopsys/current/vc_static/linux64/vcst/bin/svi() [0x4e6d623]

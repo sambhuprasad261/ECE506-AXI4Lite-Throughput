@@ -1,0 +1,53 @@
+
+==============================================================
+    Jasper Verification Results
+==============================================================
+    2024.06p002 64 bits for Linux64 3.10.0-1160.21.1.el7.x86_64
+    Host Name: mo.ece.pdx.edu
+    User Name: sambhup
+    Printed on: Friday, Dec 4, 2026 02:53:38 PM PST
+    Working Directory: /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Results/Formal_Apps/JasperGold/Superlint/buffered/20261204_145334_XQ3ea9
+
+
+==============================================================
+RESULTS
+==============================================================
+
+----------------------------------------------------------------------------------------------------
+       Name                                        |    Result    |  Engine  |  Bound  |  Time    
+----------------------------------------------------------------------------------------------------
+
+---[ <embedded> ]-----------------------------------------------------------------------------------
+
+---[ <SL_AUTO_FORMAL_OVERFLOW> ]-----------------------------------------------------------------------------------
+[1]   arithmetic_overflow_assignment_prop_1           proven          N      Infinite    0.007 s      
+[2]   arithmetic_overflow_assignment_prop_2           proven          PRE    Infinite    0.000 s      
+[3]   arithmetic_overflow_assignment_prop_3           proven          N      Infinite    0.005 s      
+[4]   arithmetic_overflow_assignment_prop_4           proven          PRE    Infinite    0.000 s      
+[5]   arithmetic_overflow_assignment_prop_5           proven          I      Infinite    0.002 s      
+[6]   arithmetic_overflow_assignment_prop_6           proven          PRE    Infinite    0.000 s      
+
+---[ <SL_AUTO_FORMAL_DEAD_CODE> ]-----------------------------------------------------------------------------------
+[1]   dead_code_prop_7                                covered         I             2    0.000 s      
+[2]   dead_code_prop_8                                covered         I             2    0.001 s      
+[3]   dead_code_prop_9                                covered         I             2    0.001 s      
+[4]   dead_code_prop_10                               covered         I             2    0.002 s      
+[5]   dead_code_prop_11                               covered         I             2    0.001 s      
+[6]   dead_code_prop_12                               covered         I             2    0.001 s      
+[7]   dead_code_prop_13                               covered         PRE           1    0.000 s      
+[8]   dead_code_prop_14                               covered         I             1    0.001 s      
+[9]   dead_code_prop_15                               covered         PRE           1    0.000 s      
+[10]  dead_code_prop_16                               covered         I             1    0.001 s      
+[11]  dead_code_prop_17                               covered         PRE           1    0.000 s      
+[12]  dead_code_prop_18                               covered         PRE           1    0.000 s      
+[13]  dead_code_prop_19                               covered         I             2    0.002 s      
+[14]  dead_code_prop_20                               covered         PRE           1    0.000 s      
+[15]  dead_code_prop_21                               covered         I             2    0.001 s      
+[16]  dead_code_prop_22                               covered         I             2    0.002 s      
+[17]  dead_code_prop_23                               covered         I             3    0.001 s      
+[18]  dead_code_prop_24                               covered         I             2    0.002 s      
+[19]  dead_code_prop_25                               covered         I             3    0.001 s      
+[20]  dead_code_prop_26                               covered         PRE           1    0.000 s      
+[21]  dead_code_prop_27                               covered         I             2    0.002 s      
+[22]  dead_code_prop_28                               covered         PRE           1    0.000 s      
+[23]  dead_code_prop_29                               covered         I             2    0.001 s      

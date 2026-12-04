@@ -1,0 +1,94 @@
+
+                                   VC Static 
+
+              Version V-2023.12-SP2-3 for linux64 - Oct 12, 2024 
+
+                    Copyright (c) 2010 - 2024 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+restore_session -level default
+
+MasterSourceFile /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/VC_Formal/COV/run.tcl
+source [file join $::env(WEEK4_ROOT) VC_Formal common.tcl]
+vcf_application COV
+write_sv_filelist dut_sources.f $dut_sources
+read_file -top $dut_top -format sverilog -cov line+cond \
+    -vcs {-cm_cond allops -f dut_sources.f}
+[Info] COV_I_NO_DB_AUTO_OPT_OFF: No coverage database is imported.
+	Hence coverage options cannot be automatically extracted by the tool. So please make sure to specify the relevant coverage options with the read_file/elaborate command.
+VCS Coverage Metrics Release V-2023.12-SP2-3_Full64 Copyright (c) 1991-2023 by Synopsys Inc.
+Info: Invoking Pre Vlog Line Cov Instrument...
+Info: Invoking Pre Vlog Cond Cov Instrument...
+Info: Invoking Vlog Cov Instrument...
+Info: Vlog Coverage Extraction Start
+Info: Vlog Coverage Extraction Finished
+Info: Invoking Simon...
+Info: Simon VCS Start
+=======================================================
+VCS CPU Time(s)     :0.42
+SIMON CPU Time(s)   :0.07
+SIMON Total Time(s) :0.10
+Peak Memory(MB)     :413
+=======================================================
+Info: Simon VCS Finished
+Info: Simon call complete 
+Info: Exiting after Simon Analysis 
+Verdi KDB elaboration done and the database successfully generated: 0 error(s), 0 warning(s)
+[Info] DB_COPT045: Vcs analyzer task has finished.
+[Info] PROP_I_COLLECT: Collecting Source Properties from the view:axi_lite_baseline.
+# Gate Counts 
+Number of Flat Instances = 855
+Number of Operator = 855
+Number of Libcells = 0
+Number of Black-Box Instances = 0
+Number of FlipFlop BitWise = 249
+Number of Latch Bitwise = 0
+Number of Nand BitWise = 7
+Number of Comb logic = 372
+
+save_single_reset aresetn
+[Warning] CLOCK_W_UNIT_ADJUST: The clock unit for formal check is 10X zoomed in to avoid period round-off such that the relative frequency of the clock remains the same
+	Users can adjust the time unit in Verdi display to retrieve the original periods
+[Info] SIM_I_CREATE: Create Simulation Model.
+check_fv -block
+[Info] FORMAL_I_CREATE: Create Formal Model:axi_lite_baseline.
+[Warning] POTENTIAL_SETUP_ISSUES: There are potential setup issues. Please run check_fv_setup to confirm.
+	  Reset: 1  Clock: 0  Glitch: 0  Osc_loop: 0  Osc_seq: 0
+[Info] FORMAL_I_RUN: Starting formal verification for check_fv
+	  Id: 0  Goals: 50  Constraints: 0  Block Mode: true
+[Info] FML_AUTO_CHKPNT_INIT: Activating auto checkpointing ...
+[Info] AUTO_SAVE_ON: Automatic checkpointing is turned on. Set app var fml_auto_save to 'false' to disable it.
+[Info] LIC_UNUSED_WORKERS: 8 unused worker(s) based 1 licenses needed to support 4 workers requested.
+	Use 'set_grid_usage' to maximize worker usage and improve performance, if there are sufficient compute resources to support more workers.
+	Each runtime license supports 12 workers.
+[Info] LIC_RT_CHECKOUT: VC Formal run time license checkout. Base:1  COV:1.
+[Info] TRACE_GENERATION_OFF: Trace generation is turned off. Set fml_cov_gen_trace to 'on' to enable it.
+[Info] FML_AUTO_CHKPNT_ACT: Automatic checkpointing has been activated.
+[Info] BITLEVEL_MODEL_STATS: Generated model with 209 gates, 17 inputs, 52 registers, 0 initial constraints, 0 constraints.
+redirect -file cov_reachability.rpt {report_fv -list}
+redirect -file cov_details.rpt {report_fv -verbose}
+puts "WEEK4_FORMAL_REPORTS_READY COV $variant"
+WEEK4_FORMAL_REPORTS_READY COV baseline
+
+action aaVerdiRestoreClipboard -trigger
+[Warning] CLEANUP_ON_EXIT_DISABLED: Disk not cleaned up because either fml_auto_save is true or check_fv -traceLevel 1 is used or fml_cleanup_on_exit is false
+=======================================================
+Total Time(S)  :29.76
+CPU Time(S)    :7.74
+Peak Memory(MB):1717
+========================Formal=========================
+Engine Wall Time(S)    :6.28
+Engine Peak Memory(MB) :106
+=======================================================

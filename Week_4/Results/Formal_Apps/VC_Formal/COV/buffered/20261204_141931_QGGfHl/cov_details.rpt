@@ -1,0 +1,1355 @@
+
+  Summary Results
+   Property Summary: COV
+   -----------------
+   > Constraint
+     - # found        : 1
+
+   Coverage Summary: COV
+   -----------------
+   > Line Coverage
+     - # found        : 43
+     - # covered      : 37
+     - # uncoverable  : 6
+
+   > Condition Coverage
+     - # found        : 62
+     - # covered      : 51
+     - # uncoverable  : 11
+
+
+  Verbose Results
+   Property Verbose List:
+   ----------------------
+   > Constraint
+     # Constraint: 1
+     > ID: [105] constrained 
+      - name          : constant_105
+      - type          : constconstraint
+      - expression    : aresetn==1
+      - usage         : assume
+
+
+   Verbose Coverage List:
+   ----------------------
+   > Line Coverage
+     # Line Coverage: 43
+     > ID: [32] covered (depth=0) 
+      - name          : axi_lite_buffered.line_0
+      - type          : line
+      - line_type     : ROUTINE
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:37
+      - engine        : s1
+      - trace_depth   : 0
+
+     > ID: [33] covered (depth=1) 
+      - name          : axi_lite_buffered.line_1
+      - type          : line
+      - line_type     : ALWAYS
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:73
+      - engine        : s1
+      - trace_depth   : 1
+
+     > ID: [34] covered (depth=2) 
+      - name          : axi_lite_buffered.line_10
+      - type          : line
+      - line_type     : IF
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:86
+      - engine        : s1
+      - trace_depth   : 2
+
+     > ID: [35] covered (depth=1) 
+      - name          : axi_lite_buffered.line_11
+      - type          : line
+      - line_type     : AFTER_BRANCH
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:87
+      - engine        : s1
+      - trace_depth   : 1
+
+     > ID: [36] covered (depth=1) 
+      - name          : axi_lite_buffered.line_12
+      - type          : line
+      - line_type     : IF
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:88
+      - engine        : s1
+      - trace_depth   : 1
+
+     > ID: [37] uncoverable 
+      - name          : axi_lite_buffered.line_2
+      - type          : line
+      - line_type     : IF
+      - usage         : cover
+      - update_time   : 14:19:56 - Dec 04
+      - elapsed_time  : 00:00:02
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:74
+      - engine        : t3
+
+     > ID: [38] uncoverable 
+      - name          : axi_lite_buffered.line_3
+      - type          : line
+      - line_type     : FOR
+      - usage         : cover
+      - update_time   : 14:19:56 - Dec 04
+      - elapsed_time  : 00:00:02
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:74
+      - engine        : t3
+
+     > ID: [39] uncoverable 
+      - name          : axi_lite_buffered.line_4
+      - type          : line
+      - line_type     : AFTER_BRANCH
+      - usage         : cover
+      - update_time   : 14:19:56 - Dec 04
+      - elapsed_time  : 00:00:02
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:75
+      - engine        : t3
+
+     > ID: [40] covered (depth=1) 
+      - name          : axi_lite_buffered.line_5
+      - type          : line
+      - line_type     : ELSE
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:79
+      - engine        : s1
+      - trace_depth   : 1
+
+     > ID: [41] covered (depth=2) 
+      - name          : axi_lite_buffered.line_6
+      - type          : line
+      - line_type     : IF
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:80
+      - engine        : s1
+      - trace_depth   : 2
+
+     > ID: [42] covered (depth=2) 
+      - name          : axi_lite_buffered.line_7
+      - type          : line
+      - line_type     : FOR
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:81
+      - engine        : s1
+      - trace_depth   : 2
+
+     > ID: [43] covered (depth=2) 
+      - name          : axi_lite_buffered.line_8
+      - type          : line
+      - line_type     : IF
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:82
+      - engine        : s1
+      - trace_depth   : 2
+
+     > ID: [44] covered (depth=1) 
+      - name          : axi_lite_buffered.line_9
+      - type          : line
+      - line_type     : AFTER_BRANCH
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:86
+      - engine        : s1
+      - trace_depth   : 1
+
+     > ID: [55] covered (depth=1) 
+      - name          : axi_lite_buffered.aw_fifo.line_0
+      - type          : line
+      - line_type     : ALWAYS
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:28
+      - engine        : s1
+      - trace_depth   : 1
+
+     > ID: [56] uncoverable 
+      - name          : axi_lite_buffered.aw_fifo.line_1
+      - type          : line
+      - line_type     : IF
+      - usage         : cover
+      - update_time   : 14:19:56 - Dec 04
+      - elapsed_time  : 00:00:02
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:29
+      - engine        : t3
+
+     > ID: [57] covered (depth=1) 
+      - name          : axi_lite_buffered.aw_fifo.line_2
+      - type          : line
+      - line_type     : ELSE
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:35
+      - engine        : s1
+      - trace_depth   : 1
+
+     > ID: [58] covered (depth=1) 
+      - name          : axi_lite_buffered.aw_fifo.line_3
+      - type          : line
+      - line_type     : IF
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:36
+      - engine        : s1
+      - trace_depth   : 1
+
+     > ID: [59] covered (depth=1) 
+      - name          : axi_lite_buffered.aw_fifo.line_4
+      - type          : line
+      - line_type     : AFTER_BRANCH
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:39
+      - engine        : s1
+      - trace_depth   : 1
+
+     > ID: [60] covered (depth=2) 
+      - name          : axi_lite_buffered.aw_fifo.line_5
+      - type          : line
+      - line_type     : IF
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:40
+      - engine        : s1
+      - trace_depth   : 2
+
+     > ID: [61] covered (depth=1) 
+      - name          : axi_lite_buffered.aw_fifo.line_6
+      - type          : line
+      - line_type     : AFTER_BRANCH
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:42
+      - engine        : s1
+      - trace_depth   : 1
+
+     > ID: [62] covered (depth=1) 
+      - name          : axi_lite_buffered.aw_fifo.line_7
+      - type          : line
+      - line_type     : CASEITEM
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:43
+      - engine        : s1
+      - trace_depth   : 1
+
+     > ID: [63] covered (depth=2) 
+      - name          : axi_lite_buffered.aw_fifo.line_8
+      - type          : line
+      - line_type     : CASEITEM
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:44
+      - engine        : s1
+      - trace_depth   : 2
+
+     > ID: [64] covered (depth=1) 
+      - name          : axi_lite_buffered.aw_fifo.line_9
+      - type          : line
+      - line_type     : CASEITEM
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:45
+      - engine        : s1
+      - trace_depth   : 1
+
+     > ID: [75] covered (depth=1) 
+      - name          : axi_lite_buffered.w_fifo.line_0
+      - type          : line
+      - line_type     : ALWAYS
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:28
+      - engine        : s1
+      - trace_depth   : 1
+
+     > ID: [76] uncoverable 
+      - name          : axi_lite_buffered.w_fifo.line_1
+      - type          : line
+      - line_type     : IF
+      - usage         : cover
+      - update_time   : 14:19:56 - Dec 04
+      - elapsed_time  : 00:00:02
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:29
+      - engine        : t3
+
+     > ID: [77] covered (depth=1) 
+      - name          : axi_lite_buffered.w_fifo.line_2
+      - type          : line
+      - line_type     : ELSE
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:35
+      - engine        : s1
+      - trace_depth   : 1
+
+     > ID: [78] covered (depth=1) 
+      - name          : axi_lite_buffered.w_fifo.line_3
+      - type          : line
+      - line_type     : IF
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:36
+      - engine        : s1
+      - trace_depth   : 1
+
+     > ID: [79] covered (depth=1) 
+      - name          : axi_lite_buffered.w_fifo.line_4
+      - type          : line
+      - line_type     : AFTER_BRANCH
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:39
+      - engine        : s1
+      - trace_depth   : 1
+
+     > ID: [80] covered (depth=2) 
+      - name          : axi_lite_buffered.w_fifo.line_5
+      - type          : line
+      - line_type     : IF
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:40
+      - engine        : s1
+      - trace_depth   : 2
+
+     > ID: [81] covered (depth=1) 
+      - name          : axi_lite_buffered.w_fifo.line_6
+      - type          : line
+      - line_type     : AFTER_BRANCH
+      - usage         : cover
+      - update_time   : 14:19:56 - Dec 04
+      - elapsed_time  : 00:00:02
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:42
+      - engine        : s1
+      - trace_depth   : 1
+
+     > ID: [82] covered (depth=1) 
+      - name          : axi_lite_buffered.w_fifo.line_7
+      - type          : line
+      - line_type     : CASEITEM
+      - usage         : cover
+      - update_time   : 14:19:56 - Dec 04
+      - elapsed_time  : 00:00:02
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:43
+      - engine        : s1
+      - trace_depth   : 1
+
+     > ID: [83] covered (depth=2) 
+      - name          : axi_lite_buffered.w_fifo.line_8
+      - type          : line
+      - line_type     : CASEITEM
+      - usage         : cover
+      - update_time   : 14:19:56 - Dec 04
+      - elapsed_time  : 00:00:02
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:44
+      - engine        : s1
+      - trace_depth   : 2
+
+     > ID: [84] covered (depth=1) 
+      - name          : axi_lite_buffered.w_fifo.line_9
+      - type          : line
+      - line_type     : CASEITEM
+      - usage         : cover
+      - update_time   : 14:19:56 - Dec 04
+      - elapsed_time  : 00:00:02
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:45
+      - engine        : s1
+      - trace_depth   : 1
+
+     > ID: [95] covered (depth=1) 
+      - name          : axi_lite_buffered.b_fifo.line_0
+      - type          : line
+      - line_type     : ALWAYS
+      - usage         : cover
+      - update_time   : 14:19:56 - Dec 04
+      - elapsed_time  : 00:00:02
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:28
+      - engine        : s1
+      - trace_depth   : 1
+
+     > ID: [96] uncoverable 
+      - name          : axi_lite_buffered.b_fifo.line_1
+      - type          : line
+      - line_type     : IF
+      - usage         : cover
+      - update_time   : 14:19:56 - Dec 04
+      - elapsed_time  : 00:00:02
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:29
+      - engine        : t3
+
+     > ID: [97] covered (depth=1) 
+      - name          : axi_lite_buffered.b_fifo.line_2
+      - type          : line
+      - line_type     : ELSE
+      - usage         : cover
+      - update_time   : 14:19:56 - Dec 04
+      - elapsed_time  : 00:00:02
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:35
+      - engine        : s1
+      - trace_depth   : 1
+
+     > ID: [98] covered (depth=2) 
+      - name          : axi_lite_buffered.b_fifo.line_3
+      - type          : line
+      - line_type     : IF
+      - usage         : cover
+      - update_time   : 14:19:56 - Dec 04
+      - elapsed_time  : 00:00:02
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:36
+      - engine        : s1
+      - trace_depth   : 2
+
+     > ID: [99] covered (depth=1) 
+      - name          : axi_lite_buffered.b_fifo.line_4
+      - type          : line
+      - line_type     : AFTER_BRANCH
+      - usage         : cover
+      - update_time   : 14:19:56 - Dec 04
+      - elapsed_time  : 00:00:02
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:39
+      - engine        : s1
+      - trace_depth   : 1
+
+     > ID: [100] covered (depth=3) 
+      - name          : axi_lite_buffered.b_fifo.line_5
+      - type          : line
+      - line_type     : IF
+      - usage         : cover
+      - update_time   : 14:19:56 - Dec 04
+      - elapsed_time  : 00:00:02
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:40
+      - engine        : s1
+      - trace_depth   : 3
+
+     > ID: [101] covered (depth=1) 
+      - name          : axi_lite_buffered.b_fifo.line_6
+      - type          : line
+      - line_type     : AFTER_BRANCH
+      - usage         : cover
+      - update_time   : 14:19:56 - Dec 04
+      - elapsed_time  : 00:00:02
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:42
+      - engine        : s1
+      - trace_depth   : 1
+
+     > ID: [102] covered (depth=2) 
+      - name          : axi_lite_buffered.b_fifo.line_7
+      - type          : line
+      - line_type     : CASEITEM
+      - usage         : cover
+      - update_time   : 14:19:56 - Dec 04
+      - elapsed_time  : 00:00:02
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:43
+      - engine        : s1
+      - trace_depth   : 2
+
+     > ID: [103] covered (depth=3) 
+      - name          : axi_lite_buffered.b_fifo.line_8
+      - type          : line
+      - line_type     : CASEITEM
+      - usage         : cover
+      - update_time   : 14:19:56 - Dec 04
+      - elapsed_time  : 00:00:02
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:44
+      - engine        : s1
+      - trace_depth   : 3
+
+     > ID: [104] covered (depth=1) 
+      - name          : axi_lite_buffered.b_fifo.line_9
+      - type          : line
+      - line_type     : CASEITEM
+      - usage         : cover
+      - update_time   : 14:19:56 - Dec 04
+      - elapsed_time  : 00:00:02
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:45
+      - engine        : s1
+      - trace_depth   : 1
+
+
+   > Condition Coverage
+     # Condition Coverage: 62
+     > ID: [0] uncoverable 
+      - name          : axi_lite_buffered.condition_0
+      - type          : condition
+      - expression    : (aresetn && ((!aw_full)))
+      - condition_vector  : 01
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:42
+      - engine        : s1
+
+     > ID: [1] covered (depth=2) 
+      - name          : axi_lite_buffered.condition_1
+      - type          : condition
+      - expression    : (aresetn && ((!aw_full)))
+      - condition_vector  : 10
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:42
+      - engine        : e1
+      - safe_depth    : 1
+      - trace_depth   : 2
+
+     > ID: [2] covered (depth=1) 
+      - name          : axi_lite_buffered.condition_10
+      - type          : condition
+      - expression    : (aresetn && ((!rvalid)))
+      - condition_vector  : 10
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:45
+      - engine        : e1
+      - safe_depth    : 0
+      - trace_depth   : 1
+
+     > ID: [3] covered (depth=0) 
+      - name          : axi_lite_buffered.condition_11
+      - type          : condition
+      - expression    : (aresetn && ((!rvalid)))
+      - condition_vector  : 11
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:45
+      - engine        : e1
+      - trace_depth   : 0
+
+     > ID: [4] uncoverable 
+      - name          : axi_lite_buffered.condition_12
+      - type          : condition
+      - expression    : (aresetn && ((!aw_empty)) && ((!w_empty)) && ((!b_full)))
+      - condition_vector  : 0111
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:48
+      - engine        : s1
+
+     > ID: [5] covered (depth=1) 
+      - name          : axi_lite_buffered.condition_13
+      - type          : condition
+      - expression    : (aresetn && ((!aw_empty)) && ((!w_empty)) && ((!b_full)))
+      - condition_vector  : 1011
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:48
+      - engine        : e1
+      - safe_depth    : 0
+      - trace_depth   : 1
+
+     > ID: [6] covered (depth=1) 
+      - name          : axi_lite_buffered.condition_14
+      - type          : condition
+      - expression    : (aresetn && ((!aw_empty)) && ((!w_empty)) && ((!b_full)))
+      - condition_vector  : 1101
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:48
+      - engine        : e1
+      - safe_depth    : 0
+      - trace_depth   : 1
+
+     > ID: [7] covered (depth=3) 
+      - name          : axi_lite_buffered.condition_15
+      - type          : condition
+      - expression    : (aresetn && ((!aw_empty)) && ((!w_empty)) && ((!b_full)))
+      - condition_vector  : 1110
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:48
+      - engine        : s1
+      - safe_depth    : 0
+      - trace_depth   : 3
+
+     > ID: [8] covered (depth=1) 
+      - name          : axi_lite_buffered.condition_16
+      - type          : condition
+      - expression    : (aresetn && ((!aw_empty)) && ((!w_empty)) && ((!b_full)))
+      - condition_vector  : 1111
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:48
+      - engine        : s1
+      - trace_depth   : 1
+
+     > ID: [9] covered (depth=0) 
+      - name          : axi_lite_buffered.condition_17
+      - type          : condition
+      - expression    : (awvalid && awready)
+      - condition_vector  : 01
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:51
+      - engine        : s1
+      - trace_depth   : 0
+
+     > ID: [10] covered (depth=2) 
+      - name          : axi_lite_buffered.condition_18
+      - type          : condition
+      - expression    : (awvalid && awready)
+      - condition_vector  : 10
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:51
+      - engine        : s1
+      - trace_depth   : 2
+
+     > ID: [11] covered (depth=0) 
+      - name          : axi_lite_buffered.condition_19
+      - type          : condition
+      - expression    : (awvalid && awready)
+      - condition_vector  : 11
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:51
+      - engine        : s1
+      - trace_depth   : 0
+
+     > ID: [12] covered (depth=0) 
+      - name          : axi_lite_buffered.condition_2
+      - type          : condition
+      - expression    : (aresetn && ((!aw_full)))
+      - condition_vector  : 11
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:42
+      - engine        : e1
+      - trace_depth   : 0
+
+     > ID: [13] covered (depth=0) 
+      - name          : axi_lite_buffered.condition_20
+      - type          : condition
+      - expression    : (wvalid && wready)
+      - condition_vector  : 01
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:58
+      - engine        : s1
+      - trace_depth   : 0
+
+     > ID: [14] covered (depth=2) 
+      - name          : axi_lite_buffered.condition_21
+      - type          : condition
+      - expression    : (wvalid && wready)
+      - condition_vector  : 10
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:58
+      - engine        : s1
+      - trace_depth   : 2
+
+     > ID: [15] covered (depth=0) 
+      - name          : axi_lite_buffered.condition_22
+      - type          : condition
+      - expression    : (wvalid && wready)
+      - condition_vector  : 11
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:58
+      - engine        : s1
+      - trace_depth   : 0
+
+     > ID: [16] covered (depth=0) 
+      - name          : axi_lite_buffered.condition_23
+      - type          : condition
+      - expression    : (bvalid && bready)
+      - condition_vector  : 01
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:65
+      - engine        : s1
+      - trace_depth   : 0
+
+     > ID: [17] covered (depth=2) 
+      - name          : axi_lite_buffered.condition_24
+      - type          : condition
+      - expression    : (bvalid && bready)
+      - condition_vector  : 10
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:65
+      - engine        : s1
+      - trace_depth   : 2
+
+     > ID: [18] covered (depth=2) 
+      - name          : axi_lite_buffered.condition_25
+      - type          : condition
+      - expression    : (bvalid && bready)
+      - condition_vector  : 11
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:65
+      - engine        : s1
+      - trace_depth   : 2
+
+     > ID: [19] covered (depth=1) 
+      - name          : axi_lite_buffered.condition_26
+      - type          : condition
+      - expression    : (rvalid && rready)
+      - condition_vector  : 01
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:86
+      - engine        : s1
+      - trace_depth   : 1
+
+     > ID: [20] covered (depth=2) 
+      - name          : axi_lite_buffered.condition_27
+      - type          : condition
+      - expression    : (rvalid && rready)
+      - condition_vector  : 10
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:86
+      - engine        : s1
+      - trace_depth   : 2
+
+     > ID: [21] covered (depth=2) 
+      - name          : axi_lite_buffered.condition_28
+      - type          : condition
+      - expression    : (rvalid && rready)
+      - condition_vector  : 11
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:86
+      - engine        : s1
+      - trace_depth   : 2
+
+     > ID: [22] covered (depth=1) 
+      - name          : axi_lite_buffered.condition_29
+      - type          : condition
+      - expression    : (arvalid && arready)
+      - condition_vector  : 01
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:87
+      - engine        : s1
+      - trace_depth   : 1
+
+     > ID: [23] uncoverable 
+      - name          : axi_lite_buffered.condition_3
+      - type          : condition
+      - expression    : (aresetn && ((!w_full)))
+      - condition_vector  : 01
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:43
+      - engine        : s1
+
+     > ID: [24] covered (depth=2) 
+      - name          : axi_lite_buffered.condition_30
+      - type          : condition
+      - expression    : (arvalid && arready)
+      - condition_vector  : 10
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:87
+      - engine        : s1
+      - trace_depth   : 2
+
+     > ID: [25] covered (depth=1) 
+      - name          : axi_lite_buffered.condition_31
+      - type          : condition
+      - expression    : (arvalid && arready)
+      - condition_vector  : 11
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:87
+      - engine        : s1
+      - trace_depth   : 1
+
+     > ID: [26] covered (depth=2) 
+      - name          : axi_lite_buffered.condition_4
+      - type          : condition
+      - expression    : (aresetn && ((!w_full)))
+      - condition_vector  : 10
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:43
+      - engine        : s1
+      - trace_depth   : 2
+
+     > ID: [27] covered (depth=0) 
+      - name          : axi_lite_buffered.condition_5
+      - type          : condition
+      - expression    : (aresetn && ((!w_full)))
+      - condition_vector  : 11
+      - usage         : cover
+      - update_time   : 14:19:56 - Dec 04
+      - elapsed_time  : 00:00:02
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:43
+      - engine        : e1
+      - trace_depth   : 0
+
+     > ID: [28] uncoverable 
+      - name          : axi_lite_buffered.condition_6
+      - type          : condition
+      - expression    : (aresetn && ((!b_empty)))
+      - condition_vector  : 01
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:44
+      - engine        : s1
+
+     > ID: [29] covered (depth=0) 
+      - name          : axi_lite_buffered.condition_7
+      - type          : condition
+      - expression    : (aresetn && ((!b_empty)))
+      - condition_vector  : 10
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:44
+      - engine        : s1
+      - trace_depth   : 0
+
+     > ID: [30] covered (depth=2) 
+      - name          : axi_lite_buffered.condition_8
+      - type          : condition
+      - expression    : (aresetn && ((!b_empty)))
+      - condition_vector  : 11
+      - usage         : cover
+      - update_time   : 14:19:56 - Dec 04
+      - elapsed_time  : 00:00:02
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:44
+      - engine        : e1
+      - safe_depth    : 1
+      - trace_depth   : 2
+
+     > ID: [31] uncoverable 
+      - name          : axi_lite_buffered.condition_9
+      - type          : condition
+      - expression    : (aresetn && ((!rvalid)))
+      - condition_vector  : 01
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:45
+      - engine        : s1
+
+     > ID: [45] covered (depth=1) 
+      - name          : axi_lite_buffered.aw_fifo.condition_0
+      - type          : condition
+      - expression    : (count == 2'b0)
+      - condition_vector  : 0
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:21
+      - engine        : s1
+      - trace_depth   : 1
+
+     > ID: [46] covered (depth=0) 
+      - name          : axi_lite_buffered.aw_fifo.condition_1
+      - type          : condition
+      - expression    : (count == 2'b0)
+      - condition_vector  : 1
+      - usage         : cover
+      - update_time   : 14:19:56 - Dec 04
+      - elapsed_time  : 00:00:02
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:21
+      - engine        : e1
+      - trace_depth   : 0
+
+     > ID: [47] covered (depth=0) 
+      - name          : axi_lite_buffered.aw_fifo.condition_2
+      - type          : condition
+      - expression    : (count == 2'h2)
+      - condition_vector  : 0
+      - usage         : cover
+      - update_time   : 14:19:56 - Dec 04
+      - elapsed_time  : 00:00:02
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:22
+      - engine        : e1
+      - trace_depth   : 0
+
+     > ID: [48] covered (depth=2) 
+      - name          : axi_lite_buffered.aw_fifo.condition_3
+      - type          : condition
+      - expression    : (count == 2'h2)
+      - condition_vector  : 1
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:22
+      - engine        : s1
+      - trace_depth   : 2
+
+     > ID: [49] covered (depth=0) 
+      - name          : axi_lite_buffered.aw_fifo.condition_4
+      - type          : condition
+      - expression    : (push && ((!full)))
+      - condition_vector  : 01
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:24
+      - engine        : s1
+      - trace_depth   : 0
+
+     > ID: [50] uncoverable 
+      - name          : axi_lite_buffered.aw_fifo.condition_5
+      - type          : condition
+      - expression    : (push && ((!full)))
+      - condition_vector  : 10
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:24
+      - engine        : s1
+
+     > ID: [51] covered (depth=0) 
+      - name          : axi_lite_buffered.aw_fifo.condition_6
+      - type          : condition
+      - expression    : (push && ((!full)))
+      - condition_vector  : 11
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:24
+      - engine        : s1
+      - trace_depth   : 0
+
+     > ID: [52] covered (depth=1) 
+      - name          : axi_lite_buffered.aw_fifo.condition_7
+      - type          : condition
+      - expression    : (pop && ((!empty)))
+      - condition_vector  : 01
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:25
+      - engine        : s1
+      - trace_depth   : 1
+
+     > ID: [53] uncoverable 
+      - name          : axi_lite_buffered.aw_fifo.condition_8
+      - type          : condition
+      - expression    : (pop && ((!empty)))
+      - condition_vector  : 10
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:25
+      - engine        : s1
+
+     > ID: [54] covered (depth=1) 
+      - name          : axi_lite_buffered.aw_fifo.condition_9
+      - type          : condition
+      - expression    : (pop && ((!empty)))
+      - condition_vector  : 11
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:25
+      - engine        : s1
+      - trace_depth   : 1
+
+     > ID: [65] covered (depth=1) 
+      - name          : axi_lite_buffered.w_fifo.condition_0
+      - type          : condition
+      - expression    : (count == 2'b0)
+      - condition_vector  : 0
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:21
+      - engine        : s1
+      - trace_depth   : 1
+
+     > ID: [66] covered (depth=0) 
+      - name          : axi_lite_buffered.w_fifo.condition_1
+      - type          : condition
+      - expression    : (count == 2'b0)
+      - condition_vector  : 1
+      - usage         : cover
+      - update_time   : 14:19:56 - Dec 04
+      - elapsed_time  : 00:00:02
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:21
+      - engine        : e1
+      - trace_depth   : 0
+
+     > ID: [67] covered (depth=0) 
+      - name          : axi_lite_buffered.w_fifo.condition_2
+      - type          : condition
+      - expression    : (count == 2'h2)
+      - condition_vector  : 0
+      - usage         : cover
+      - update_time   : 14:19:56 - Dec 04
+      - elapsed_time  : 00:00:02
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:22
+      - engine        : e1
+      - trace_depth   : 0
+
+     > ID: [68] covered (depth=2) 
+      - name          : axi_lite_buffered.w_fifo.condition_3
+      - type          : condition
+      - expression    : (count == 2'h2)
+      - condition_vector  : 1
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:22
+      - engine        : s1
+      - trace_depth   : 2
+
+     > ID: [69] covered (depth=0) 
+      - name          : axi_lite_buffered.w_fifo.condition_4
+      - type          : condition
+      - expression    : (push && ((!full)))
+      - condition_vector  : 01
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:24
+      - engine        : s1
+      - trace_depth   : 0
+
+     > ID: [70] uncoverable 
+      - name          : axi_lite_buffered.w_fifo.condition_5
+      - type          : condition
+      - expression    : (push && ((!full)))
+      - condition_vector  : 10
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:24
+      - engine        : s1
+
+     > ID: [71] covered (depth=0) 
+      - name          : axi_lite_buffered.w_fifo.condition_6
+      - type          : condition
+      - expression    : (push && ((!full)))
+      - condition_vector  : 11
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:24
+      - engine        : s1
+      - trace_depth   : 0
+
+     > ID: [72] covered (depth=1) 
+      - name          : axi_lite_buffered.w_fifo.condition_7
+      - type          : condition
+      - expression    : (pop && ((!empty)))
+      - condition_vector  : 01
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:25
+      - engine        : s1
+      - trace_depth   : 1
+
+     > ID: [73] uncoverable 
+      - name          : axi_lite_buffered.w_fifo.condition_8
+      - type          : condition
+      - expression    : (pop && ((!empty)))
+      - condition_vector  : 10
+      - usage         : cover
+      - update_time   : 14:19:56 - Dec 04
+      - elapsed_time  : 00:00:02
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:25
+      - engine        : e1
+
+     > ID: [74] covered (depth=1) 
+      - name          : axi_lite_buffered.w_fifo.condition_9
+      - type          : condition
+      - expression    : (pop && ((!empty)))
+      - condition_vector  : 11
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:25
+      - engine        : s1
+      - trace_depth   : 1
+
+     > ID: [85] covered (depth=2) 
+      - name          : axi_lite_buffered.b_fifo.condition_0
+      - type          : condition
+      - expression    : (count == 2'b0)
+      - condition_vector  : 0
+      - usage         : cover
+      - update_time   : 14:19:56 - Dec 04
+      - elapsed_time  : 00:00:02
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:21
+      - engine        : e1
+      - safe_depth    : 1
+      - trace_depth   : 2
+
+     > ID: [86] covered (depth=0) 
+      - name          : axi_lite_buffered.b_fifo.condition_1
+      - type          : condition
+      - expression    : (count == 2'b0)
+      - condition_vector  : 1
+      - usage         : cover
+      - update_time   : 14:19:56 - Dec 04
+      - elapsed_time  : 00:00:02
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:21
+      - engine        : s1
+      - trace_depth   : 0
+
+     > ID: [87] covered (depth=0) 
+      - name          : axi_lite_buffered.b_fifo.condition_2
+      - type          : condition
+      - expression    : (count == 2'h2)
+      - condition_vector  : 0
+      - usage         : cover
+      - update_time   : 14:19:56 - Dec 04
+      - elapsed_time  : 00:00:02
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:22
+      - engine        : s1
+      - trace_depth   : 0
+
+     > ID: [88] covered (depth=3) 
+      - name          : axi_lite_buffered.b_fifo.condition_3
+      - type          : condition
+      - expression    : (count == 2'h2)
+      - condition_vector  : 1
+      - usage         : cover
+      - update_time   : 14:19:56 - Dec 04
+      - elapsed_time  : 00:00:02
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:22
+      - engine        : e1
+      - safe_depth    : 1
+      - trace_depth   : 3
+
+     > ID: [89] covered (depth=0) 
+      - name          : axi_lite_buffered.b_fifo.condition_4
+      - type          : condition
+      - expression    : (push && ((!full)))
+      - condition_vector  : 01
+      - usage         : cover
+      - update_time   : 14:19:56 - Dec 04
+      - elapsed_time  : 00:00:02
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:24
+      - engine        : s1
+      - trace_depth   : 0
+
+     > ID: [90] uncoverable 
+      - name          : axi_lite_buffered.b_fifo.condition_5
+      - type          : condition
+      - expression    : (push && ((!full)))
+      - condition_vector  : 10
+      - usage         : cover
+      - update_time   : 14:19:56 - Dec 04
+      - elapsed_time  : 00:00:02
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:24
+      - engine        : e1
+
+     > ID: [91] covered (depth=1) 
+      - name          : axi_lite_buffered.b_fifo.condition_6
+      - type          : condition
+      - expression    : (push && ((!full)))
+      - condition_vector  : 11
+      - usage         : cover
+      - update_time   : 14:19:56 - Dec 04
+      - elapsed_time  : 00:00:02
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:24
+      - engine        : s1
+      - trace_depth   : 1
+
+     > ID: [92] covered (depth=2) 
+      - name          : axi_lite_buffered.b_fifo.condition_7
+      - type          : condition
+      - expression    : (pop && ((!empty)))
+      - condition_vector  : 01
+      - usage         : cover
+      - update_time   : 14:19:56 - Dec 04
+      - elapsed_time  : 00:00:02
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:25
+      - engine        : s1
+      - trace_depth   : 2
+
+     > ID: [93] uncoverable 
+      - name          : axi_lite_buffered.b_fifo.condition_8
+      - type          : condition
+      - expression    : (pop && ((!empty)))
+      - condition_vector  : 10
+      - usage         : cover
+      - update_time   : 14:19:55 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:25
+      - engine        : s1
+
+     > ID: [94] covered (depth=2) 
+      - name          : axi_lite_buffered.b_fifo.condition_9
+      - type          : condition
+      - expression    : (pop && ((!empty)))
+      - condition_vector  : 11
+      - usage         : cover
+      - update_time   : 14:19:56 - Dec 04
+      - elapsed_time  : 00:00:02
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:25
+      - engine        : s1
+      - trace_depth   : 2
+
+
+
+

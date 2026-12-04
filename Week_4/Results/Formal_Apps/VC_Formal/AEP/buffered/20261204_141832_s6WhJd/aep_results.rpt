@@ -1,0 +1,46 @@
+
+  Summary Results
+   Property Summary: AEP
+   -----------------
+   > Constraint
+     - # found        : 1
+
+   AEP Summary: AEP
+   ------------
+   > Assertion
+     - # found        : 18
+     - # proven       : 18
+
+
+  List Results
+   Property List:
+   --------------
+   > Constraint
+     # Constraint: 1
+     [  18] constrained                             -  constant_18 - aresetn==1
+
+   AEP List:
+   ---------
+   > AEP
+     # AEP: 18
+     [   0] proven                                  -  axi_lite_buffered.bounds_check_0_regs_i (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:74)
+     [   1] proven                                  -  axi_lite_buffered.bounds_check_1_next_strb_lane (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:81)
+     [   2] proven                                  -  axi_lite_buffered.bounds_check_2_regs_next_addr_3_2 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:82)
+     [   3] proven                                  -  axi_lite_buffered.bounds_check_3_regs_8_mul_lane_ (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:82)
+     [   4] proven                                  -  axi_lite_buffered.bounds_check_4_next_data_8_mul_lane_ (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:82)
+     [   5] proven                                  -  axi_lite_buffered.bounds_check_5_regs_araddr_3_2 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:91)
+     [   6] proven                                  -  axi_lite_buffered.aw_fifo.arith_oflow_0_count_assign_count_plus_2b1_ (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:43)
+     [   7] proven                                  -  axi_lite_buffered.aw_fifo.arith_oflow_1_count_assign_count_minus_2b1_ (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:44)
+     [   8] proven                                  -  axi_lite_buffered.aw_fifo.bounds_check_6_slots_head (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:23)
+     [   9] proven                                  -  axi_lite_buffered.aw_fifo.bounds_check_7_slots_tail (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:36)
+     [  10] proven                                  -  axi_lite_buffered.w_fifo.arith_oflow_2_count_assign_count_plus_2b1_ (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:43)
+     [  11] proven                                  -  axi_lite_buffered.w_fifo.arith_oflow_3_count_assign_count_minus_2b1_ (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:44)
+     [  12] proven                                  -  axi_lite_buffered.w_fifo.bounds_check_8_slots_head (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:23)
+     [  13] proven                                  -  axi_lite_buffered.w_fifo.bounds_check_9_slots_tail (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:36)
+     [  14] proven                                  -  axi_lite_buffered.b_fifo.arith_oflow_4_count_assign_count_plus_2b1_ (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:43)
+     [  15] proven                                  -  axi_lite_buffered.b_fifo.arith_oflow_5_count_assign_count_minus_2b1_ (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:44)
+     [  16] proven                                  -  axi_lite_buffered.b_fifo.bounds_check_10_slots_head (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:23)
+     [  17] proven                                  -  axi_lite_buffered.b_fifo.bounds_check_11_slots_tail (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:36)
+
+
+

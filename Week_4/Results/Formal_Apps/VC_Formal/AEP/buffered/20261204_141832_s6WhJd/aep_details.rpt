@@ -1,0 +1,249 @@
+
+  Summary Results
+   Property Summary: AEP
+   -----------------
+   > Constraint
+     - # found        : 1
+
+   AEP Summary: AEP
+   ------------
+   > Assertion
+     - # found        : 18
+     - # proven       : 18
+
+
+  Verbose Results
+   Property Verbose List:
+   ----------------------
+   > Constraint
+     # Constraint: 1
+     > ID: [18] constrained 
+      - name          : constant_18
+      - type          : constconstraint
+      - expression    : aresetn==1
+      - usage         : assume
+
+
+   Verbose AEP List:
+   -----------------
+   > AEP
+     # AEP: 18
+     > ID: [0] proven 
+      - name          : axi_lite_buffered.bounds_check_0_regs_i
+      - type          : bounds_check
+      - expression    : regs[i]
+      - bounds_check_index: i
+      - usage         : assert
+      - update_time   : 14:19:02 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:74
+      - engine        : t1
+
+     > ID: [1] proven 
+      - name          : axi_lite_buffered.bounds_check_1_next_strb_lane
+      - type          : bounds_check
+      - expression    : next_strb[lane]
+      - bounds_check_index: lane
+      - usage         : assert
+      - update_time   : 14:19:02 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:81
+      - engine        : t1
+
+     > ID: [2] proven 
+      - name          : axi_lite_buffered.bounds_check_2_regs_next_addr_3_2
+      - type          : bounds_check
+      - expression    : regs[next_addr[3:2]][(8 * lane)+:8]
+      - bounds_check_index: next_addr[3:2]
+      - usage         : assert
+      - update_time   : 14:19:02 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:82
+      - engine        : t1
+
+     > ID: [3] proven 
+      - name          : axi_lite_buffered.bounds_check_3_regs_8_mul_lane_
+      - type          : bounds_check
+      - expression    : regs[next_addr[3:2]][(8 * lane)+:8]
+      - bounds_check_index: (8 * lane)
+      - usage         : assert
+      - update_time   : 14:19:02 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:82
+      - engine        : t1
+
+     > ID: [4] proven 
+      - name          : axi_lite_buffered.bounds_check_4_next_data_8_mul_lane_
+      - type          : bounds_check
+      - expression    : next_data[(8 * lane)+:8]
+      - bounds_check_index: (8 * lane)
+      - usage         : assert
+      - update_time   : 14:19:02 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:82
+      - engine        : t1
+
+     > ID: [5] proven 
+      - name          : axi_lite_buffered.bounds_check_5_regs_araddr_3_2
+      - type          : bounds_check
+      - expression    : regs[araddr[3:2]]
+      - bounds_check_index: araddr[3:2]
+      - usage         : assert
+      - update_time   : 14:19:02 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:91
+      - engine        : t1
+
+     > ID: [6] proven 
+      - name          : axi_lite_buffered.aw_fifo.arith_oflow_0_count_assign_count_plus_2b1_
+      - type          : arith_oflow
+      - expression    : count <= (count + 2'b1);
+      - usage         : assert
+      - update_time   : 14:19:03 - Dec 04
+      - elapsed_time  : 00:00:02
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:43
+      - engine        : e1
+      - safe_depth    : 2
+
+     > ID: [7] proven 
+      - name          : axi_lite_buffered.aw_fifo.arith_oflow_1_count_assign_count_minus_2b1_
+      - type          : arith_oflow
+      - expression    : count <= (count - 2'b1);
+      - usage         : assert
+      - update_time   : 14:19:03 - Dec 04
+      - elapsed_time  : 00:00:02
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:44
+      - engine        : e1
+      - safe_depth    : 1
+
+     > ID: [8] proven 
+      - name          : axi_lite_buffered.aw_fifo.bounds_check_6_slots_head
+      - type          : bounds_check
+      - expression    : slots[head]
+      - bounds_check_index: head
+      - usage         : assert
+      - update_time   : 14:19:02 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:23
+      - engine        : t1
+
+     > ID: [9] proven 
+      - name          : axi_lite_buffered.aw_fifo.bounds_check_7_slots_tail
+      - type          : bounds_check
+      - expression    : slots[tail]
+      - bounds_check_index: tail
+      - usage         : assert
+      - update_time   : 14:19:02 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:36
+      - engine        : t1
+
+     > ID: [10] proven 
+      - name          : axi_lite_buffered.w_fifo.arith_oflow_2_count_assign_count_plus_2b1_
+      - type          : arith_oflow
+      - expression    : count <= (count + 2'b1);
+      - usage         : assert
+      - update_time   : 14:19:04 - Dec 04
+      - elapsed_time  : 00:00:03
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:43
+      - engine        : e3
+      - safe_depth    : 192
+
+     > ID: [11] proven 
+      - name          : axi_lite_buffered.w_fifo.arith_oflow_3_count_assign_count_minus_2b1_
+      - type          : arith_oflow
+      - expression    : count <= (count - 2'b1);
+      - usage         : assert
+      - update_time   : 14:19:05 - Dec 04
+      - elapsed_time  : 00:00:04
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:44
+      - engine        : e1
+      - safe_depth    : 246
+
+     > ID: [12] proven 
+      - name          : axi_lite_buffered.w_fifo.bounds_check_8_slots_head
+      - type          : bounds_check
+      - expression    : slots[head]
+      - bounds_check_index: head
+      - usage         : assert
+      - update_time   : 14:19:02 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:23
+      - engine        : t1
+
+     > ID: [13] proven 
+      - name          : axi_lite_buffered.w_fifo.bounds_check_9_slots_tail
+      - type          : bounds_check
+      - expression    : slots[tail]
+      - bounds_check_index: tail
+      - usage         : assert
+      - update_time   : 14:19:02 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:36
+      - engine        : t1
+
+     > ID: [14] proven 
+      - name          : axi_lite_buffered.b_fifo.arith_oflow_4_count_assign_count_plus_2b1_
+      - type          : arith_oflow
+      - expression    : count <= (count + 2'b1);
+      - usage         : assert
+      - update_time   : 14:19:07 - Dec 04
+      - elapsed_time  : 00:00:06
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:43
+      - engine        : e1
+      - safe_depth    : 364
+
+     > ID: [15] proven 
+      - name          : axi_lite_buffered.b_fifo.arith_oflow_5_count_assign_count_minus_2b1_
+      - type          : arith_oflow
+      - expression    : count <= (count - 2'b1);
+      - usage         : assert
+      - update_time   : 14:19:08 - Dec 04
+      - elapsed_time  : 00:00:07
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:44
+      - engine        : e1
+      - safe_depth    : 402
+
+     > ID: [16] proven 
+      - name          : axi_lite_buffered.b_fifo.bounds_check_10_slots_head
+      - type          : bounds_check
+      - expression    : slots[head]
+      - bounds_check_index: head
+      - usage         : assert
+      - update_time   : 14:19:02 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:23
+      - engine        : t1
+
+     > ID: [17] proven 
+      - name          : axi_lite_buffered.b_fifo.bounds_check_11_slots_tail
+      - type          : bounds_check
+      - expression    : slots[tail]
+      - bounds_check_index: tail
+      - usage         : assert
+      - update_time   : 14:19:02 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:36
+      - engine        : t1
+
+
+
+

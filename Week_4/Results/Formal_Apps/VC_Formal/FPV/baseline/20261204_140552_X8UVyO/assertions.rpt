@@ -1,0 +1,38 @@
+
+  Summary Results
+   Property Summary: FPV
+   -----------------
+   > Assertion
+     - # found        : 17
+     - # proven       : 17
+
+   > Vacuity
+     - # found        : 11
+     - # non_vacuous  : 11
+
+
+  List Results
+   Property List:
+   --------------
+   > Assertion
+     # Assertion: 17
+     [   0] proven                   (non_vacuous)  -  axi_lite_fpv.a_ar_has_r
+     [   1] proven                                  -  axi_lite_fpv.a_aw_conservation
+     [   2] proven                   (non_vacuous)  -  axi_lite_fpv.a_collision_old_value
+     [   3] proven                   (non_vacuous)  -  axi_lite_fpv.a_commit_has_b
+     [   4] proven                   (non_vacuous)  -  axi_lite_fpv.a_invalid_read
+     [   5] proven                   (non_vacuous)  -  axi_lite_fpv.a_no_unpaired_b
+     [   6] proven                                  -  axi_lite_fpv.a_read_accounting
+     [   7] proven                                  -  axi_lite_fpv.a_read_admission
+     [   8] proven                   (non_vacuous)  -  axi_lite_fpv.a_read_value
+     [   9] proven                                  -  axi_lite_fpv.a_w_conservation
+     [  10] proven                                  -  axi_lite_fpv.a_write_accounting
+     [  11] proven                                  -  axi_lite_fpv.a_write_admission
+     [  12] proven                   (non_vacuous)  -  axi_lite_fpv.a_write_response_order
+     [  42] proven                   (non_vacuous)  -  axi_lite_fpv.protocol_checks.a_b_hold
+     [  43] proven                   (non_vacuous)  -  axi_lite_fpv.protocol_checks.a_r_hold
+     [  44] proven                   (non_vacuous)  -  axi_lite_fpv.protocol_checks.a_reset_ready
+     [  45] proven                   (non_vacuous)  -  axi_lite_fpv.protocol_checks.a_reset_responses
+
+
+

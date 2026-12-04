@@ -1,0 +1,195 @@
+
+  Summary Results
+   Property Summary: SEQ
+   -----------------
+   > Assertion
+     - # found        : 5
+     - # proven       : 5
+
+   > Vacuity
+     - # found        : 2
+     - # non_vacuous  : 2
+
+   > Constraint
+     - # found        : 15
+
+
+  Verbose Results
+   Property Verbose List:
+   ----------------------
+   > Assertion
+     # Assertion: 5
+     > ID: [15] proven 
+      - name          : seq_write_ready
+      - type          : assert
+      - expression    : @(posedge impl.aclk)
+    disable iff (!spec.aresetn || !impl.aresetn)
+    {spec.awready, spec.wready} == {impl.awready, impl.wready}
+      - usage         : assert
+      - update_time   : 14:27:43 - Dec 04
+      - elapsed_time  : 00:00:03
+      - converge_time : 00:00:03
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/VC_Formal/SEQ/run.tcl:18
+      - engine        : e1
+      - safe_depth    : 5
+
+     > ID: [16] proven 
+      - name          : seq_read_ready
+      - type          : assert
+      - expression    : @(posedge impl.aclk)
+    disable iff (!spec.aresetn || !impl.aresetn)
+    spec.arready == impl.arready
+      - usage         : assert
+      - update_time   : 14:27:43 - Dec 04
+      - elapsed_time  : 00:00:03
+      - converge_time : 00:00:03
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/VC_Formal/SEQ/run.tcl:21
+      - engine        : e1
+      - safe_depth    : 2
+
+     > ID: [17] proven 
+      - name          : seq_response_valid
+      - type          : assert
+      - expression    : @(posedge impl.aclk)
+    disable iff (!spec.aresetn || !impl.aresetn)
+    {spec.bvalid, spec.rvalid} == {impl.bvalid, impl.rvalid}
+      - usage         : assert
+      - update_time   : 14:27:43 - Dec 04
+      - elapsed_time  : 00:00:03
+      - converge_time : 00:00:03
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/VC_Formal/SEQ/run.tcl:24
+      - engine        : e1
+      - safe_depth    : 1
+
+     > ID: [18] proven 
+      - name          : seq_write_response
+      - vacuity       : non_vacuous
+      - type          : assert
+      - expression    : @(posedge impl.aclk)
+    disable iff (!spec.aresetn || !impl.aresetn)
+    spec.bvalid |-> impl.bvalid && spec.bresp == impl.bresp
+      - usage         : assert
+      - update_time   : 14:27:45 - Dec 04
+      - elapsed_time  : 00:00:05
+      - converge_time : 00:00:05
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/VC_Formal/SEQ/run.tcl:27
+      - engine        : idcp_1
+      - safe_depth    : 4
+      - vacuity_engine: b1
+      - vacuity_safe_depth: 2
+      - vacuity_depth : 3
+
+     > ID: [19] proven 
+      - name          : seq_read_response
+      - vacuity       : non_vacuous
+      - type          : assert
+      - expression    : @(posedge impl.aclk)
+    disable iff (!spec.aresetn || !impl.aresetn)
+    spec.rvalid |-> impl.rvalid && {spec.rresp, spec.rdata} == {impl.rresp, impl.rdata}
+      - usage         : assert
+      - update_time   : 14:28:02 - Dec 04
+      - elapsed_time  : 00:00:22
+      - converge_time : 00:00:22
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/VC_Formal/SEQ/run.tcl:30
+      - engine        : idcp_1
+      - safe_depth    : 5
+      - vacuity_engine: b1
+      - vacuity_safe_depth: 1
+      - vacuity_depth : 2
+
+
+   > Constraint
+     # Constraint: 15
+     > ID: [0] constrained 
+      - name          : _map_input_aclk
+      - type          : envconstraint
+      - expression    : spec.aclk == impl.aclk
+      - usage         : assume
+
+     > ID: [1] constrained 
+      - name          : _map_input_aresetn
+      - type          : envconstraint
+      - expression    : spec.aresetn == impl.aresetn
+      - usage         : assume
+
+     > ID: [2] constrained 
+      - name          : _map_input_awaddr
+      - type          : envconstraint
+      - expression    : spec.awaddr == impl.awaddr
+      - usage         : assume
+
+     > ID: [3] constrained 
+      - name          : _map_input_araddr
+      - type          : envconstraint
+      - expression    : spec.araddr == impl.araddr
+      - usage         : assume
+
+     > ID: [4] constrained 
+      - name          : _map_input_awprot
+      - type          : envconstraint
+      - expression    : spec.awprot == impl.awprot
+      - usage         : assume
+
+     > ID: [5] constrained 
+      - name          : _map_input_arprot
+      - type          : envconstraint
+      - expression    : spec.arprot == impl.arprot
+      - usage         : assume
+
+     > ID: [6] constrained 
+      - name          : _map_input_wdata
+      - type          : envconstraint
+      - expression    : spec.wdata == impl.wdata
+      - usage         : assume
+
+     > ID: [7] constrained 
+      - name          : _map_input_wstrb
+      - type          : envconstraint
+      - expression    : spec.wstrb == impl.wstrb
+      - usage         : assume
+
+     > ID: [8] constrained 
+      - name          : _map_input_awvalid
+      - type          : envconstraint
+      - expression    : spec.awvalid == impl.awvalid
+      - usage         : assume
+
+     > ID: [9] constrained 
+      - name          : _map_input_wvalid
+      - type          : envconstraint
+      - expression    : spec.wvalid == impl.wvalid
+      - usage         : assume
+
+     > ID: [10] constrained 
+      - name          : _map_input_arvalid
+      - type          : envconstraint
+      - expression    : spec.arvalid == impl.arvalid
+      - usage         : assume
+
+     > ID: [11] constrained 
+      - name          : _map_input_bready
+      - type          : envconstraint
+      - expression    : spec.bready == impl.bready
+      - usage         : assume
+
+     > ID: [12] constrained 
+      - name          : _map_input_rready
+      - type          : envconstraint
+      - expression    : spec.rready == impl.rready
+      - usage         : assume
+
+     > ID: [13] constrained 
+      - name          : constant_13
+      - type          : constconstraint
+      - expression    : spec.aresetn==1
+      - usage         : assume
+
+     > ID: [14] constrained 
+      - name          : constant_14
+      - type          : constconstraint
+      - expression    : impl.aresetn==1
+      - usage         : assume
+
+
+
+

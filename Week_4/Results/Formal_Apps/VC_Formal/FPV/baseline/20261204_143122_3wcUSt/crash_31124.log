@@ -1,0 +1,55 @@
+Thread 5 (Thread 0x2aaac9a79700 (LWP 31126)):
+#0  pthread_cond_wait@@GLIBC_2.3.2 () at ../nptl/sysdeps/unix/sysv/linux/x86_64/pthread_cond_wait.S:185
+#1  0x0000000004f8e23a in snps_boost_1_79_0::asio::detail::scheduler::run(snps_boost_1_79_0::system::error_code&) ()
+#2  0x0000000004f7e721 in Monet::ClientMgr::pStartPoolThread(snps_boost_1_79_0::shared_ptr<snps_boost_1_79_0::asio::io_context>) ()
+#3  0x0000000004fa8e06 in snps_boost_1_79_0::detail::thread_data<snps_boost_1_79_0::_bi::bind_t<void, snps_boost_1_79_0::_mfi::mf1<void, Monet::ClientMgr, snps_boost_1_79_0::shared_ptr<snps_boost_1_79_0::asio::io_context> >, snps_boost_1_79_0::_bi::list2<snps_boost_1_79_0::_bi::value<Monet::ClientMgr*>, snps_boost_1_79_0::_bi::value<snps_boost_1_79_0::shared_ptr<snps_boost_1_79_0::asio::io_context> > > > >::run() ()
+#4  0x000000000bd110f7 in thread_proxy ()
+#5  0x000000000c430e83 in sdp_wrap_start_routine ()
+#6  0x00002aaaaaedaea5 in start_thread (arg=0x2aaac9a79700) at pthread_create.c:307
+#7  0x00002aaac1020b0d in clone () from /lib64/libc.so.6
+Thread 4 (Thread 0x2aaacfe7a700 (LWP 31127)):
+#0  pthread_cond_wait@@GLIBC_2.3.2 () at ../nptl/sysdeps/unix/sysv/linux/x86_64/pthread_cond_wait.S:185
+#1  0x0000000004f8e23a in snps_boost_1_79_0::asio::detail::scheduler::run(snps_boost_1_79_0::system::error_code&) ()
+#2  0x0000000004f7e721 in Monet::ClientMgr::pStartPoolThread(snps_boost_1_79_0::shared_ptr<snps_boost_1_79_0::asio::io_context>) ()
+#3  0x0000000004fa8e06 in snps_boost_1_79_0::detail::thread_data<snps_boost_1_79_0::_bi::bind_t<void, snps_boost_1_79_0::_mfi::mf1<void, Monet::ClientMgr, snps_boost_1_79_0::shared_ptr<snps_boost_1_79_0::asio::io_context> >, snps_boost_1_79_0::_bi::list2<snps_boost_1_79_0::_bi::value<Monet::ClientMgr*>, snps_boost_1_79_0::_bi::value<snps_boost_1_79_0::shared_ptr<snps_boost_1_79_0::asio::io_context> > > > >::run() ()
+#4  0x000000000bd110f7 in thread_proxy ()
+#5  0x000000000c430e83 in sdp_wrap_start_routine ()
+#6  0x00002aaaaaedaea5 in start_thread (arg=0x2aaacfe7a700) at pthread_create.c:307
+#7  0x00002aaac1020b0d in clone () from /lib64/libc.so.6
+Thread 3 (Thread 0x2aaad627b700 (LWP 31129)):
+#0  0x00002aaac10210e3 in epoll_wait () from /lib64/libc.so.6
+#1  0x0000000004f8c43e in snps_boost_1_79_0::asio::detail::epoll_reactor::run(long, snps_boost_1_79_0::asio::detail::op_queue<snps_boost_1_79_0::asio::detail::scheduler_operation>&) ()
+#2  0x0000000004f8dc18 in snps_boost_1_79_0::asio::detail::scheduler::run(snps_boost_1_79_0::system::error_code&) ()
+#3  0x0000000004f7e721 in Monet::ClientMgr::pStartPoolThread(snps_boost_1_79_0::shared_ptr<snps_boost_1_79_0::asio::io_context>) ()
+#4  0x0000000004fa8e06 in snps_boost_1_79_0::detail::thread_data<snps_boost_1_79_0::_bi::bind_t<void, snps_boost_1_79_0::_mfi::mf1<void, Monet::ClientMgr, snps_boost_1_79_0::shared_ptr<snps_boost_1_79_0::asio::io_context> >, snps_boost_1_79_0::_bi::list2<snps_boost_1_79_0::_bi::value<Monet::ClientMgr*>, snps_boost_1_79_0::_bi::value<snps_boost_1_79_0::shared_ptr<snps_boost_1_79_0::asio::io_context> > > > >::run() ()
+#5  0x000000000bd110f7 in thread_proxy ()
+#6  0x000000000c430e83 in sdp_wrap_start_routine ()
+#7  0x00002aaaaaedaea5 in start_thread (arg=0x2aaad627b700) at pthread_create.c:307
+#8  0x00002aaac1020b0d in clone () from /lib64/libc.so.6
+Thread 2 (Thread 0x2aaadc67c700 (LWP 31130)):
+#0  pthread_cond_wait@@GLIBC_2.3.2 () at ../nptl/sysdeps/unix/sysv/linux/x86_64/pthread_cond_wait.S:185
+#1  0x0000000004f8e23a in snps_boost_1_79_0::asio::detail::scheduler::run(snps_boost_1_79_0::system::error_code&) ()
+#2  0x0000000004f7e721 in Monet::ClientMgr::pStartPoolThread(snps_boost_1_79_0::shared_ptr<snps_boost_1_79_0::asio::io_context>) ()
+#3  0x0000000004fa8e06 in snps_boost_1_79_0::detail::thread_data<snps_boost_1_79_0::_bi::bind_t<void, snps_boost_1_79_0::_mfi::mf1<void, Monet::ClientMgr, snps_boost_1_79_0::shared_ptr<snps_boost_1_79_0::asio::io_context> >, snps_boost_1_79_0::_bi::list2<snps_boost_1_79_0::_bi::value<Monet::ClientMgr*>, snps_boost_1_79_0::_bi::value<snps_boost_1_79_0::shared_ptr<snps_boost_1_79_0::asio::io_context> > > > >::run() ()
+#4  0x000000000bd110f7 in thread_proxy ()
+#5  0x000000000c430e83 in sdp_wrap_start_routine ()
+#6  0x00002aaaaaedaea5 in start_thread (arg=0x2aaadc67c700) at pthread_create.c:307
+#7  0x00002aaac1020b0d in clone () from /lib64/libc.so.6
+Thread 1 (Thread 0x2aaaaab8c480 (LWP 31124)):
+#0  0x00002aaaaaee21d9 in __libc_waitpid (pid=31133, stat_loc=0x17353dc8, options=0) at ../sysdeps/unix/sysv/linux/waitpid.c:40
+#1  0x00000000083083f0 in Monet::ProcessTask::executeCommand(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, int&, bool) ()
+#2  0x00000000083080b4 in Monet::ProcessTask::executeCommand(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) ()
+#3  0x000000000511bb77 in Monet::printStackTrace(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >*, bool, int) ()
+#4  0x000000000511ce04 in Monet::StackTracker::vcCrashHandler(int, siginfo_t*, void*) ()
+#5  <signal handler called>
+#6  0x00002aaac1011bbd in write () from /lib64/libc.so.6
+#7  0x00002aaac0f9c2f3 in _IO_new_file_write () from /lib64/libc.so.6
+#8  0x00002aaac0f9db0e in __GI__IO_do_write () from /lib64/libc.so.6
+#9  0x00002aaac0f9e003 in __GI__IO_file_overflow () from /lib64/libc.so.6
+#10 0x00002aaac0f99bd9 in putc () from /lib64/libc.so.6
+#11 0x000000000a432f59 in sputc (__c=10 '\n', this=<optimized out>) at /remote/depotsrc/depotsrc/amd64-2.6/gcc-9.5.0-static-fPIC/objdir/x86_64-centos-linux/libstdc++-v3/include/bits/char_traits.h:391
+#12 sputc (__c=10 '\n', this=<optimized out>) at /remote/depotsrc/depotsrc/amd64-2.6/gcc-9.5.0-static-fPIC/objdir/x86_64-centos-linux/libstdc++-v3/include/streambuf:431
+#13 std::ostream::put (this=this@entry=0x115b6600 <std::cout>, __c=<optimized out>) at /remote/depotsrc/depotsrc/amd64-2.6/gcc-9.5.0-static-fPIC/objdir/x86_64-centos-linux/libstdc++-v3/include/bits/ostream.tcc:163
+#14 0x000000000a433144 in std::endl<char, std::char_traits<char> > (__os=...) at /remote/depotsrc/depotsrc/amd64-2.6/gcc-9.5.0-static-fPIC/objdir/x86_64-centos-linux/libstdc++-v3/include/bits/locale_facets.h:875
+#15 0x0000000004f75a9d in Monet::ClientMgr::Startup(int, char**) ()
+#16 0x0000000004f46c96 in main ()

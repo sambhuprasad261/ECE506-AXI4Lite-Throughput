@@ -1,0 +1,87 @@
+
+  Summary Results
+   Property Summary: COV
+   -----------------
+   > Constraint
+     - # found        : 1
+
+   Coverage Summary: COV
+   -----------------
+   > Line Coverage
+     - # found        : 20
+     - # covered      : 17
+     - # uncoverable  : 3
+
+   > Condition Coverage
+     - # found        : 30
+     - # covered      : 26
+     - # uncoverable  : 4
+
+
+  List Results
+   Property List:
+   --------------
+   > Constraint
+     # Constraint: 1
+     [  50] constrained                             -  constant_50 - aresetn==1
+
+   Coverage List:
+   --------------
+   > Line Coverage
+     # Line Coverage: 20
+     [  30] covered     (depth=1)                   -  axi_lite_baseline.line_0 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:36)
+     [  31] covered     (depth=1)                   -  axi_lite_baseline.line_1 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:45)
+     [  32] covered     (depth=3)                   -  axi_lite_baseline.line_10 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:67)
+     [  33] covered     (depth=1)                   -  axi_lite_baseline.line_11 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:68)
+     [  34] covered     (depth=2)                   -  axi_lite_baseline.line_12 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:69)
+     [  35] covered     (depth=2)                   -  axi_lite_baseline.line_13 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:74)
+     [  36] covered     (depth=2)                   -  axi_lite_baseline.line_14 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:75)
+     [  37] covered     (depth=2)                   -  axi_lite_baseline.line_15 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:76)
+     [  38] covered     (depth=1)                   -  axi_lite_baseline.line_16 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:81)
+     [  39] covered     (depth=2)                   -  axi_lite_baseline.line_17 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:81)
+     [  40] covered     (depth=1)                   -  axi_lite_baseline.line_18 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:82)
+     [  41] covered     (depth=1)                   -  axi_lite_baseline.line_19 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:83)
+     [  42] uncoverable                             -  axi_lite_baseline.line_2 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:46)
+     [  43] uncoverable                             -  axi_lite_baseline.line_3 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:46)
+     [  44] uncoverable                             -  axi_lite_baseline.line_4 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:47)
+     [  45] covered     (depth=1)                   -  axi_lite_baseline.line_5 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:58)
+     [  46] covered     (depth=1)                   -  axi_lite_baseline.line_6 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:59)
+     [  47] covered     (depth=1)                   -  axi_lite_baseline.line_7 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:62)
+     [  48] covered     (depth=1)                   -  axi_lite_baseline.line_8 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:63)
+     [  49] covered     (depth=1)                   -  axi_lite_baseline.line_9 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:67)
+
+   > Condition Coverage
+     # Condition Coverage: 30
+     [   0] uncoverable                             -  axi_lite_baseline.condition_0 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:39)
+     [   1] covered     (depth=1)                   -  axi_lite_baseline.condition_1 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:39)
+     [   2] covered     (depth=0)                   -  axi_lite_baseline.condition_10 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:41)
+     [   3] covered     (depth=1)                   -  axi_lite_baseline.condition_11 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:42)
+     [   4] covered     (depth=1)                   -  axi_lite_baseline.condition_12 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:42)
+     [   5] uncoverable                             -  axi_lite_baseline.condition_13 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:42)
+     [   6] covered     (depth=1)                   -  axi_lite_baseline.condition_14 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:42)
+     [   7] covered     (depth=1)                   -  axi_lite_baseline.condition_15 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:58)
+     [   8] covered     (depth=2)                   -  axi_lite_baseline.condition_16 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:58)
+     [   9] covered     (depth=1)                   -  axi_lite_baseline.condition_17 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:58)
+     [  10] covered     (depth=1)                   -  axi_lite_baseline.condition_18 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:62)
+     [  11] covered     (depth=2)                   -  axi_lite_baseline.condition_19 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:62)
+     [  12] covered     (depth=2)                   -  axi_lite_baseline.condition_2 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:39)
+     [  13] covered     (depth=1)                   -  axi_lite_baseline.condition_20 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:62)
+     [  14] covered     (depth=1)                   -  axi_lite_baseline.condition_21 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:67)
+     [  15] covered     (depth=3)                   -  axi_lite_baseline.condition_22 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:67)
+     [  16] covered     (depth=3)                   -  axi_lite_baseline.condition_23 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:67)
+     [  17] covered     (depth=1)                   -  axi_lite_baseline.condition_24 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:81)
+     [  18] covered     (depth=2)                   -  axi_lite_baseline.condition_25 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:81)
+     [  19] covered     (depth=2)                   -  axi_lite_baseline.condition_26 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:81)
+     [  20] covered     (depth=1)                   -  axi_lite_baseline.condition_27 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:82)
+     [  21] covered     (depth=2)                   -  axi_lite_baseline.condition_28 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:82)
+     [  22] covered     (depth=1)                   -  axi_lite_baseline.condition_29 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:82)
+     [  23] covered     (depth=0)                   -  axi_lite_baseline.condition_3 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:39)
+     [  24] uncoverable                             -  axi_lite_baseline.condition_4 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:40)
+     [  25] covered     (depth=1)                   -  axi_lite_baseline.condition_5 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:40)
+     [  26] covered     (depth=2)                   -  axi_lite_baseline.condition_6 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:40)
+     [  27] covered     (depth=0)                   -  axi_lite_baseline.condition_7 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:40)
+     [  28] uncoverable                             -  axi_lite_baseline.condition_8 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:41)
+     [  29] covered     (depth=1)                   -  axi_lite_baseline.condition_9 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:41)
+
+
+

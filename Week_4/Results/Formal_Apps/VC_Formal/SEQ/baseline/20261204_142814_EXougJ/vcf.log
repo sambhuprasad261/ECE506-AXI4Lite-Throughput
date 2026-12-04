@@ -1,0 +1,120 @@
+
+                                   VC Static 
+
+              Version V-2023.12-SP2-3 for linux64 - Oct 12, 2024 
+
+                    Copyright (c) 2010 - 2024 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+restore_session -level default
+
+MasterSourceFile /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/VC_Formal/SEQ/run.tcl
+source [file join $::env(WEEK4_ROOT) VC_Formal common.tcl]
+vcf_application SEQ
+write_sv_filelist spec_sources.f $model_sources $formal_defines
+write_sv_filelist impl_sources.f $dut_sources
+analyze -format sverilog -library spec -vcs {-f spec_sources.f}
+analyze -format sverilog -library impl -vcs {-f impl_sources.f}
+elaborate_seq -spectop axi_lite_reference -impltop $dut_top
+[Warning] COM_OPT009: 'search_path' has not been set.
+[Warning] COM_OPT010: 'link_library' has not been set.
+Doing common elaboration 
+Info: Invoking Simon...
+Info: Simon VCS Start
+=======================================================
+VCS CPU Time(s)     :0.38
+SIMON CPU Time(s)   :0.29
+SIMON Total Time(s) :0.13
+Peak Memory(MB)     :439
+=======================================================
+Info: Simon VCS Finished
+Info: Simon call complete 
+Info: Exiting after Simon Analysis 
+Verdi KDB elaboration done and the database successfully generated: 0 error(s), 0 warning(s)
+# Gate Counts 
+Number of Flat Instances = 1563
+Number of Operator = 1563
+Number of Libcells = 0
+Number of Black-Box Instances = 0
+Number of FlipFlop BitWise = 473
+Number of Latch Bitwise = 0
+Number of Nand BitWise = 0
+Number of Comb logic = 361
+
+# Use identical stimulus but compare output payload only when AXI marks it valid.
+map_by_name -input
+[Warning] SEQ_OPTION_DEPRECATED: The option(s) '-input' have been deprecated and will be removed from future releases.
+	Please use the '-map_type' option to provide this information.
+[Info] MAPPING_ENABLED: input.
+[Info] MAPPING_DISABLED: output, blackbox, CMA, undriven, abstraction.
+[Info] MBN_SUMMARY: '13' primary inputs are mapped as assumes.
+create_clock spec.aclk -period 10
+create_clock impl.aclk -period 10
+create_reset spec.aresetn -sense low
+create_reset impl.aresetn -sense low
+fvassert seq_write_ready -expr {@(posedge impl.aclk)
+    disable iff (!spec.aresetn || !impl.aresetn)
+    {spec.awready, spec.wready} == {impl.awready, impl.wready}}
+fvassert seq_read_ready -expr {@(posedge impl.aclk)
+    disable iff (!spec.aresetn || !impl.aresetn)
+    spec.arready == impl.arready}
+fvassert seq_response_valid -expr {@(posedge impl.aclk)
+    disable iff (!spec.aresetn || !impl.aresetn)
+    {spec.bvalid, spec.rvalid} == {impl.bvalid, impl.rvalid}}
+fvassert seq_write_response -expr {@(posedge impl.aclk)
+    disable iff (!spec.aresetn || !impl.aresetn)
+    spec.bvalid |-> impl.bvalid && spec.bresp == impl.bresp}
+fvassert seq_read_response -expr {@(posedge impl.aclk)
+    disable iff (!spec.aresetn || !impl.aresetn)
+    spec.rvalid |-> impl.rvalid && {spec.rresp, spec.rdata} == {impl.rresp, impl.rdata}}
+sim_run -stable
+[Warning] CLOCK_W_UNIT_ADJUST: The clock unit for formal check is 10X zoomed in to avoid period round-off such that the relative frequency of the clock remains the same
+	Users can adjust the time unit in Verdi display to retrieve the original periods
+[Info] ENVCNSTR_I_INSTR: Instrument Environment Constraints.
+	Constraints are applied to all checks from this point and will be applied across all user tasks.
+[Info] SIM_I_CREATE: Create Simulation Model.
+sim_save_reset
+redirect -file seq_mappings.rpt {report_seq_mappings}
+check_fv -block
+[Info] REGISTER_MAP_BY_NAME: '2' registers are mapped by name between the two designs.
+	'20' registers are not mapped between the two designs due to different name/reset state.
+[Info] FORMAL_I_CREATE: Create Formal Model:seq_top.
+[Info] FORMAL_I_RUN: Starting formal verification for check_fv
+	  Id: 0  Goals: 7  Constraints: 13  Block Mode: true
+[Info] LIC_UNUSED_WORKERS: 8 unused worker(s) based 1 licenses needed to support 4 workers requested.
+	Use 'set_grid_usage' to maximize worker usage and improve performance, if there are sufficient compute resources to support more workers.
+	Each runtime license supports 12 workers.
+[Info] LIC_RT_CHECKOUT: VC Formal run time license checkout. Base:1  SEQ:1.
+[Warning] LEARNED_DATA_NOT_FOUND: No existing learned data found in 'seq_top_learn_dir'
+[Info] TW_INFO_MSG: Starting rewrite (rw1_1) command at 2026-12-04::14:28:50.
+[Info] BITLEVEL_MODEL_STATS: Generated model with 8519 gates, 217 inputs, 481 registers, 0 initial constraints, 0 constraints.
+[Info] TW_INFO_MSG: Proof rw1_1 gates : 8519 inputs : 217 reg : 481 initConst : 0 invarConst : 0 .
+[Info] TW_INFO_MSG: Finished rewrite (rw1_1) command in 1 seconds.
+[Info] TW_INFO_MSG: Starting v4 refine (rw1_1) command at 2026-12-04::14:28:52.
+[Info] TW_INFO_MSG: Finished refine (rw1_1) command in 1 seconds.
+redirect -file seq_results.rpt {report_fv -list -type assert}
+redirect -file seq_details.rpt {report_fv -verbose}
+puts "WEEK4_FORMAL_REPORTS_READY SEQ $variant"
+WEEK4_FORMAL_REPORTS_READY SEQ baseline
+
+action aaVerdiRestoreClipboard -trigger
+=======================================================
+Total Time(S)  :67.77
+CPU Time(S)    :12.09
+Peak Memory(MB):1719
+========================Formal=========================
+Engine Wall Time(S)    :14.04
+Engine Peak Memory(MB) :184
+=======================================================

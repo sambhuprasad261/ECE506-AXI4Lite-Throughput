@@ -1,0 +1,36 @@
+
+  Summary Results
+   Property Summary: SEQ
+   -----------------
+   > Assertion
+     - # found        : 5
+     - # proven       : 5
+
+   > Vacuity
+     - # found        : 2
+     - # non_vacuous  : 2
+
+
+  List Results
+   Property List:
+   --------------
+   > Assertion
+     # Assertion: 5
+     [  15] proven                                  -  seq_write_ready - @(posedge impl.aclk)
+    disable iff (!spec.aresetn || !impl.aresetn)
+    {spec.awready, spec.wready} == {impl.awready, impl.wready}
+     [  16] proven                                  -  seq_read_ready - @(posedge impl.aclk)
+    disable iff (!spec.aresetn || !impl.aresetn)
+    spec.arready == impl.arready
+     [  17] proven                                  -  seq_response_valid - @(posedge impl.aclk)
+    disable iff (!spec.aresetn || !impl.aresetn)
+    {spec.bvalid, spec.rvalid} == {impl.bvalid, impl.rvalid}
+     [  18] proven                   (non_vacuous)  -  seq_write_response - @(posedge impl.aclk)
+    disable iff (!spec.aresetn || !impl.aresetn)
+    spec.bvalid |-> impl.bvalid && spec.bresp == impl.bresp
+     [  19] proven                   (non_vacuous)  -  seq_read_response - @(posedge impl.aclk)
+    disable iff (!spec.aresetn || !impl.aresetn)
+    spec.rvalid |-> impl.rvalid && {spec.rresp, spec.rdata} == {impl.rresp, impl.rdata}
+
+
+

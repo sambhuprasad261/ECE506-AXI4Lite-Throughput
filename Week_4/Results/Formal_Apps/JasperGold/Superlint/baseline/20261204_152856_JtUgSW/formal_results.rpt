@@ -1,0 +1,62 @@
+
+==============================================================
+    Jasper Verification Results
+==============================================================
+    2024.06p002 64 bits for Linux64 3.10.0-1160.21.1.el7.x86_64
+    Host Name: mo.ece.pdx.edu
+    User Name: sambhup
+    Printed on: Friday, Dec 4, 2026 03:29:01 PM PST
+    Working Directory: /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Results/Formal_Apps/JasperGold/Superlint/baseline/20261204_152856_JtUgSW
+
+
+==============================================================
+SUMMARY
+==============================================================
+    Total Tasks           : 2
+    Total Properties      : 16
+          assumptions     : 0                   
+           - approved     : 0                   
+           - temporary    : 0                   
+          assertions      : 0                   
+           - proven       : 0                   
+           - marked_proven: 0                   
+           - cex          : 0                   
+           - ar_cex       : 0                   
+           - undetermined : 0                   
+           - unprocessed  : 0                   
+           - error        : 0                   
+          covers          : 16                  
+           - unreachable  : 0                   ( 0.0% )
+           - covered      : 16                  ( 100.0% )
+           - ar_covered   : 0                   ( 0.0% )
+           - undetermined : 0                   ( 0.0% )
+           - unprocessed  : 0                   ( 0.0% )
+           - error        : 0                   ( 0.0% )
+
+==============================================================
+RESULTS
+==============================================================
+
+-------------------------------------------------------------------------------
+       Name                   |    Result    |  Engine  |  Bound  |  Time    
+-------------------------------------------------------------------------------
+
+---[ <embedded> ]--------------------------------------------------------------
+
+---[ <SL_AUTO_FORMAL_DEAD_CODE> ]--------------------------------------------------------------
+[1]   dead_code_prop_1            covered         PRE           1    0.000 s      
+[2]   dead_code_prop_2            covered         PRE           1    0.000 s      
+[3]   dead_code_prop_3            covered         N             3    0.006 s      
+[4]   dead_code_prop_4            covered         N             2    0.006 s      
+[5]   dead_code_prop_5            covered         N             2    0.006 s      
+[6]   dead_code_prop_6            covered         N             2    0.001 s      
+[7]   dead_code_prop_7            covered         N             2    0.001 s      
+[8]   dead_code_prop_8            covered         N             2    0.001 s      
+[9]   dead_code_prop_9            covered         Hp            2    0.012 s      
+[10]  dead_code_prop_10           covered         Hp            2    0.012 s      
+[11]  dead_code_prop_11           covered         Hp            2    0.012 s      
+[12]  dead_code_prop_12           covered         PRE           1    0.000 s      
+[13]  dead_code_prop_13           covered         Hp            1    0.007 s      
+[14]  dead_code_prop_14           covered         PRE           1    0.000 s      
+[15]  dead_code_prop_15           covered         Hp            1    0.007 s      
+[16]  dead_code_prop_16           covered         PRE           1    0.000 s      

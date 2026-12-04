@@ -1,0 +1,213 @@
+
+  Summary Results
+   Property Summary: FXP
+   -----------------
+   > Vacuity
+     - # found        : 12
+     - # non_vacuous  : 12
+
+   > Constraint
+     - # found        : 8
+
+   Xprop Property Summary: FXP
+   -----------------------
+   > Assertion
+     - # found        : 8
+     - # proven       : 8
+
+
+  Verbose Results
+   Property Verbose List:
+   ----------------------
+   > Constraint
+     # Constraint: 8
+     > ID: [1] constrained 
+      - name          : _fxp_1_oba_axi_lite_baseline_0
+      - type          : injectx_oba
+      - expression    : INJECTX_OBA( axi_lite_baseline )
+      - usage         : assume
+
+     > ID: [2] constrained 
+      - name          : _fxp_1_undef_axi_lite_baseline_1
+      - type          : injectx_undef
+      - expression    : INJECTX_UNDEF( axi_lite_baseline )
+      - usage         : assume
+
+     > ID: [3] constrained 
+      - name          : _fxp_1_xassign_axi_lite_baseline_2
+      - type          : injectx_xassign
+      - expression    : INJECTX_XASSIGN( axi_lite_baseline )
+      - usage         : assume
+
+     > ID: [4] constrained 
+      - name          : idle_awaddr_x_awaddr_3
+      - vacuity       : non_vacuous
+      - type          : injectx
+      - expression    : (aresetn && !awvalid) -> INJECTX( awaddr )
+      - usage         : assume
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:5
+      - vacuity_engine: b1
+      - vacuity_depth : 0
+
+     > ID: [5] constrained 
+      - name          : idle_wdata_x_wdata_4
+      - vacuity       : non_vacuous
+      - type          : injectx
+      - expression    : (aresetn && !wvalid) -> INJECTX( wdata )
+      - usage         : assume
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:9
+      - vacuity_engine: b1
+      - vacuity_depth : 0
+
+     > ID: [6] constrained 
+      - name          : idle_wstrb_x_wstrb_5
+      - vacuity       : non_vacuous
+      - type          : injectx
+      - expression    : (aresetn && !wvalid) -> INJECTX( wstrb )
+      - usage         : assume
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:10
+      - vacuity_engine: b1
+      - vacuity_depth : 0
+
+     > ID: [7] constrained 
+      - name          : idle_araddr_x_araddr_6
+      - vacuity       : non_vacuous
+      - type          : injectx
+      - expression    : (aresetn && !arvalid) -> INJECTX( araddr )
+      - usage         : assume
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:16
+      - vacuity_engine: b1
+      - vacuity_depth : 0
+
+     > ID: [0] constrained 
+      - name          : constant_0
+      - type          : constconstraint
+      - expression    : aresetn==1
+      - usage         : assume
+
+
+   Xprop Property Verbose List:
+   ----------------------------
+   > Assertion
+     # Assertion: 8
+     > ID: [8] proven 
+      - name          : known_awready_awready_0
+      - vacuity       : non_vacuous
+      - type          : assert
+      - expression    : (aresetn) -> NOX( awready )
+      - usage         : assert
+      - update_time   : 14:26:30 - Dec 04
+      - elapsed_time  : 00:00:02
+      - converge_time : 00:00:01
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:39
+      - engine        : t1
+      - vacuity_engine: b1
+      - vacuity_depth : 0
+
+     > ID: [9] proven 
+      - name          : known_wready_wready_1
+      - vacuity       : non_vacuous
+      - type          : assert
+      - expression    : (aresetn) -> NOX( wready )
+      - usage         : assert
+      - update_time   : 14:26:30 - Dec 04
+      - elapsed_time  : 00:00:02
+      - converge_time : 00:00:01
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:40
+      - engine        : t1
+      - vacuity_engine: b1
+      - vacuity_depth : 0
+
+     > ID: [10] proven 
+      - name          : known_arready_arready_2
+      - vacuity       : non_vacuous
+      - type          : assert
+      - expression    : (aresetn) -> NOX( arready )
+      - usage         : assert
+      - update_time   : 14:26:30 - Dec 04
+      - elapsed_time  : 00:00:02
+      - converge_time : 00:00:01
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:41
+      - engine        : t1
+      - vacuity_engine: b1
+      - vacuity_depth : 0
+
+     > ID: [11] proven 
+      - name          : known_bvalid_bvalid_3
+      - vacuity       : non_vacuous
+      - type          : assert
+      - expression    : (aresetn) -> NOX( bvalid )
+      - usage         : assert
+      - update_time   : 14:26:30 - Dec 04
+      - elapsed_time  : 00:00:02
+      - converge_time : 00:00:01
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:14
+      - engine        : t1
+      - vacuity_engine: b1
+      - vacuity_depth : 0
+
+     > ID: [12] proven 
+      - name          : known_rvalid_rvalid_4
+      - vacuity       : non_vacuous
+      - type          : assert
+      - expression    : (aresetn) -> NOX( rvalid )
+      - usage         : assert
+      - update_time   : 14:26:30 - Dec 04
+      - elapsed_time  : 00:00:02
+      - converge_time : 00:00:01
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:22
+      - engine        : t1
+      - vacuity_engine: b1
+      - vacuity_depth : 0
+
+     > ID: [13] proven 
+      - name          : valid_bresp_known_bresp_5
+      - vacuity       : non_vacuous
+      - type          : assert
+      - expression    : (aresetn && bvalid) -> NOX( bresp )
+      - usage         : assert
+      - update_time   : 14:26:31 - Dec 04
+      - elapsed_time  : 00:00:03
+      - converge_time : 00:00:02
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:13
+      - engine        : e1
+      - safe_depth    : 2
+      - vacuity_engine: b1
+      - vacuity_safe_depth: 1
+      - vacuity_depth : 2
+
+     > ID: [14] proven 
+      - name          : valid_rresp_known_rresp_6
+      - vacuity       : non_vacuous
+      - type          : assert
+      - expression    : (aresetn && rvalid) -> NOX( rresp )
+      - usage         : assert
+      - update_time   : 14:26:31 - Dec 04
+      - elapsed_time  : 00:00:03
+      - converge_time : 00:00:02
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:21
+      - engine        : e1
+      - safe_depth    : 1
+      - vacuity_engine: b1
+      - vacuity_safe_depth: 0
+      - vacuity_depth : 1
+
+     > ID: [15] proven 
+      - name          : valid_rdata_known_rdata_7
+      - vacuity       : non_vacuous
+      - type          : assert
+      - expression    : (aresetn && rvalid) -> NOX( rdata )
+      - usage         : assert
+      - update_time   : 14:26:32 - Dec 04
+      - elapsed_time  : 00:00:04
+      - converge_time : 00:00:03
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:20
+      - engine        : idcp_1
+      - safe_depth    : 0
+      - vacuity_engine: b1
+      - vacuity_safe_depth: 0
+      - vacuity_depth : 1
+
+
+
+

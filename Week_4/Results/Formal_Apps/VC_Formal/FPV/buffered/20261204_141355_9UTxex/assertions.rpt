@@ -1,0 +1,65 @@
+
+  Summary Results
+   Property Summary: FPV
+   -----------------
+   > Assertion
+     - # found        : 44
+     - # proven       : 44
+
+   > Vacuity
+     - # found        : 32
+     - # non_vacuous  : 32
+
+
+  List Results
+   Property List:
+   --------------
+   > Assertion
+     # Assertion: 44
+     [   0] proven                   (non_vacuous)  -  axi_lite_fpv.dut.g_buffered.impl.aw_fifo.fifo_checks.a_count_hold
+     [   1] proven                                  -  axi_lite_fpv.dut.g_buffered.impl.aw_fifo.fifo_checks.a_flags
+     [   2] proven                   (non_vacuous)  -  axi_lite_fpv.dut.g_buffered.impl.aw_fifo.fifo_checks.a_head_hold
+     [   3] proven                   (non_vacuous)  -  axi_lite_fpv.dut.g_buffered.impl.aw_fifo.fifo_checks.a_no_overflow
+     [   4] proven                   (non_vacuous)  -  axi_lite_fpv.dut.g_buffered.impl.aw_fifo.fifo_checks.a_no_underflow
+     [   5] proven                                  -  axi_lite_fpv.dut.g_buffered.impl.aw_fifo.fifo_checks.a_occupancy
+     [   6] proven                   (non_vacuous)  -  axi_lite_fpv.dut.g_buffered.impl.aw_fifo.fifo_checks.a_pop_only
+     [   7] proven                   (non_vacuous)  -  axi_lite_fpv.dut.g_buffered.impl.aw_fifo.fifo_checks.a_push_only
+     [   8] proven                   (non_vacuous)  -  axi_lite_fpv.dut.g_buffered.impl.aw_fifo.fifo_checks.a_reset_empty
+     [   9] proven                   (non_vacuous)  -  axi_lite_fpv.dut.g_buffered.impl.w_fifo.fifo_checks.a_count_hold
+     [  10] proven                                  -  axi_lite_fpv.dut.g_buffered.impl.w_fifo.fifo_checks.a_flags
+     [  11] proven                   (non_vacuous)  -  axi_lite_fpv.dut.g_buffered.impl.w_fifo.fifo_checks.a_head_hold
+     [  12] proven                   (non_vacuous)  -  axi_lite_fpv.dut.g_buffered.impl.w_fifo.fifo_checks.a_no_overflow
+     [  13] proven                   (non_vacuous)  -  axi_lite_fpv.dut.g_buffered.impl.w_fifo.fifo_checks.a_no_underflow
+     [  14] proven                                  -  axi_lite_fpv.dut.g_buffered.impl.w_fifo.fifo_checks.a_occupancy
+     [  15] proven                   (non_vacuous)  -  axi_lite_fpv.dut.g_buffered.impl.w_fifo.fifo_checks.a_pop_only
+     [  16] proven                   (non_vacuous)  -  axi_lite_fpv.dut.g_buffered.impl.w_fifo.fifo_checks.a_push_only
+     [  17] proven                   (non_vacuous)  -  axi_lite_fpv.dut.g_buffered.impl.w_fifo.fifo_checks.a_reset_empty
+     [  18] proven                   (non_vacuous)  -  axi_lite_fpv.dut.g_buffered.impl.b_fifo.fifo_checks.a_count_hold
+     [  19] proven                                  -  axi_lite_fpv.dut.g_buffered.impl.b_fifo.fifo_checks.a_flags
+     [  20] proven                   (non_vacuous)  -  axi_lite_fpv.dut.g_buffered.impl.b_fifo.fifo_checks.a_head_hold
+     [  21] proven                   (non_vacuous)  -  axi_lite_fpv.dut.g_buffered.impl.b_fifo.fifo_checks.a_no_overflow
+     [  22] proven                   (non_vacuous)  -  axi_lite_fpv.dut.g_buffered.impl.b_fifo.fifo_checks.a_no_underflow
+     [  23] proven                                  -  axi_lite_fpv.dut.g_buffered.impl.b_fifo.fifo_checks.a_occupancy
+     [  24] proven                   (non_vacuous)  -  axi_lite_fpv.dut.g_buffered.impl.b_fifo.fifo_checks.a_pop_only
+     [  25] proven                   (non_vacuous)  -  axi_lite_fpv.dut.g_buffered.impl.b_fifo.fifo_checks.a_push_only
+     [  26] proven                   (non_vacuous)  -  axi_lite_fpv.dut.g_buffered.impl.b_fifo.fifo_checks.a_reset_empty
+     [  27] proven                   (non_vacuous)  -  axi_lite_fpv.a_ar_has_r
+     [  28] proven                                  -  axi_lite_fpv.a_aw_conservation
+     [  29] proven                   (non_vacuous)  -  axi_lite_fpv.a_collision_old_value
+     [  30] proven                   (non_vacuous)  -  axi_lite_fpv.a_commit_has_b
+     [  31] proven                   (non_vacuous)  -  axi_lite_fpv.a_invalid_read
+     [  32] proven                   (non_vacuous)  -  axi_lite_fpv.a_no_unpaired_b
+     [  33] proven                                  -  axi_lite_fpv.a_read_accounting
+     [  34] proven                                  -  axi_lite_fpv.a_read_admission
+     [  35] proven                   (non_vacuous)  -  axi_lite_fpv.a_read_value
+     [  36] proven                                  -  axi_lite_fpv.a_w_conservation
+     [  37] proven                                  -  axi_lite_fpv.a_write_accounting
+     [  38] proven                                  -  axi_lite_fpv.a_write_admission
+     [  39] proven                   (non_vacuous)  -  axi_lite_fpv.a_write_response_order
+     [  74] proven                   (non_vacuous)  -  axi_lite_fpv.protocol_checks.a_b_hold
+     [  75] proven                   (non_vacuous)  -  axi_lite_fpv.protocol_checks.a_r_hold
+     [  76] proven                   (non_vacuous)  -  axi_lite_fpv.protocol_checks.a_reset_ready
+     [  77] proven                   (non_vacuous)  -  axi_lite_fpv.protocol_checks.a_reset_responses
+
+
+

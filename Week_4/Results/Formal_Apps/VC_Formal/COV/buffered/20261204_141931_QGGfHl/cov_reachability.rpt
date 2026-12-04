@@ -1,0 +1,142 @@
+
+  Summary Results
+   Property Summary: COV
+   -----------------
+   > Constraint
+     - # found        : 1
+
+   Coverage Summary: COV
+   -----------------
+   > Line Coverage
+     - # found        : 43
+     - # covered      : 37
+     - # uncoverable  : 6
+
+   > Condition Coverage
+     - # found        : 62
+     - # covered      : 51
+     - # uncoverable  : 11
+
+
+  List Results
+   Property List:
+   --------------
+   > Constraint
+     # Constraint: 1
+     [  105] constrained                             -  constant_105 - aresetn==1
+
+   Coverage List:
+   --------------
+   > Line Coverage
+     # Line Coverage: 43
+     [   32] covered     (depth=0)                   -  axi_lite_buffered.line_0 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:37)
+     [   33] covered     (depth=1)                   -  axi_lite_buffered.line_1 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:73)
+     [   34] covered     (depth=2)                   -  axi_lite_buffered.line_10 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:86)
+     [   35] covered     (depth=1)                   -  axi_lite_buffered.line_11 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:87)
+     [   36] covered     (depth=1)                   -  axi_lite_buffered.line_12 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:88)
+     [   37] uncoverable                             -  axi_lite_buffered.line_2 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:74)
+     [   38] uncoverable                             -  axi_lite_buffered.line_3 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:74)
+     [   39] uncoverable                             -  axi_lite_buffered.line_4 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:75)
+     [   40] covered     (depth=1)                   -  axi_lite_buffered.line_5 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:79)
+     [   41] covered     (depth=2)                   -  axi_lite_buffered.line_6 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:80)
+     [   42] covered     (depth=2)                   -  axi_lite_buffered.line_7 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:81)
+     [   43] covered     (depth=2)                   -  axi_lite_buffered.line_8 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:82)
+     [   44] covered     (depth=1)                   -  axi_lite_buffered.line_9 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:86)
+     [   55] covered     (depth=1)                   -  axi_lite_buffered.aw_fifo.line_0 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:28)
+     [   56] uncoverable                             -  axi_lite_buffered.aw_fifo.line_1 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:29)
+     [   57] covered     (depth=1)                   -  axi_lite_buffered.aw_fifo.line_2 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:35)
+     [   58] covered     (depth=1)                   -  axi_lite_buffered.aw_fifo.line_3 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:36)
+     [   59] covered     (depth=1)                   -  axi_lite_buffered.aw_fifo.line_4 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:39)
+     [   60] covered     (depth=2)                   -  axi_lite_buffered.aw_fifo.line_5 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:40)
+     [   61] covered     (depth=1)                   -  axi_lite_buffered.aw_fifo.line_6 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:42)
+     [   62] covered     (depth=1)                   -  axi_lite_buffered.aw_fifo.line_7 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:43)
+     [   63] covered     (depth=2)                   -  axi_lite_buffered.aw_fifo.line_8 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:44)
+     [   64] covered     (depth=1)                   -  axi_lite_buffered.aw_fifo.line_9 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:45)
+     [   75] covered     (depth=1)                   -  axi_lite_buffered.w_fifo.line_0 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:28)
+     [   76] uncoverable                             -  axi_lite_buffered.w_fifo.line_1 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:29)
+     [   77] covered     (depth=1)                   -  axi_lite_buffered.w_fifo.line_2 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:35)
+     [   78] covered     (depth=1)                   -  axi_lite_buffered.w_fifo.line_3 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:36)
+     [   79] covered     (depth=1)                   -  axi_lite_buffered.w_fifo.line_4 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:39)
+     [   80] covered     (depth=2)                   -  axi_lite_buffered.w_fifo.line_5 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:40)
+     [   81] covered     (depth=1)                   -  axi_lite_buffered.w_fifo.line_6 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:42)
+     [   82] covered     (depth=1)                   -  axi_lite_buffered.w_fifo.line_7 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:43)
+     [   83] covered     (depth=2)                   -  axi_lite_buffered.w_fifo.line_8 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:44)
+     [   84] covered     (depth=1)                   -  axi_lite_buffered.w_fifo.line_9 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:45)
+     [   95] covered     (depth=1)                   -  axi_lite_buffered.b_fifo.line_0 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:28)
+     [   96] uncoverable                             -  axi_lite_buffered.b_fifo.line_1 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:29)
+     [   97] covered     (depth=1)                   -  axi_lite_buffered.b_fifo.line_2 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:35)
+     [   98] covered     (depth=2)                   -  axi_lite_buffered.b_fifo.line_3 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:36)
+     [   99] covered     (depth=1)                   -  axi_lite_buffered.b_fifo.line_4 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:39)
+     [  100] covered     (depth=3)                   -  axi_lite_buffered.b_fifo.line_5 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:40)
+     [  101] covered     (depth=1)                   -  axi_lite_buffered.b_fifo.line_6 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:42)
+     [  102] covered     (depth=2)                   -  axi_lite_buffered.b_fifo.line_7 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:43)
+     [  103] covered     (depth=3)                   -  axi_lite_buffered.b_fifo.line_8 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:44)
+     [  104] covered     (depth=1)                   -  axi_lite_buffered.b_fifo.line_9 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:45)
+
+   > Condition Coverage
+     # Condition Coverage: 62
+     [    0] uncoverable                             -  axi_lite_buffered.condition_0 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:42)
+     [    1] covered     (depth=2)                   -  axi_lite_buffered.condition_1 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:42)
+     [    2] covered     (depth=1)                   -  axi_lite_buffered.condition_10 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:45)
+     [    3] covered     (depth=0)                   -  axi_lite_buffered.condition_11 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:45)
+     [    4] uncoverable                             -  axi_lite_buffered.condition_12 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:48)
+     [    5] covered     (depth=1)                   -  axi_lite_buffered.condition_13 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:48)
+     [    6] covered     (depth=1)                   -  axi_lite_buffered.condition_14 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:48)
+     [    7] covered     (depth=3)                   -  axi_lite_buffered.condition_15 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:48)
+     [    8] covered     (depth=1)                   -  axi_lite_buffered.condition_16 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:48)
+     [    9] covered     (depth=0)                   -  axi_lite_buffered.condition_17 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:51)
+     [   10] covered     (depth=2)                   -  axi_lite_buffered.condition_18 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:51)
+     [   11] covered     (depth=0)                   -  axi_lite_buffered.condition_19 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:51)
+     [   12] covered     (depth=0)                   -  axi_lite_buffered.condition_2 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:42)
+     [   13] covered     (depth=0)                   -  axi_lite_buffered.condition_20 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:58)
+     [   14] covered     (depth=2)                   -  axi_lite_buffered.condition_21 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:58)
+     [   15] covered     (depth=0)                   -  axi_lite_buffered.condition_22 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:58)
+     [   16] covered     (depth=0)                   -  axi_lite_buffered.condition_23 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:65)
+     [   17] covered     (depth=2)                   -  axi_lite_buffered.condition_24 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:65)
+     [   18] covered     (depth=2)                   -  axi_lite_buffered.condition_25 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:65)
+     [   19] covered     (depth=1)                   -  axi_lite_buffered.condition_26 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:86)
+     [   20] covered     (depth=2)                   -  axi_lite_buffered.condition_27 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:86)
+     [   21] covered     (depth=2)                   -  axi_lite_buffered.condition_28 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:86)
+     [   22] covered     (depth=1)                   -  axi_lite_buffered.condition_29 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:87)
+     [   23] uncoverable                             -  axi_lite_buffered.condition_3 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:43)
+     [   24] covered     (depth=2)                   -  axi_lite_buffered.condition_30 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:87)
+     [   25] covered     (depth=1)                   -  axi_lite_buffered.condition_31 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:87)
+     [   26] covered     (depth=2)                   -  axi_lite_buffered.condition_4 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:43)
+     [   27] covered     (depth=0)                   -  axi_lite_buffered.condition_5 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:43)
+     [   28] uncoverable                             -  axi_lite_buffered.condition_6 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:44)
+     [   29] covered     (depth=0)                   -  axi_lite_buffered.condition_7 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:44)
+     [   30] covered     (depth=2)                   -  axi_lite_buffered.condition_8 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:44)
+     [   31] uncoverable                             -  axi_lite_buffered.condition_9 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_buffered.sv:45)
+     [   45] covered     (depth=1)                   -  axi_lite_buffered.aw_fifo.condition_0 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:21)
+     [   46] covered     (depth=0)                   -  axi_lite_buffered.aw_fifo.condition_1 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:21)
+     [   47] covered     (depth=0)                   -  axi_lite_buffered.aw_fifo.condition_2 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:22)
+     [   48] covered     (depth=2)                   -  axi_lite_buffered.aw_fifo.condition_3 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:22)
+     [   49] covered     (depth=0)                   -  axi_lite_buffered.aw_fifo.condition_4 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:24)
+     [   50] uncoverable                             -  axi_lite_buffered.aw_fifo.condition_5 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:24)
+     [   51] covered     (depth=0)                   -  axi_lite_buffered.aw_fifo.condition_6 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:24)
+     [   52] covered     (depth=1)                   -  axi_lite_buffered.aw_fifo.condition_7 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:25)
+     [   53] uncoverable                             -  axi_lite_buffered.aw_fifo.condition_8 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:25)
+     [   54] covered     (depth=1)                   -  axi_lite_buffered.aw_fifo.condition_9 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:25)
+     [   65] covered     (depth=1)                   -  axi_lite_buffered.w_fifo.condition_0 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:21)
+     [   66] covered     (depth=0)                   -  axi_lite_buffered.w_fifo.condition_1 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:21)
+     [   67] covered     (depth=0)                   -  axi_lite_buffered.w_fifo.condition_2 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:22)
+     [   68] covered     (depth=2)                   -  axi_lite_buffered.w_fifo.condition_3 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:22)
+     [   69] covered     (depth=0)                   -  axi_lite_buffered.w_fifo.condition_4 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:24)
+     [   70] uncoverable                             -  axi_lite_buffered.w_fifo.condition_5 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:24)
+     [   71] covered     (depth=0)                   -  axi_lite_buffered.w_fifo.condition_6 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:24)
+     [   72] covered     (depth=1)                   -  axi_lite_buffered.w_fifo.condition_7 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:25)
+     [   73] uncoverable                             -  axi_lite_buffered.w_fifo.condition_8 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:25)
+     [   74] covered     (depth=1)                   -  axi_lite_buffered.w_fifo.condition_9 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:25)
+     [   85] covered     (depth=2)                   -  axi_lite_buffered.b_fifo.condition_0 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:21)
+     [   86] covered     (depth=0)                   -  axi_lite_buffered.b_fifo.condition_1 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:21)
+     [   87] covered     (depth=0)                   -  axi_lite_buffered.b_fifo.condition_2 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:22)
+     [   88] covered     (depth=3)                   -  axi_lite_buffered.b_fifo.condition_3 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:22)
+     [   89] covered     (depth=0)                   -  axi_lite_buffered.b_fifo.condition_4 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:24)
+     [   90] uncoverable                             -  axi_lite_buffered.b_fifo.condition_5 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:24)
+     [   91] covered     (depth=1)                   -  axi_lite_buffered.b_fifo.condition_6 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:24)
+     [   92] covered     (depth=2)                   -  axi_lite_buffered.b_fifo.condition_7 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:25)
+     [   93] uncoverable                             -  axi_lite_buffered.b_fifo.condition_8 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:25)
+     [   94] covered     (depth=2)                   -  axi_lite_buffered.b_fifo.condition_9 (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/fifo2.sv:25)
+
+
+

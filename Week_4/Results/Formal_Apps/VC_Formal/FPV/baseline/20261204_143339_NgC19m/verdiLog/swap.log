@@ -1,0 +1,42 @@
+version: (200506)
+
+available memory: 64M bytes
+used memory: 131072 bytes [need 128K bytes if disable swap]
+
+used block: 9 [memory(9) file(0)]
+                 [ 8K(8) 64K(1) { total 128K bytes } ]
+overhead: (9514) bytes for (9) blocks [Average: (1057) bytes/block]
+
+write  => 0(times) 0K(bytes) [0K bytes to file]
+read   => 1(times) 38K(bytes) [5K bytes compressed data from file]
+access => 61308(times) 487M(bytes)
+          [hit ratio: 99.9984%]
+
+time: write(0) read(0)  unit: second
+
+swap file directory: (/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Results/Formal_Apps/VC_Formal/FPV/baseline/20261204_143339_NgC19m/verdiLog)
+used swap file number: (1)
+
+
+
+swap file manager:
+arrSize: (256)
+idxCnt: (4)
+closeHead: (1)
+closeTail: (2)
+openCnt: (2)
+fid(3): fd(0) fileName(/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Results/Formal_Apps/VC_Formal/FPV/baseline/20261204_143339_NgC19m/vcst_rtdb/.internal/design/simv.daidir/kdb.elab++/work.lib++/axi_lite_fifo_sva.sv.tdc)
+	size(2733) lastModTime(1796423636) curModTime(1796423636)
+	mode(rb)	hot(0) cool(0) pos(0)
+fid(2): fd(62) fileName(/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Results/Formal_Apps/VC_Formal/FPV/baseline/20261204_143339_NgC19m/verdiLog/_swap_0001#567686121#32723)
+	size(0) lastModTime(0) curModTime(1796423639)
+	mode(w+b)	hot(0) cool(1) pos(0)
+fid(1): fd(1073741824) fileName(/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Results/Formal_Apps/VC_Formal/FPV/baseline/20261204_143339_NgC19m/vcst_rtdb/.internal/design/simv.daidir/kdb.elab++/work.lib++/axi_lite_fpv.sv.tdc)
+	size(7522) lastModTime(1796423636) curModTime(1796423636)
+	mode(rb)	hot(2) cool(0) pos(0)
+fid(0): fd(0) fileName(NULL)
+	mode(NULL)	hot(0) cool(0) pos(0)
+==================================================
+mySelf(0x22a39360) pre(0x22a37e50) next((nil))
+version(200506)
+date(Sep 25 2024 02:45:52)

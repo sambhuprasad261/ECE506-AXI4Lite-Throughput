@@ -1,0 +1,69 @@
+@verdi rc file Version 1.0
+[General]
+saveDB = TRUE
+relativePath = FALSE
+saveSingleView = FALSE
+saveNWaveWinId = 
+VerdiVersion = Verdi_V-2023.12-SP2-3
+[KeyNote]
+Line1 = Automatic Backup 0
+Line2 = Save Open Database Information: Yes
+Line3 = Path Option: Absolute Paths
+Line4 = Windows Option: All Windows
+[OneSearch]
+isExisted = TRUE
+[TestBench]
+ConstrViewShow = 0
+InherViewShow = 0
+FSDBMsgShow = 0
+AnnotationShow = 0
+Console = FALSE
+powerDumped = 0
+[Verdi_1]
+workMode = FormalVerification
+[Xprop_Option]
+Xprop_Value = tmerge
+[fusa]
+fdb_server = 
+fdb_proj = 
+fdb_campaign = 
+fdb_tool = 
+[hb]
+viewport = 0 24 1920 932 0 0 234 1918
+activeNode = "axi_lite_fpv"
+activeScope = "axi_lite_fpv"
+activeFile = "/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Formal_Apps/axi_lite_fpv.sv"
+interactiveMode = False
+viewType = Source
+simulatorMode = False
+sourceBeginLine = 2
+baMode = False
+srcLineNum = True
+AutoWrap = True
+IdentifyFalseLogic = True
+syncSignal = False
+traceMode = Hierarchical
+showTraceInSchema = True
+paMode = False
+funcMode = True
+powerAwareAnnot = False
+safetyAwareAnnot = True
+amsAnnot = True
+DnDtraceCrossHierOnly = True
+leadingZero = False
+signalPane = False
+userAnnot = True
+userAnnotField = 2
+uddbFile = /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Results/Formal_Apps/VC_Formal/FPV/buffered/20261204_143539_Nk5iK9/vcst_rtdb/.internal/verdi/constant.uddb
+SourceVerticalScrollLines = 5
+Scope1 = "axi_lite_fpv"
+multipleSelection = 1 2 2 0 0
+sdfCheckUndef = FALSE
+simFlow = FALSE
+[hb.design]
+importCmd = "-simflow" "-smart_load_kdb" "-dbdir" "/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Results/Formal_Apps/VC_Formal/FPV/buffered/20261204_143539_Nk5iK9/vcst_rtdb/.internal/design/simv.daidir" 
+invokeDir = /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Results/Formal_Apps/VC_Formal/FPV/buffered/20261204_143539_Nk5iK9
+[hb.sourceTab.1]
+scope = axi_lite_fpv
+File = /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Formal_Apps/axi_lite_fpv.sv
+Line = 3

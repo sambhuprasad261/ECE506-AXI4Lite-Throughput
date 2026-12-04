@@ -1,0 +1,103 @@
+                                   VC Static 
+              Version V-2023.12-SP2-3 for linux64 - Oct 12, 2024
+                    Copyright (c) 2010 - 2024 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+#MasterSourceFile /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/VC_Formal/FXP/run.tcl
+source [file join $::env(WEEK4_ROOT) VC_Formal common.tcl]
+vcf_application FXP
+5M
+write_sv_filelist dut_sources.f $dut_sources
+read_file -top $dut_top -format sverilog -vcs {-f dut_sources.f}
+Info: Invoking Simon...
+Info: Simon VCS Start
+=======================================================
+VCS CPU Time(s)     :0.31
+SIMON CPU Time(s)   :0.02
+SIMON Total Time(s) :0.05
+Peak Memory(MB)     :408
+=======================================================
+Info: Simon VCS Finished
+Info: Simon call complete 
+Info: Exiting after Simon Analysis 
+Verdi KDB elaboration done and the database successfully generated: 0 error(s), 0 warning(s)
+[Info] DB_COPT045: Vcs analyzer task has finished.
+# Gate Counts 
+Number of Flat Instances = 607
+Number of Operator = 607
+Number of Libcells = 0
+Number of Black-Box Instances = 0
+Number of FlipFlop BitWise = 212
+Number of Latch Bitwise = 0
+Number of Nand BitWise = 0
+Number of Comb logic = 116
+1
+save_single_reset aresetn
+[Warning] CLOCK_W_UNIT_ADJUST: The clock unit for formal check is 10X zoomed in to avoid period round-off such that the relative frequency of the clock remains the same
+	Users can adjust the time unit in Verdi display to retrieve the original periods
+[Info] SIM_I_CREATE: Create Simulation Model.
+1
+fxp_generate -type {uninit xassign oba undef undriven}
+[Info] FXP_GENERATE_STATUS: 1 injectx_oba properties with usage assume were generated for oba scopes
+[Info] FXP_GENERATE_STATUS: 1 injectx_undef properties with usage assume were generated for undef scopes
+[Info] FXP_GENERATE_STATUS: 1 injectx_xassign properties with usage assume were generated for xassign scopes
+1
+fxp_assume -injectx -name idle_awaddr_x -condition {aresetn && !awvalid} awaddr
+[Info] FXP_CMD_STATUS: The No. injectx properties generated: 1
+1
+fxp_assume -injectx -name idle_wdata_x -condition {aresetn && !wvalid} wdata
+[Info] FXP_CMD_STATUS: The No. injectx properties generated: 1
+1
+fxp_assume -injectx -name idle_wstrb_x -condition {aresetn && !wvalid} wstrb
+[Info] FXP_CMD_STATUS: The No. injectx properties generated: 1
+1
+fxp_assume -injectx -name idle_araddr_x -condition {aresetn && !arvalid} araddr
+[Info] FXP_CMD_STATUS: The No. injectx properties generated: 1
+1
+foreach control {awready wready arready bvalid rvalid} {
+    fxp_assert -name known_$control -condition {aresetn} $control
+}
+[Info] FXP_CMD_STATUS: The No. nox properties generated: 1
+[Info] FXP_CMD_STATUS: The No. nox properties generated: 1
+[Info] FXP_CMD_STATUS: The No. nox properties generated: 1
+[Info] FXP_CMD_STATUS: The No. nox properties generated: 1
+[Info] FXP_CMD_STATUS: The No. nox properties generated: 1
+fxp_assert -name valid_bresp_known -condition {aresetn && bvalid} bresp
+[Info] FXP_CMD_STATUS: The No. nox properties generated: 1
+1
+fxp_assert -name valid_rresp_known -condition {aresetn && rvalid} rresp
+[Info] FXP_CMD_STATUS: The No. nox properties generated: 1
+1
+fxp_assert -name valid_rdata_known -condition {aresetn && rvalid} rdata
+[Info] FXP_CMD_STATUS: The No. nox properties generated: 1
+1
+check_fv -block
+[Info] FORMAL_I_CREATE: Create Formal Model:axi_lite_baseline.
+[Info] FORMAL_I_RUN: Starting formal verification for check_fv
+	  Id: 0  Goals: 20  Constraints: 0  Block Mode: true
+[Info] LIC_UNUSED_WORKERS: 8 unused worker(s) based 1 licenses needed to support 4 workers requested.
+	Use 'set_grid_usage' to maximize worker usage and improve performance, if there are sufficient compute resources to support more workers.
+	Each runtime license supports 12 workers.
+[Info] LIC_RT_CHECKOUT: VC Formal run time license checkout. Base:1  FXP:1.
+[Info] TW_INFO_MSG: Starting rewrite (rw1_1) command at 2026-12-04::14:26:28.
+[Info] BITLEVEL_MODEL_STATS: Generated model with 11326 gates, 289 inputs, 421 registers, 0 initial constraints, 0 constraints.
+[Info] TW_INFO_MSG: Proof rw1_1 gates : 11326 inputs : 289 reg : 421 initConst : 0 invarConst : 0 .
+[Info] TW_INFO_MSG: Finished rewrite (rw1_1) command in 2 seconds.
+[Info] TW_INFO_MSG: Starting v3 refine (rw1_1) command at 2026-12-04::14:26:30.
+[Info] TW_INFO_MSG: Finished refine (rw1_1) command in 1 seconds.
+1
+redirect -file fxp_results.rpt {report_fv -list}
+redirect -file fxp_details.rpt {report_fv -verbose}
+puts "WEEK4_FORMAL_REPORTS_READY FXP $variant"
+WEEK4_FORMAL_REPORTS_READY FXP baseline

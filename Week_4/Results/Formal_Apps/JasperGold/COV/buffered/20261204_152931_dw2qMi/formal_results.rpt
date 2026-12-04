@@ -1,0 +1,204 @@
+
+==============================================================
+    Jasper Verification Results
+==============================================================
+    2024.06p002 64 bits for Linux64 3.10.0-1160.21.1.el7.x86_64
+    Host Name: mo.ece.pdx.edu
+    User Name: sambhup
+    Printed on: Friday, Dec 4, 2026 03:29:55 PM PST
+    Working Directory: /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Results/Formal_Apps/JasperGold/COV/buffered/20261204_152931_dw2qMi
+
+
+==============================================================
+SUMMARY
+==============================================================
+    Total Tasks           : 1
+    Total Properties      : 163
+          assumptions     : 3                   
+           - approved     : 0                   ( 0.0% )
+           - temporary    : 3                   ( 100.0% )
+          assertions      : 44                  
+           - proven       : 44                  ( 100.0% )
+           - marked_proven: 0                   ( 0.0% )
+           - cex          : 0                   ( 0.0% )
+           - ar_cex       : 0                   ( 0.0% )
+           - undetermined : 0                   ( 0.0% )
+           - unprocessed  : 0                   ( 0.0% )
+           - error        : 0                   ( 0.0% )
+          covers          : 116                 
+           - unreachable  : 0                   ( 0.0% )
+           - covered      : 116                 ( 100.0% )
+           - ar_covered   : 0                   ( 0.0% )
+           - undetermined : 0                   ( 0.0% )
+           - unprocessed  : 0                   ( 0.0% )
+           - error        : 0                   ( 0.0% )
+
+==============================================================
+RESULTS
+==============================================================
+
+----------------------------------------------------------------------------------------------------------------------------------------------
+       Name                                                                                  |    Result    |  Engine  |  Bound  |  Time    
+----------------------------------------------------------------------------------------------------------------------------------------------
+
+---[ <embedded> ]-----------------------------------------------------------------------------------------------------------------------------
+[1]   axi_lite_fpv.a_write_admission                                                              proven          N      Infinite    0.318 s      
+[2]   axi_lite_fpv.a_write_admission:witness1                                                     covered         PRE           1    0.000 s      
+[3]   axi_lite_fpv.a_write_accounting                                                             proven          N      Infinite    0.000 s      
+[4]   axi_lite_fpv.a_write_accounting:witness1                                                    covered         PRE           1    0.000 s      
+[5]   axi_lite_fpv.a_write_response_order                                                         proven          N      Infinite    0.320 s      
+[6]   axi_lite_fpv.a_write_response_order:witness1                                                covered         Ht            3    0.153 s      
+[7]   axi_lite_fpv.a_write_response_order:precondition1                                           covered         Ht            3    0.153 s      
+[8]   axi_lite_fpv.a_no_unpaired_b                                                                proven          Hp     Infinite    0.749 s      
+[9]   axi_lite_fpv.a_no_unpaired_b:witness1                                                       covered         Ht            3    0.153 s      
+[10]  axi_lite_fpv.a_no_unpaired_b:precondition1                                                  covered         Ht            3    0.153 s      
+[11]  axi_lite_fpv.a_aw_conservation                                                              proven          Hp     Infinite    0.750 s      
+[12]  axi_lite_fpv.a_aw_conservation:witness1                                                     covered         PRE           1    0.000 s      
+[13]  axi_lite_fpv.a_w_conservation                                                               proven          Hp     Infinite    0.750 s      
+[14]  axi_lite_fpv.a_w_conservation:witness1                                                      covered         PRE           1    0.000 s      
+[15]  axi_lite_fpv.a_commit_has_b                                                                 proven          Mpcustom4  Infinite  0.458 s    
+[16]  axi_lite_fpv.a_commit_has_b:witness1                                                        covered         Ht            3    0.153 s      
+[17]  axi_lite_fpv.a_commit_has_b:precondition1                                                   covered         Bm            2    0.028 s      
+[18]  axi_lite_fpv.a_read_admission                                                               proven          Mpcustom4  Infinite  0.276 s    
+[19]  axi_lite_fpv.a_read_admission:witness1                                                      covered         PRE           1    0.000 s      
+[20]  axi_lite_fpv.a_read_accounting                                                              proven          Mpcustom4  Infinite  0.276 s    
+[21]  axi_lite_fpv.a_read_accounting:witness1                                                     covered         PRE           1    0.000 s      
+[22]  axi_lite_fpv.a_read_value                                                                   proven          Mpcustom4  Infinite  7.077 s    
+[23]  axi_lite_fpv.a_read_value:witness1                                                          covered         Bm            2    0.044 s      
+[24]  axi_lite_fpv.a_read_value:precondition1                                                     covered         Bm            2    0.044 s      
+[25]  axi_lite_fpv.a_ar_has_r                                                                     proven          PRE    Infinite    0.000 s      
+[26]  axi_lite_fpv.a_ar_has_r:witness1                                                            covered         Bm            2    0.044 s      
+[27]  axi_lite_fpv.a_ar_has_r:precondition1                                                       covered         PRE           1    0.000 s      
+[28]  axi_lite_fpv.a_invalid_read                                                                 proven          Mpcustom4  Infinite  0.276 s    
+[29]  axi_lite_fpv.a_invalid_read:witness1                                                        covered         Bm            2    0.056 s      
+[30]  axi_lite_fpv.a_invalid_read:precondition1                                                   covered         PRE           1    0.000 s      
+[31]  axi_lite_fpv.a_collision_old_value                                                          proven          Mpcustom4  Infinite  7.078 s    
+[32]  axi_lite_fpv.a_collision_old_value:witness1                                                 covered         Ht            3    0.168 s      
+[33]  axi_lite_fpv.a_collision_old_value:precondition1                                            covered         Bm            2    0.066 s      
+[34]  axi_lite_fpv.c_aw_first                                                                     covered         Bm            2    0.077 s      
+[35]  axi_lite_fpv.c_w_first                                                                      covered         Bm            2    0.089 s      
+[36]  axi_lite_fpv.c_together                                                                     covered         PRE           1    0.000 s      
+[37]  axi_lite_fpv.c_b_stall_release                                                              covered         Mpcustom4         4  0.474 s    
+[38]  axi_lite_fpv.c_r_stall_release                                                              covered         L             3    0.321 s      
+[39]  axi_lite_fpv.c_collision                                                                    covered         Bm            2    0.100 s      
+[40]  axi_lite_fpv.c_invalid_write                                                                covered         Ht            3    0.153 s      
+[41]  axi_lite_fpv.c_invalid_read                                                                 covered         Bm            2    0.056 s      
+[42]  axi_lite_fpv.c_reset_busy                                                                   covered         L             4    0.300 s      
+[43]  axi_lite_fpv.g_word[0].c_write_readback                                                     covered         Ht            4    0.309 s      
+[44]  axi_lite_fpv.g_word[1].c_write_readback                                                     covered         Ht            4    0.319 s      
+[45]  axi_lite_fpv.g_word[2].c_write_readback                                                     covered         Ht            4    0.329 s      
+[46]  axi_lite_fpv.g_word[3].c_write_readback                                                     covered         Ht            4    0.339 s      
+[47]  axi_lite_fpv.g_mask[0].c_strobe_commit                                                      covered         Bm            2    0.028 s      
+[48]  axi_lite_fpv.g_mask[1].c_strobe_commit                                                      covered         Ht            2    0.004 s      
+[49]  axi_lite_fpv.g_mask[2].c_strobe_commit                                                      covered         Ht            2    0.015 s      
+[50]  axi_lite_fpv.g_mask[3].c_strobe_commit                                                      covered         Ht            2    0.026 s      
+[51]  axi_lite_fpv.g_mask[4].c_strobe_commit                                                      covered         Ht            2    0.035 s      
+[52]  axi_lite_fpv.g_mask[5].c_strobe_commit                                                      covered         Ht            2    0.046 s      
+[53]  axi_lite_fpv.g_mask[6].c_strobe_commit                                                      covered         Ht            2    0.056 s      
+[54]  axi_lite_fpv.g_mask[7].c_strobe_commit                                                      covered         Ht            2    0.065 s      
+[55]  axi_lite_fpv.g_mask[8].c_strobe_commit                                                      covered         Ht            2    0.075 s      
+[56]  axi_lite_fpv.g_mask[9].c_strobe_commit                                                      covered         Mpcustom4         2  0.169 s    
+[57]  axi_lite_fpv.g_mask[10].c_strobe_commit                                                     covered         Mpcustom4         2  0.159 s    
+[58]  axi_lite_fpv.g_mask[11].c_strobe_commit                                                     covered         Mpcustom4         2  0.148 s    
+[59]  axi_lite_fpv.g_mask[12].c_strobe_commit                                                     covered         Mpcustom4         2  0.138 s    
+[60]  axi_lite_fpv.g_mask[13].c_strobe_commit                                                     covered         Mpcustom4         2  0.128 s    
+[61]  axi_lite_fpv.g_mask[14].c_strobe_commit                                                     covered         Mpcustom4         2  0.117 s    
+[62]  axi_lite_fpv.g_mask[15].c_strobe_commit                                                     covered         Bm            2    0.100 s      
+[63]  axi_lite_fpv.g_buffered_covers.c_two_aw_first                                               covered         L             3    0.332 s      
+[64]  axi_lite_fpv.g_buffered_covers.c_two_w_first                                                covered         Ht            3    0.210 s      
+[65]  axi_lite_fpv.g_buffered_covers.c_pipeline                                                   covered         Ht            3    0.153 s      
+[66]  axi_lite_fpv.g_buffered_covers.c_full                                                       covered         Mpcustom4         5  0.576 s    
+[67]  axi_lite_fpv.g_buffered_covers.c_reset_full                                                 covered         Mpcustom4         7  0.749 s    
+[68]  axi_lite_fpv.dut.g_buffered.impl.aw_fifo.fifo_checks.a_occupancy                            proven          Mpcustom4  Infinite  0.277 s    
+[69]  axi_lite_fpv.dut.g_buffered.impl.aw_fifo.fifo_checks.a_occupancy:witness1                   covered         PRE           1    0.000 s      
+[70]  axi_lite_fpv.dut.g_buffered.impl.aw_fifo.fifo_checks.a_flags                                proven          PRE    Infinite    0.000 s      
+[71]  axi_lite_fpv.dut.g_buffered.impl.aw_fifo.fifo_checks.a_flags:witness1                       covered         PRE           1    0.000 s      
+[72]  axi_lite_fpv.dut.g_buffered.impl.aw_fifo.fifo_checks.a_no_overflow                          proven          Hp     Infinite    0.027 s      
+[73]  axi_lite_fpv.dut.g_buffered.impl.aw_fifo.fifo_checks.a_no_overflow:witness1                 covered         PRE           1    0.000 s      
+[74]  axi_lite_fpv.dut.g_buffered.impl.aw_fifo.fifo_checks.a_no_overflow:precondition1            covered         PRE           1    0.000 s      
+[75]  axi_lite_fpv.dut.g_buffered.impl.aw_fifo.fifo_checks.a_no_underflow                         proven          Hp     Infinite    0.028 s      
+[76]  axi_lite_fpv.dut.g_buffered.impl.aw_fifo.fifo_checks.a_no_underflow:witness1                covered         Bm            2    0.028 s      
+[77]  axi_lite_fpv.dut.g_buffered.impl.aw_fifo.fifo_checks.a_no_underflow:precondition1           covered         Bm            2    0.028 s      
+[78]  axi_lite_fpv.dut.g_buffered.impl.aw_fifo.fifo_checks.a_push_only                            proven          Mpcustom4  Infinite  0.277 s    
+[79]  axi_lite_fpv.dut.g_buffered.impl.aw_fifo.fifo_checks.a_push_only:witness1                   covered         Bm            2    0.028 s      
+[80]  axi_lite_fpv.dut.g_buffered.impl.aw_fifo.fifo_checks.a_push_only:precondition1              covered         PRE           1    0.000 s      
+[81]  axi_lite_fpv.dut.g_buffered.impl.aw_fifo.fifo_checks.a_pop_only                             proven          Mpcustom4  Infinite  0.277 s    
+[82]  axi_lite_fpv.dut.g_buffered.impl.aw_fifo.fifo_checks.a_pop_only:witness1                    covered         Ht            3    0.168 s      
+[83]  axi_lite_fpv.dut.g_buffered.impl.aw_fifo.fifo_checks.a_pop_only:precondition1               covered         Bm            2    0.028 s      
+[84]  axi_lite_fpv.dut.g_buffered.impl.aw_fifo.fifo_checks.a_count_hold                           proven          Mpcustom4  Infinite  0.278 s    
+[85]  axi_lite_fpv.dut.g_buffered.impl.aw_fifo.fifo_checks.a_count_hold:witness1                  covered         Bm            2    0.089 s      
+[86]  axi_lite_fpv.dut.g_buffered.impl.aw_fifo.fifo_checks.a_count_hold:precondition1             covered         Hp            1    0.042 s      
+[87]  axi_lite_fpv.dut.g_buffered.impl.aw_fifo.fifo_checks.a_head_hold                            proven          Mpcustom4  Infinite  0.606 s    
+[88]  axi_lite_fpv.dut.g_buffered.impl.aw_fifo.fifo_checks.a_head_hold:witness1                   covered         L             3    0.332 s      
+[89]  axi_lite_fpv.dut.g_buffered.impl.aw_fifo.fifo_checks.a_head_hold:precondition1              covered         Bm            2    0.077 s      
+[90]  axi_lite_fpv.dut.g_buffered.impl.aw_fifo.fifo_checks.a_reset_empty                          proven          Mpcustom4  Infinite  0.278 s    
+[91]  axi_lite_fpv.dut.g_buffered.impl.aw_fifo.fifo_checks.a_reset_empty:witness1                 covered         Bm            2    0.014 s      
+[92]  axi_lite_fpv.dut.g_buffered.impl.aw_fifo.fifo_checks.a_reset_empty:precondition1            covered         PRE           1    0.000 s      
+[93]  axi_lite_fpv.dut.g_buffered.impl.w_fifo.fifo_checks.a_occupancy                             proven          Mpcustom4  Infinite  0.278 s    
+[94]  axi_lite_fpv.dut.g_buffered.impl.w_fifo.fifo_checks.a_occupancy:witness1                    covered         PRE           1    0.000 s      
+[95]  axi_lite_fpv.dut.g_buffered.impl.w_fifo.fifo_checks.a_flags                                 proven          PRE    Infinite    0.000 s      
+[96]  axi_lite_fpv.dut.g_buffered.impl.w_fifo.fifo_checks.a_flags:witness1                        covered         PRE           1    0.000 s      
+[97]  axi_lite_fpv.dut.g_buffered.impl.w_fifo.fifo_checks.a_no_overflow                           proven          Hp     Infinite    0.029 s      
+[98]  axi_lite_fpv.dut.g_buffered.impl.w_fifo.fifo_checks.a_no_overflow:witness1                  covered         PRE           1    0.000 s      
+[99]  axi_lite_fpv.dut.g_buffered.impl.w_fifo.fifo_checks.a_no_overflow:precondition1             covered         PRE           1    0.000 s      
+[100] axi_lite_fpv.dut.g_buffered.impl.w_fifo.fifo_checks.a_no_underflow                          proven          Hp     Infinite    0.030 s      
+[101] axi_lite_fpv.dut.g_buffered.impl.w_fifo.fifo_checks.a_no_underflow:witness1                 covered         Bm            2    0.028 s      
+[102] axi_lite_fpv.dut.g_buffered.impl.w_fifo.fifo_checks.a_no_underflow:precondition1            covered         Bm            2    0.028 s      
+[103] axi_lite_fpv.dut.g_buffered.impl.w_fifo.fifo_checks.a_push_only                             proven          Mpcustom4  Infinite  0.278 s    
+[104] axi_lite_fpv.dut.g_buffered.impl.w_fifo.fifo_checks.a_push_only:witness1                    covered         Bm            2    0.028 s      
+[105] axi_lite_fpv.dut.g_buffered.impl.w_fifo.fifo_checks.a_push_only:precondition1               covered         PRE           1    0.000 s      
+[106] axi_lite_fpv.dut.g_buffered.impl.w_fifo.fifo_checks.a_pop_only                              proven          Mpcustom4  Infinite  0.279 s    
+[107] axi_lite_fpv.dut.g_buffered.impl.w_fifo.fifo_checks.a_pop_only:witness1                     covered         Bm            3    0.431 s      
+[108] axi_lite_fpv.dut.g_buffered.impl.w_fifo.fifo_checks.a_pop_only:precondition1                covered         Bm            2    0.028 s      
+[109] axi_lite_fpv.dut.g_buffered.impl.w_fifo.fifo_checks.a_count_hold                            proven          Mpcustom4  Infinite  0.279 s    
+[110] axi_lite_fpv.dut.g_buffered.impl.w_fifo.fifo_checks.a_count_hold:witness1                   covered         Bm            2    0.077 s      
+[111] axi_lite_fpv.dut.g_buffered.impl.w_fifo.fifo_checks.a_count_hold:precondition1              covered         Hp            1    0.050 s      
+[112] axi_lite_fpv.dut.g_buffered.impl.w_fifo.fifo_checks.a_head_hold                             proven          Mpcustom4  Infinite  0.854 s    
+[113] axi_lite_fpv.dut.g_buffered.impl.w_fifo.fifo_checks.a_head_hold:witness1                    covered         L             3    0.195 s      
+[114] axi_lite_fpv.dut.g_buffered.impl.w_fifo.fifo_checks.a_head_hold:precondition1               covered         Bm            2    0.089 s      
+[115] axi_lite_fpv.dut.g_buffered.impl.w_fifo.fifo_checks.a_reset_empty                           proven          Mpcustom4  Infinite  0.279 s    
+[116] axi_lite_fpv.dut.g_buffered.impl.w_fifo.fifo_checks.a_reset_empty:witness1                  covered         Bm            2    0.014 s      
+[117] axi_lite_fpv.dut.g_buffered.impl.w_fifo.fifo_checks.a_reset_empty:precondition1             covered         PRE           1    0.000 s      
+[118] axi_lite_fpv.dut.g_buffered.impl.b_fifo.fifo_checks.a_occupancy                             proven          Mpcustom4  Infinite  0.280 s    
+[119] axi_lite_fpv.dut.g_buffered.impl.b_fifo.fifo_checks.a_occupancy:witness1                    covered         PRE           1    0.000 s      
+[120] axi_lite_fpv.dut.g_buffered.impl.b_fifo.fifo_checks.a_flags                                 proven          PRE    Infinite    0.000 s      
+[121] axi_lite_fpv.dut.g_buffered.impl.b_fifo.fifo_checks.a_flags:witness1                        covered         PRE           1    0.000 s      
+[122] axi_lite_fpv.dut.g_buffered.impl.b_fifo.fifo_checks.a_no_overflow                           proven          PRE    Infinite    0.000 s      
+[123] axi_lite_fpv.dut.g_buffered.impl.b_fifo.fifo_checks.a_no_overflow:witness1                  covered         Bm            2    0.028 s      
+[124] axi_lite_fpv.dut.g_buffered.impl.b_fifo.fifo_checks.a_no_overflow:precondition1             covered         Bm            2    0.028 s      
+[125] axi_lite_fpv.dut.g_buffered.impl.b_fifo.fifo_checks.a_no_underflow                          proven          Hp     Infinite    0.030 s      
+[126] axi_lite_fpv.dut.g_buffered.impl.b_fifo.fifo_checks.a_no_underflow:witness1                 covered         Ht            3    0.153 s      
+[127] axi_lite_fpv.dut.g_buffered.impl.b_fifo.fifo_checks.a_no_underflow:precondition1            covered         Ht            3    0.153 s      
+[128] axi_lite_fpv.dut.g_buffered.impl.b_fifo.fifo_checks.a_push_only                             proven          Mpcustom4  Infinite  0.280 s    
+[129] axi_lite_fpv.dut.g_buffered.impl.b_fifo.fifo_checks.a_push_only:witness1                    covered         Ht            3    0.153 s      
+[130] axi_lite_fpv.dut.g_buffered.impl.b_fifo.fifo_checks.a_push_only:precondition1               covered         Bm            2    0.028 s      
+[131] axi_lite_fpv.dut.g_buffered.impl.b_fifo.fifo_checks.a_pop_only                              proven          Mpcustom4  Infinite  0.280 s    
+[132] axi_lite_fpv.dut.g_buffered.impl.b_fifo.fifo_checks.a_pop_only:witness1                     covered         Mpcustom4         4  0.485 s    
+[133] axi_lite_fpv.dut.g_buffered.impl.b_fifo.fifo_checks.a_pop_only:precondition1                covered         Ht            3    0.168 s      
+[134] axi_lite_fpv.dut.g_buffered.impl.b_fifo.fifo_checks.a_count_hold                            proven          Mpcustom4  Infinite  0.281 s    
+[135] axi_lite_fpv.dut.g_buffered.impl.b_fifo.fifo_checks.a_count_hold:witness1                   covered         Bm            2    0.028 s      
+[136] axi_lite_fpv.dut.g_buffered.impl.b_fifo.fifo_checks.a_count_hold:precondition1              covered         PRE           1    0.000 s      
+[137] axi_lite_fpv.dut.g_buffered.impl.b_fifo.fifo_checks.a_head_hold                             proven          Mpcustom4  Infinite  0.761 s    
+[138] axi_lite_fpv.dut.g_buffered.impl.b_fifo.fifo_checks.a_head_hold:witness1                    covered         Mpcustom4         4  0.474 s    
+[139] axi_lite_fpv.dut.g_buffered.impl.b_fifo.fifo_checks.a_head_hold:precondition1               covered         Bm            3    0.442 s      
+[140] axi_lite_fpv.dut.g_buffered.impl.b_fifo.fifo_checks.a_reset_empty                           proven          Mpcustom4  Infinite  0.281 s    
+[141] axi_lite_fpv.dut.g_buffered.impl.b_fifo.fifo_checks.a_reset_empty:witness1                  covered         Bm            2    0.014 s      
+[142] axi_lite_fpv.dut.g_buffered.impl.b_fifo.fifo_checks.a_reset_empty:precondition1             covered         PRE           1    0.000 s      
+[143] axi_lite_fpv.protocol_checks.g_assumptions.m_aw_hold:witness1                               covered         L             4    0.345 s      
+[144] axi_lite_fpv.protocol_checks.g_assumptions.m_aw_hold:precondition1                          covered         L             3    0.345 s      
+[145] axi_lite_fpv.protocol_checks.g_assumptions.m_w_hold:witness1                                covered         Mpcustom4         4  0.544 s    
+[146] axi_lite_fpv.protocol_checks.g_assumptions.m_w_hold:precondition1                           covered         Ht            3    0.210 s      
+[147] axi_lite_fpv.protocol_checks.g_assumptions.m_ar_hold:witness1                               covered         Mpcustom4         3  0.462 s    
+[148] axi_lite_fpv.protocol_checks.g_assumptions.m_ar_hold:precondition1                          covered         Mpcustom4         2  0.104 s    
+[149] axi_lite_fpv.protocol_checks.a_b_hold                                                       proven          Mpcustom4  Infinite  0.761 s    
+[150] axi_lite_fpv.protocol_checks.a_b_hold:witness1                                              covered         Mpcustom4         4  0.474 s    
+[151] axi_lite_fpv.protocol_checks.a_b_hold:precondition1                                         covered         Bm            3    0.442 s      
+[152] axi_lite_fpv.protocol_checks.a_r_hold                                                       proven          Mpcustom4  Infinite  0.281 s    
+[153] axi_lite_fpv.protocol_checks.a_r_hold:witness1                                              covered         L             3    0.310 s      
+[154] axi_lite_fpv.protocol_checks.a_r_hold:precondition1                                         covered         Mpcustom4         2  0.104 s    
+[155] axi_lite_fpv.protocol_checks.a_reset_ready                                                  proven          Hp     Infinite    0.031 s      
+[156] axi_lite_fpv.protocol_checks.a_reset_ready:witness1                                         covered         PRE           1    0.000 s      
+[157] axi_lite_fpv.protocol_checks.a_reset_ready:precondition1                                    covered         PRE           1    0.000 s      
+[158] axi_lite_fpv.protocol_checks.a_reset_responses                                              proven          Mpcustom4  Infinite  0.281 s    
+[159] axi_lite_fpv.protocol_checks.a_reset_responses:witness1                                     covered         Bm            2    0.014 s      
+[160] axi_lite_fpv.protocol_checks.a_reset_responses:precondition1                                covered         PRE           1    0.000 s      

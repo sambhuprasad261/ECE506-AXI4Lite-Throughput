@@ -1,0 +1,4 @@
+Command Line: /pkgs/synopsys/current/vc_static/verdi/platform/LINUXAMD64/bin/Novas -vcst -vcstOpts {-demo -file /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/VC_Formal/FPV/run.tcl -prompt vcf -mode64 -fmode _default -new_verdi_comm} -lca
+uname(Linux mo.ece.pdx.edu 3.10.0-1160.119.1.el7.x86_64 #1 SMP Tue Jun 4 14:43:51 UTC 2024 x86_64)
+Disabled AskUser2 Message (Response 0): Close all windows and exit verdi?
+au time 112.458100 24.475330 3.202445 delta 467890176 467890176 total 1152991232 1152991232

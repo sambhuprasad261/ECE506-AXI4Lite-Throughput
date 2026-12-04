@@ -1,0 +1,105 @@
+
+  Summary Results
+   Property Summary: AEP
+   -----------------
+   > Constraint
+     - # found        : 1
+
+   AEP Summary: AEP
+   ------------
+   > Assertion
+     - # found        : 6
+     - # proven       : 6
+
+
+  Verbose Results
+   Property Verbose List:
+   ----------------------
+   > Constraint
+     # Constraint: 1
+     > ID: [6] constrained 
+      - name          : constant_6
+      - type          : constconstraint
+      - expression    : aresetn==1
+      - usage         : assume
+
+
+   Verbose AEP List:
+   -----------------
+   > AEP
+     # AEP: 6
+     > ID: [0] proven 
+      - name          : axi_lite_baseline.bounds_check_0_regs_i
+      - type          : bounds_check
+      - expression    : regs[i]
+      - bounds_check_index: i
+      - usage         : assert
+      - update_time   : 14:25:43 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:46
+      - engine        : t1
+
+     > ID: [1] proven 
+      - name          : axi_lite_baseline.bounds_check_1_saved_strb_lane
+      - type          : bounds_check
+      - expression    : saved_strb[lane]
+      - bounds_check_index: lane
+      - usage         : assert
+      - update_time   : 14:25:43 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:75
+      - engine        : t1
+
+     > ID: [2] proven 
+      - name          : axi_lite_baseline.bounds_check_2_regs_saved_addr_3_2
+      - type          : bounds_check
+      - expression    : regs[saved_addr[3:2]][(8 * lane)+:8]
+      - bounds_check_index: saved_addr[3:2]
+      - usage         : assert
+      - update_time   : 14:25:43 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:76
+      - engine        : t1
+
+     > ID: [3] proven 
+      - name          : axi_lite_baseline.bounds_check_3_regs_8_mul_lane_
+      - type          : bounds_check
+      - expression    : regs[saved_addr[3:2]][(8 * lane)+:8]
+      - bounds_check_index: (8 * lane)
+      - usage         : assert
+      - update_time   : 14:25:43 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:76
+      - engine        : t1
+
+     > ID: [4] proven 
+      - name          : axi_lite_baseline.bounds_check_4_saved_data_8_mul_lane_
+      - type          : bounds_check
+      - expression    : saved_data[(8 * lane)+:8]
+      - bounds_check_index: (8 * lane)
+      - usage         : assert
+      - update_time   : 14:25:43 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:76
+      - engine        : t1
+
+     > ID: [5] proven 
+      - name          : axi_lite_baseline.bounds_check_5_regs_araddr_3_2
+      - type          : bounds_check
+      - expression    : regs[araddr[3:2]]
+      - bounds_check_index: araddr[3:2]
+      - usage         : assert
+      - update_time   : 14:25:43 - Dec 04
+      - elapsed_time  : 00:00:01
+      - converge_time : 00:00:00
+      - location      : /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv:86
+      - engine        : t1
+
+
+
+

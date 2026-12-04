@@ -1,0 +1,47 @@
+
+  Summary Results
+   Property Summary: FXP
+   -----------------
+   > Vacuity
+     - # found        : 12
+     - # non_vacuous  : 12
+
+   > Constraint
+     - # found        : 8
+
+   Xprop Property Summary: FXP
+   -----------------------
+   > Assertion
+     - # found        : 8
+     - # proven       : 8
+
+
+  List Results
+   Property List:
+   --------------
+   > Constraint
+     # Constraint: 8
+     [   1] constrained                             -  _fxp_1_oba_axi_lite_baseline_0 - INJECTX_OBA( axi_lite_baseline )
+     [   2] constrained                             -  _fxp_1_undef_axi_lite_baseline_1 - INJECTX_UNDEF( axi_lite_baseline )
+     [   3] constrained                             -  _fxp_1_xassign_axi_lite_baseline_2 - INJECTX_XASSIGN( axi_lite_baseline )
+     [   4] constrained              (non_vacuous)  -  idle_awaddr_x_awaddr_3 - (aresetn && !awvalid) -> INJECTX( awaddr )
+     [   5] constrained              (non_vacuous)  -  idle_wdata_x_wdata_4 - (aresetn && !wvalid) -> INJECTX( wdata )
+     [   6] constrained              (non_vacuous)  -  idle_wstrb_x_wstrb_5 - (aresetn && !wvalid) -> INJECTX( wstrb )
+     [   7] constrained              (non_vacuous)  -  idle_araddr_x_araddr_6 - (aresetn && !arvalid) -> INJECTX( araddr )
+     [   0] constrained                             -  constant_0 - aresetn==1
+
+   Xprop Property List:
+   --------------------
+   > Assertion
+     # Assertion: 8
+     [   8] proven                   (non_vacuous)  -  known_awready_awready_0 - (aresetn) -> NOX( awready )
+     [   9] proven                   (non_vacuous)  -  known_wready_wready_1 - (aresetn) -> NOX( wready )
+     [  10] proven                   (non_vacuous)  -  known_arready_arready_2 - (aresetn) -> NOX( arready )
+     [  11] proven                   (non_vacuous)  -  known_bvalid_bvalid_3 - (aresetn) -> NOX( bvalid )
+     [  12] proven                   (non_vacuous)  -  known_rvalid_rvalid_4 - (aresetn) -> NOX( rvalid )
+     [  13] proven                   (non_vacuous)  -  valid_bresp_known_bresp_5 - (aresetn && bvalid) -> NOX( bresp )
+     [  14] proven                   (non_vacuous)  -  valid_rresp_known_rresp_6 - (aresetn && rvalid) -> NOX( rresp )
+     [  15] proven                   (non_vacuous)  -  valid_rdata_known_rdata_7 - (aresetn && rvalid) -> NOX( rdata )
+
+
+
