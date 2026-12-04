@@ -1,0 +1,375 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 10
+Design : axi_lite_buffered
+Version: Q-2019.12-SP3
+Date   : Fri Dec  4 00:39:52 2026
+****************************************
+
+Operating Conditions: typical   Library: osu05_stdcells
+Wire Load Model Mode: top
+
+  Startpoint: w_fifo/head_reg
+              (rising edge-triggered flip-flop clocked by aclk)
+  Endpoint: regs_reg[0][9]
+            (rising edge-triggered flip-flop clocked by aclk)
+  Path Group: aclk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock aclk (rise edge)                 0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  w_fifo/head_reg/CLK (DFFSR)            0.0000     0.0000 r
+  w_fifo/head_reg/Q (DFFSR)              1.2830     1.2830 f
+  w_fifo/U112/Y (INVX2)                  0.2177     1.5006 r
+  w_fifo/U101/Y (BUFX2)                  0.3010     1.8016 r
+  w_fifo/U69/Y (INVX2)                   0.9080     2.7096 f
+  w_fifo/U27/Y (OAI22X1)                 0.3514     3.0610 r
+  w_fifo/out_data[1] (fifo2_WIDTH36)     0.0000     3.0610 r
+  U338/Y (NAND2X1)                       0.7485     3.8096 f
+  U318/Y (OAI21X1)                       0.2978     4.1074 r
+  regs_reg[0][9]/D (DFFSR)               0.0000     4.1074 r
+  data arrival time                                 4.1074
+
+  clock aclk (rise edge)                10.0000    10.0000
+  clock network delay (ideal)            0.0000    10.0000
+  clock uncertainty                     -0.2000     9.8000
+  regs_reg[0][9]/CLK (DFFSR)             0.0000     9.8000 r
+  library setup time                    -0.2382     9.5618
+  data required time                                9.5618
+  -----------------------------------------------------------
+  data required time                                9.5618
+  data arrival time                                -4.1074
+  -----------------------------------------------------------
+  slack (MET)                                       5.4544
+
+
+  Startpoint: w_fifo/head_reg
+              (rising edge-triggered flip-flop clocked by aclk)
+  Endpoint: regs_reg[0][8]
+            (rising edge-triggered flip-flop clocked by aclk)
+  Path Group: aclk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock aclk (rise edge)                 0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  w_fifo/head_reg/CLK (DFFSR)            0.0000     0.0000 r
+  w_fifo/head_reg/Q (DFFSR)              1.2830     1.2830 f
+  w_fifo/U112/Y (INVX2)                  0.2177     1.5006 r
+  w_fifo/U101/Y (BUFX2)                  0.3010     1.8016 r
+  w_fifo/U69/Y (INVX2)                   0.9080     2.7096 f
+  w_fifo/U27/Y (OAI22X1)                 0.3514     3.0610 r
+  w_fifo/out_data[1] (fifo2_WIDTH36)     0.0000     3.0610 r
+  U338/Y (NAND2X1)                       0.7485     3.8096 f
+  U315/Y (OAI21X1)                       0.2978     4.1074 r
+  regs_reg[0][8]/D (DFFSR)               0.0000     4.1074 r
+  data arrival time                                 4.1074
+
+  clock aclk (rise edge)                10.0000    10.0000
+  clock network delay (ideal)            0.0000    10.0000
+  clock uncertainty                     -0.2000     9.8000
+  regs_reg[0][8]/CLK (DFFSR)             0.0000     9.8000 r
+  library setup time                    -0.2382     9.5618
+  data required time                                9.5618
+  -----------------------------------------------------------
+  data required time                                9.5618
+  data arrival time                                -4.1074
+  -----------------------------------------------------------
+  slack (MET)                                       5.4544
+
+
+  Startpoint: w_fifo/head_reg
+              (rising edge-triggered flip-flop clocked by aclk)
+  Endpoint: regs_reg[0][7]
+            (rising edge-triggered flip-flop clocked by aclk)
+  Path Group: aclk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock aclk (rise edge)                 0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  w_fifo/head_reg/CLK (DFFSR)            0.0000     0.0000 r
+  w_fifo/head_reg/Q (DFFSR)              1.2830     1.2830 f
+  w_fifo/U112/Y (INVX2)                  0.2177     1.5006 r
+  w_fifo/U101/Y (BUFX2)                  0.3010     1.8016 r
+  w_fifo/U69/Y (INVX2)                   0.9080     2.7096 f
+  w_fifo/U38/Y (OAI22X1)                 0.3514     3.0610 r
+  w_fifo/out_data[0] (fifo2_WIDTH36)     0.0000     3.0610 r
+  U313/Y (NAND2X1)                       0.7485     3.8096 f
+  U311/Y (OAI21X1)                       0.2978     4.1074 r
+  regs_reg[0][7]/D (DFFSR)               0.0000     4.1074 r
+  data arrival time                                 4.1074
+
+  clock aclk (rise edge)                10.0000    10.0000
+  clock network delay (ideal)            0.0000    10.0000
+  clock uncertainty                     -0.2000     9.8000
+  regs_reg[0][7]/CLK (DFFSR)             0.0000     9.8000 r
+  library setup time                    -0.2382     9.5618
+  data required time                                9.5618
+  -----------------------------------------------------------
+  data required time                                9.5618
+  data arrival time                                -4.1074
+  -----------------------------------------------------------
+  slack (MET)                                       5.4544
+
+
+  Startpoint: w_fifo/head_reg
+              (rising edge-triggered flip-flop clocked by aclk)
+  Endpoint: regs_reg[0][6]
+            (rising edge-triggered flip-flop clocked by aclk)
+  Path Group: aclk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock aclk (rise edge)                 0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  w_fifo/head_reg/CLK (DFFSR)            0.0000     0.0000 r
+  w_fifo/head_reg/Q (DFFSR)              1.2830     1.2830 f
+  w_fifo/U112/Y (INVX2)                  0.2177     1.5006 r
+  w_fifo/U101/Y (BUFX2)                  0.3010     1.8016 r
+  w_fifo/U69/Y (INVX2)                   0.9080     2.7096 f
+  w_fifo/U38/Y (OAI22X1)                 0.3514     3.0610 r
+  w_fifo/out_data[0] (fifo2_WIDTH36)     0.0000     3.0610 r
+  U313/Y (NAND2X1)                       0.7485     3.8096 f
+  U308/Y (OAI21X1)                       0.2978     4.1074 r
+  regs_reg[0][6]/D (DFFSR)               0.0000     4.1074 r
+  data arrival time                                 4.1074
+
+  clock aclk (rise edge)                10.0000    10.0000
+  clock network delay (ideal)            0.0000    10.0000
+  clock uncertainty                     -0.2000     9.8000
+  regs_reg[0][6]/CLK (DFFSR)             0.0000     9.8000 r
+  library setup time                    -0.2382     9.5618
+  data required time                                9.5618
+  -----------------------------------------------------------
+  data required time                                9.5618
+  data arrival time                                -4.1074
+  -----------------------------------------------------------
+  slack (MET)                                       5.4544
+
+
+  Startpoint: w_fifo/head_reg
+              (rising edge-triggered flip-flop clocked by aclk)
+  Endpoint: regs_reg[0][5]
+            (rising edge-triggered flip-flop clocked by aclk)
+  Path Group: aclk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock aclk (rise edge)                 0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  w_fifo/head_reg/CLK (DFFSR)            0.0000     0.0000 r
+  w_fifo/head_reg/Q (DFFSR)              1.2830     1.2830 f
+  w_fifo/U112/Y (INVX2)                  0.2177     1.5006 r
+  w_fifo/U101/Y (BUFX2)                  0.3010     1.8016 r
+  w_fifo/U69/Y (INVX2)                   0.9080     2.7096 f
+  w_fifo/U38/Y (OAI22X1)                 0.3514     3.0610 r
+  w_fifo/out_data[0] (fifo2_WIDTH36)     0.0000     3.0610 r
+  U313/Y (NAND2X1)                       0.7485     3.8096 f
+  U305/Y (OAI21X1)                       0.2978     4.1074 r
+  regs_reg[0][5]/D (DFFSR)               0.0000     4.1074 r
+  data arrival time                                 4.1074
+
+  clock aclk (rise edge)                10.0000    10.0000
+  clock network delay (ideal)            0.0000    10.0000
+  clock uncertainty                     -0.2000     9.8000
+  regs_reg[0][5]/CLK (DFFSR)             0.0000     9.8000 r
+  library setup time                    -0.2382     9.5618
+  data required time                                9.5618
+  -----------------------------------------------------------
+  data required time                                9.5618
+  data arrival time                                -4.1074
+  -----------------------------------------------------------
+  slack (MET)                                       5.4544
+
+
+  Startpoint: w_fifo/head_reg
+              (rising edge-triggered flip-flop clocked by aclk)
+  Endpoint: regs_reg[0][4]
+            (rising edge-triggered flip-flop clocked by aclk)
+  Path Group: aclk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock aclk (rise edge)                 0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  w_fifo/head_reg/CLK (DFFSR)            0.0000     0.0000 r
+  w_fifo/head_reg/Q (DFFSR)              1.2830     1.2830 f
+  w_fifo/U112/Y (INVX2)                  0.2177     1.5006 r
+  w_fifo/U101/Y (BUFX2)                  0.3010     1.8016 r
+  w_fifo/U69/Y (INVX2)                   0.9080     2.7096 f
+  w_fifo/U38/Y (OAI22X1)                 0.3514     3.0610 r
+  w_fifo/out_data[0] (fifo2_WIDTH36)     0.0000     3.0610 r
+  U313/Y (NAND2X1)                       0.7485     3.8096 f
+  U302/Y (OAI21X1)                       0.2978     4.1074 r
+  regs_reg[0][4]/D (DFFSR)               0.0000     4.1074 r
+  data arrival time                                 4.1074
+
+  clock aclk (rise edge)                10.0000    10.0000
+  clock network delay (ideal)            0.0000    10.0000
+  clock uncertainty                     -0.2000     9.8000
+  regs_reg[0][4]/CLK (DFFSR)             0.0000     9.8000 r
+  library setup time                    -0.2382     9.5618
+  data required time                                9.5618
+  -----------------------------------------------------------
+  data required time                                9.5618
+  data arrival time                                -4.1074
+  -----------------------------------------------------------
+  slack (MET)                                       5.4544
+
+
+  Startpoint: w_fifo/head_reg
+              (rising edge-triggered flip-flop clocked by aclk)
+  Endpoint: regs_reg[0][3]
+            (rising edge-triggered flip-flop clocked by aclk)
+  Path Group: aclk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock aclk (rise edge)                 0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  w_fifo/head_reg/CLK (DFFSR)            0.0000     0.0000 r
+  w_fifo/head_reg/Q (DFFSR)              1.2830     1.2830 f
+  w_fifo/U112/Y (INVX2)                  0.2177     1.5006 r
+  w_fifo/U101/Y (BUFX2)                  0.3010     1.8016 r
+  w_fifo/U69/Y (INVX2)                   0.9080     2.7096 f
+  w_fifo/U38/Y (OAI22X1)                 0.3514     3.0610 r
+  w_fifo/out_data[0] (fifo2_WIDTH36)     0.0000     3.0610 r
+  U313/Y (NAND2X1)                       0.7485     3.8096 f
+  U299/Y (OAI21X1)                       0.2978     4.1074 r
+  regs_reg[0][3]/D (DFFSR)               0.0000     4.1074 r
+  data arrival time                                 4.1074
+
+  clock aclk (rise edge)                10.0000    10.0000
+  clock network delay (ideal)            0.0000    10.0000
+  clock uncertainty                     -0.2000     9.8000
+  regs_reg[0][3]/CLK (DFFSR)             0.0000     9.8000 r
+  library setup time                    -0.2382     9.5618
+  data required time                                9.5618
+  -----------------------------------------------------------
+  data required time                                9.5618
+  data arrival time                                -4.1074
+  -----------------------------------------------------------
+  slack (MET)                                       5.4544
+
+
+  Startpoint: w_fifo/head_reg
+              (rising edge-triggered flip-flop clocked by aclk)
+  Endpoint: regs_reg[0][2]
+            (rising edge-triggered flip-flop clocked by aclk)
+  Path Group: aclk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock aclk (rise edge)                 0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  w_fifo/head_reg/CLK (DFFSR)            0.0000     0.0000 r
+  w_fifo/head_reg/Q (DFFSR)              1.2830     1.2830 f
+  w_fifo/U112/Y (INVX2)                  0.2177     1.5006 r
+  w_fifo/U101/Y (BUFX2)                  0.3010     1.8016 r
+  w_fifo/U69/Y (INVX2)                   0.9080     2.7096 f
+  w_fifo/U38/Y (OAI22X1)                 0.3514     3.0610 r
+  w_fifo/out_data[0] (fifo2_WIDTH36)     0.0000     3.0610 r
+  U313/Y (NAND2X1)                       0.7485     3.8096 f
+  U296/Y (OAI21X1)                       0.2978     4.1074 r
+  regs_reg[0][2]/D (DFFSR)               0.0000     4.1074 r
+  data arrival time                                 4.1074
+
+  clock aclk (rise edge)                10.0000    10.0000
+  clock network delay (ideal)            0.0000    10.0000
+  clock uncertainty                     -0.2000     9.8000
+  regs_reg[0][2]/CLK (DFFSR)             0.0000     9.8000 r
+  library setup time                    -0.2382     9.5618
+  data required time                                9.5618
+  -----------------------------------------------------------
+  data required time                                9.5618
+  data arrival time                                -4.1074
+  -----------------------------------------------------------
+  slack (MET)                                       5.4544
+
+
+  Startpoint: w_fifo/head_reg
+              (rising edge-triggered flip-flop clocked by aclk)
+  Endpoint: regs_reg[0][1]
+            (rising edge-triggered flip-flop clocked by aclk)
+  Path Group: aclk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock aclk (rise edge)                 0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  w_fifo/head_reg/CLK (DFFSR)            0.0000     0.0000 r
+  w_fifo/head_reg/Q (DFFSR)              1.2830     1.2830 f
+  w_fifo/U112/Y (INVX2)                  0.2177     1.5006 r
+  w_fifo/U101/Y (BUFX2)                  0.3010     1.8016 r
+  w_fifo/U69/Y (INVX2)                   0.9080     2.7096 f
+  w_fifo/U38/Y (OAI22X1)                 0.3514     3.0610 r
+  w_fifo/out_data[0] (fifo2_WIDTH36)     0.0000     3.0610 r
+  U313/Y (NAND2X1)                       0.7485     3.8096 f
+  U293/Y (OAI21X1)                       0.2978     4.1074 r
+  regs_reg[0][1]/D (DFFSR)               0.0000     4.1074 r
+  data arrival time                                 4.1074
+
+  clock aclk (rise edge)                10.0000    10.0000
+  clock network delay (ideal)            0.0000    10.0000
+  clock uncertainty                     -0.2000     9.8000
+  regs_reg[0][1]/CLK (DFFSR)             0.0000     9.8000 r
+  library setup time                    -0.2382     9.5618
+  data required time                                9.5618
+  -----------------------------------------------------------
+  data required time                                9.5618
+  data arrival time                                -4.1074
+  -----------------------------------------------------------
+  slack (MET)                                       5.4544
+
+
+  Startpoint: w_fifo/head_reg
+              (rising edge-triggered flip-flop clocked by aclk)
+  Endpoint: regs_reg[0][0]
+            (rising edge-triggered flip-flop clocked by aclk)
+  Path Group: aclk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock aclk (rise edge)                 0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  w_fifo/head_reg/CLK (DFFSR)            0.0000     0.0000 r
+  w_fifo/head_reg/Q (DFFSR)              1.2830     1.2830 f
+  w_fifo/U112/Y (INVX2)                  0.2177     1.5006 r
+  w_fifo/U101/Y (BUFX2)                  0.3010     1.8016 r
+  w_fifo/U69/Y (INVX2)                   0.9080     2.7096 f
+  w_fifo/U38/Y (OAI22X1)                 0.3514     3.0610 r
+  w_fifo/out_data[0] (fifo2_WIDTH36)     0.0000     3.0610 r
+  U313/Y (NAND2X1)                       0.7485     3.8096 f
+  U290/Y (OAI21X1)                       0.2978     4.1074 r
+  regs_reg[0][0]/D (DFFSR)               0.0000     4.1074 r
+  data arrival time                                 4.1074
+
+  clock aclk (rise edge)                10.0000    10.0000
+  clock network delay (ideal)            0.0000    10.0000
+  clock uncertainty                     -0.2000     9.8000
+  regs_reg[0][0]/CLK (DFFSR)             0.0000     9.8000 r
+  library setup time                    -0.2382     9.5618
+  data required time                                9.5618
+  -----------------------------------------------------------
+  data required time                                9.5618
+  data arrival time                                -4.1074
+  -----------------------------------------------------------
+  slack (MET)                                       5.4544
+
+
+1

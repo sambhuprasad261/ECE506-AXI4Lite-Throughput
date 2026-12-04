@@ -1,0 +1,32 @@
+ 
+****************************************
+check_design summary:
+Version:     Q-2019.12-SP3
+Date:        Fri Dec  4 00:39:50 2026
+****************************************
+
+                   Name                                            Total
+--------------------------------------------------------------------------------
+Inputs/Outputs                                                      6
+    Unconnected ports (LINT-28)                                     6
+
+Cells                                                               7
+    Cells do not drive (LINT-1)                                     6
+    Connected to power or ground (LINT-32)                          1
+--------------------------------------------------------------------------------
+
+Warning: In design 'fifo2_WIDTH8', cell 'C166' does not drive any nets. (LINT-1)
+Warning: In design 'fifo2_WIDTH8', cell 'C167' does not drive any nets. (LINT-1)
+Warning: In design 'fifo2_WIDTH36', cell 'C418' does not drive any nets. (LINT-1)
+Warning: In design 'fifo2_WIDTH36', cell 'C419' does not drive any nets. (LINT-1)
+Warning: In design 'fifo2_WIDTH2', cell 'C112' does not drive any nets. (LINT-1)
+Warning: In design 'fifo2_WIDTH2', cell 'C113' does not drive any nets. (LINT-1)
+Warning: In design 'axi_lite_buffered', port 'awprot[2]' is not connected to any nets. (LINT-28)
+Warning: In design 'axi_lite_buffered', port 'awprot[1]' is not connected to any nets. (LINT-28)
+Warning: In design 'axi_lite_buffered', port 'awprot[0]' is not connected to any nets. (LINT-28)
+Warning: In design 'axi_lite_buffered', port 'arprot[2]' is not connected to any nets. (LINT-28)
+Warning: In design 'axi_lite_buffered', port 'arprot[1]' is not connected to any nets. (LINT-28)
+Warning: In design 'axi_lite_buffered', port 'arprot[0]' is not connected to any nets. (LINT-28)
+Warning: In design 'axi_lite_buffered', a pin on submodule 'b_fifo' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'in_data[0]' is connected to logic 0. 
+1

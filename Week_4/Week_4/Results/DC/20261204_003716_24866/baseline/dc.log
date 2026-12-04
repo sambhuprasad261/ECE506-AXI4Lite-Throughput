@@ -1,0 +1,310 @@
+
+                           Design Compiler Graphical 
+                                 DC Ultra (TM)
+                                  DFTMAX (TM)
+                              Power Compiler (TM)
+                                 DesignWare (R)
+                                 DC Expert (TM)
+                               Design Vision (TM)
+                               HDL Compiler (TM)
+                               VHDL Compiler (TM)
+                                  DFT Compiler
+                               Design Compiler(R)
+
+               Version Q-2019.12-SP3 for linux64 - Apr 21, 2020 
+
+                    Copyright (c) 1988 - 2020 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+            or distribution of this software is strictly prohibited.
+Initializing...
+Initializing gui preferences from file  /u/sambhup/.synopsys_dv_prefs.tcl
+# ECE 506 AXI4-Lite area and timing comparison.
+# Run through Scripts/run_dc.sh from the Week_4 package.
+# Set DC_VARIANT, DC_TARGET_DB, DC_CLOCK_PERIOD, DC_OUTPUT_LOAD, DC_RUN_TAG.
+# Timing and load values use the target library's time and capacitance units.
+proc required_env {name} {
+    if {![info exists ::env($name)] || [string trim $::env($name)] eq ""} {
+        error "Set $name before starting Design Compiler."
+    }
+    return $::env($name)
+}
+proc positive_value {name} {
+    set value [required_env $name]
+    if {![regexp {^[0-9]+([.][0-9]+)?$} $value] ||
+        [scan $value %f number] != 1 || $number <= 0.0} {
+        error "$name must be a positive decimal value."
+    }
+    return $number
+}
+proc run_synthesis {} {
+    set variant [required_env DC_VARIANT]
+    if {$variant ni {baseline buffered}} {
+        error "Set DC_VARIANT to baseline or buffered."
+    }
+
+    set target_db [file normalize [required_env DC_TARGET_DB]]
+    if {[file extension $target_db] ne ".db" ||
+        ![file isfile $target_db] || ![file readable $target_db]} {
+        error "DC_TARGET_DB must name a readable standard-cell .db file."
+    }
+
+    set period [positive_value DC_CLOCK_PERIOD]
+    set output_load [positive_value DC_OUTPUT_LOAD]
+    set run_tag [required_env DC_RUN_TAG]
+    if {![regexp {^[A-Za-z0-9][A-Za-z0-9_.-]*$} $run_tag]} {
+        error "DC_RUN_TAG must start with a letter or number and contain only letters, numbers, dots, underscores or hyphens."
+    }
+
+    set root [required_env WEEK4_ROOT]
+    set rtl_dir [file join $root RTL]
+    set top axi_lite_${variant}
+    set rtl_files [list [file join $rtl_dir "${top}.sv"]]
+    if {$variant eq "buffered"} {
+        set rtl_files [linsert $rtl_files 0 [file join $rtl_dir fifo2.sv]]
+    }
+    foreach source_file $rtl_files {
+        if {![file isfile $source_file]} {
+            error "Missing RTL file $source_file. Keep the original Week_4 folder structure."
+        }
+    }
+
+    set out_dir [file join $root Results DC $run_tag $variant]
+    set work_dir [file join $out_dir WORK]
+    if {[file exists $work_dir]} {
+        error "A synthesis run already exists at $out_dir. Choose a fresh DC_RUN_TAG."
+    }
+    file mkdir $work_dir
+
+    set_app_var target_library [list $target_db]
+    set_app_var link_library [list * $target_db]
+    define_design_lib WORK -path $work_dir
+
+    if {![analyze -format sverilog -library WORK $rtl_files]} {
+        error "SystemVerilog analysis failed for $top."
+    }
+    elaborate $top -library WORK
+    if {[sizeof_collection [get_designs -quiet $top]] != 1} {
+        error "SystemVerilog elaboration failed for $top."
+    }
+    current_design $top
+    if {![link]} {
+        error "Link failed for $top."
+    }
+    redirect -file [file join $out_dir check_design.rpt] {
+        set design_ok [check_design]
+    }
+    if {!$design_ok} {
+        error "Design checking failed. See [file join $out_dir check_design.rpt]."
+    }
+
+    # Fixed comparison assumptions. Use the same settings for both variants.
+    set io_budget [expr {0.10 * $period}]
+    set input_slew [expr {0.01 * $period}]
+    set setup_uncertainty [expr {0.02 * $period}]
+    set clock_port [get_ports aclk]
+    set reset_port [get_ports aresetn]
+    set data_inputs [remove_from_collection [all_inputs] [get_ports {aclk aresetn}]]
+    set data_outputs [all_outputs]
+
+    create_clock -name aclk -period $period $clock_port
+    set bus_clock [get_clocks aclk]
+    set_clock_uncertainty -setup $setup_uncertainty $bus_clock
+    set_input_transition $input_slew $data_inputs
+    set_input_delay -clock $bus_clock -max $io_budget $data_inputs
+    set_input_delay -clock $bus_clock -min 0 $data_inputs
+    set_output_delay -clock $bus_clock -max $io_budget $data_outputs
+    set_output_delay -clock $bus_clock -min 0 $data_outputs
+    set_load $output_load $data_outputs
+    # Datapath timing comparison. Reset release timing is out of scope.
+    set_false_path -from $reset_port
+
+    if {![compile]} {
+        error "Technology mapping failed for $top. Review the DC session log."
+    }
+
+    redirect -file [file join $out_dir setup.rpt] {
+        puts "DUT: $top"
+        puts "Target DB: $target_db"
+        puts "Compile command: compile"
+        puts "Clock period: $period"
+        puts "Maximum input/output delays: $io_budget"
+        puts "Minimum input/output delays: 0"
+        puts "Input transition: $input_slew"
+        puts "Setup uncertainty: $setup_uncertainty"
+        puts "Output load: $output_load"
+        puts "Timing and load values use target library units."
+        puts "Reset input is excluded from normal-operation timing."
+        list_libs
+        report_design
+        report_clock
+    }
+    redirect -file [file join $out_dir check_timing.rpt] {check_timing}
+    redirect -file [file join $out_dir area.rpt] {report_area -hierarchy}
+    redirect -file [file join $out_dir timing_setup.rpt] {
+        report_timing -delay_type max -max_paths 10 -significant_digits 4
+    }
+    redirect -file [file join $out_dir qor.rpt] {report_qor}
+
+    change_names -rules verilog -hierarchy
+    write_file -format verilog -hierarchy -output [file join $out_dir "${top}_mapped.v"]
+    write_sdc [file join $out_dir "${top}_mapped.sdc"]
+    foreach expected_file [list setup.rpt check_timing.rpt area.rpt timing_setup.rpt                                qor.rpt "${top}_mapped.v" "${top}_mapped.sdc"] {
+        set expected_path [file join $out_dir $expected_file]
+        if {![file isfile $expected_path] || [file size $expected_path] == 0} {
+            error "Output missing or empty: $expected_path"
+        }
+    }
+
+    puts "WEEK4_DC_COMPLETE $variant $out_dir"
+}
+if {[catch {run_synthesis} message]} {
+    puts stderr "WEEK4_DC_ERROR $message"
+    exit 1
+}
+Running PRESTO HDLC
+Compiling source file /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv
+Presto compilation completed successfully.
+Loading db file '/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/osu05_stdcells.db'
+Loading db file '/pkgs/synopsys/2020/design_compiler/syn/Q-2019.12-SP3/libraries/syn/gtech.db'
+Loading db file '/pkgs/synopsys/2020/design_compiler/syn/Q-2019.12-SP3/libraries/syn/standard.sldb'
+  Loading link library 'osu05_stdcells'
+  Loading link library 'gtech'
+Running PRESTO HDLC
+
+Inferred memory devices in process
+	in routine axi_lite_baseline line 44 in file
+		'/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/RTL/axi_lite_baseline.sv'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|      regs_reg       | Flip-flop |  128  |  Y  | N  | Y  | N  | N  | N  | N  |
+|   aw_pending_reg    | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+|    w_pending_reg    | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+|   saved_addr_reg    | Flip-flop |   8   |  Y  | N  | Y  | N  | N  | N  | N  |
+|   saved_data_reg    | Flip-flop |  32   |  Y  | N  | Y  | N  | N  | N  | N  |
+|   saved_strb_reg    | Flip-flop |   4   |  Y  | N  | Y  | N  | N  | N  | N  |
+|     bvalid_reg      | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+|      bresp_reg      | Flip-flop |   2   |  Y  | N  | Y  | N  | N  | N  | N  |
+|     rvalid_reg      | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+|      rresp_reg      | Flip-flop |   2   |  Y  | N  | Y  | N  | N  | N  | N  |
+|      rdata_reg      | Flip-flop |  32   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+Statistics for MUX_OPs
+==========================================================
+|   block name/line    | Inputs | Outputs | # sel inputs |
+==========================================================
+| axi_lite_baseline/86 |   4    |   32    |      2       |
+==========================================================
+Presto compilation completed successfully. (axi_lite_baseline)
+Elaborated 1 design.
+Current design is now 'axi_lite_baseline'.
+Current design is 'axi_lite_baseline'.
+
+  Linking design 'axi_lite_baseline'
+  Using the following designs and libraries:
+  --------------------------------------------------------------------------
+  axi_lite_baseline           /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Results/DC/20261204_003716_24866/baseline/axi_lite_baseline.db
+  osu05_stdcells (library)    /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/osu05_stdcells.db
+
+Information: Evaluating DesignWare library utilization. (UISN-27)
+
+============================================================================
+| DesignWare Building Block Library  |         Version         | Available |
+============================================================================
+| Basic DW Building Blocks           | Q-2019.12-DWBB_201912.3 |     *     |
+| Licensed DW Building Blocks        |                         |           |
+============================================================================
+
+
+Information: There are 6 potential problems in your design. Please run 'check_design' for more information. (LINT-99)
+
+
+
+  Beginning Pass 1 Mapping
+  ------------------------
+  Processing 'axi_lite_baseline'
+Information: The register 'bresp_reg[0]' is a constant and will be removed. (OPT-1206)
+Information: The register 'rresp_reg[0]' is a constant and will be removed. (OPT-1206)
+
+  Updating timing information
+Information: Updating design information... (UID-85)
+
+  Beginning Implementation Selection
+  ----------------------------------
+
+  Beginning Mapping Optimizations  (Medium effort)
+  -------------------------------
+
+                                  TOTAL                                      
+   ELAPSED            WORST NEG   SETUP    DESIGN                            
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT         
+  --------- --------- --------- --------- --------- -------------------------
+    0:00:05  495009.0      0.00       0.0       0.0                          
+    0:00:05  495009.0      0.00       0.0       0.0                          
+    0:00:05  495009.0      0.00       0.0       0.0                          
+    0:00:05  495009.0      0.00       0.0       0.0                          
+    0:00:05  495009.0      0.00       0.0       0.0                          
+    0:00:05  481257.0      0.00       0.0       0.0                          
+    0:00:05  481257.0      0.00       0.0       0.0                          
+    0:00:05  481257.0      0.00       0.0       0.0                          
+    0:00:05  481257.0      0.00       0.0       0.0                          
+    0:00:05  481257.0      0.00       0.0       0.0                          
+    0:00:05  481257.0      0.00       0.0       0.0                          
+    0:00:05  481257.0      0.00       0.0       0.0                          
+    0:00:05  481257.0      0.00       0.0       0.0                          
+
+
+
+  Beginning Delay Optimization Phase
+  ----------------------------------
+
+                                  TOTAL                                      
+   ELAPSED            WORST NEG   SETUP    DESIGN                            
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT         
+  --------- --------- --------- --------- --------- -------------------------
+    0:00:05  481257.0      0.00       0.0       0.0                          
+    0:00:05  481257.0      0.00       0.0       0.0                          
+    0:00:05  481257.0      0.00       0.0       0.0                          
+
+
+  Beginning Area-Recovery Phase  (cleanup)
+  -----------------------------
+
+                                  TOTAL                                      
+   ELAPSED            WORST NEG   SETUP    DESIGN                            
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT         
+  --------- --------- --------- --------- --------- -------------------------
+    0:00:05  481257.0      0.00       0.0       0.0                          
+    0:00:05  481257.0      0.00       0.0       0.0                          
+    0:00:05  475641.0      0.00       0.0       0.0                          
+    0:00:05  475569.0      0.00       0.0       0.0                          
+    0:00:05  475569.0      0.00       0.0       0.0                          
+    0:00:05  475569.0      0.00       0.0       0.0                          
+    0:00:05  475569.0      0.00       0.0       0.0                          
+    0:00:05  475569.0      0.00       0.0       0.0                          
+    0:00:05  475569.0      0.00       0.0       0.0                          
+    0:00:05  475569.0      0.00       0.0       0.0                          
+    0:00:05  475569.0      0.00       0.0       0.0                          
+    0:00:05  475569.0      0.00       0.0       0.0                          
+    0:00:05  475569.0      0.00       0.0       0.0                          
+Loading db file '/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/osu05_stdcells.db'
+
+
+Note: Symbol # after min delay cost means estimated hold TNS across all active scenarios 
+
+
+  Optimization Complete
+  ---------------------
+Writing verilog file '/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Results/DC/20261204_003716_24866/baseline/axi_lite_baseline_mapped.v'.
+Warning: Verilog 'assign' or 'tran' statements are written out. (VO-4)
+WEEK4_DC_COMPLETE baseline /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/Results/DC/20261204_003716_24866/baseline
+exit 0
+
+Memory usage for this session 75 Mbytes.
+Memory usage for this session including child processes 75 Mbytes.
+CPU usage for this session 3 seconds ( 0.00 hours ).
+Elapsed time for this session 6 seconds ( 0.00 hours ).
+
+Thank you...

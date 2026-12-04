@@ -1,0 +1,43 @@
+ 
+****************************************
+Report : area
+Design : axi_lite_baseline
+Version: Q-2019.12-SP3
+Date   : Fri Dec  4 00:37:22 2026
+****************************************
+
+Library(s) Used:
+
+    osu05_stdcells (File: /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/osu05_stdcells.db)
+
+Number of ports:                          106
+Number of nets:                          1112
+Number of cells:                         1053
+Number of combinational cells:            631
+Number of sequential cells:               210
+Number of macros/black boxes:               0
+Number of buf/inv:                        111
+Number of references:                      12
+
+Combinational area:             142929.000000
+Buf/Inv area:                    16344.000000
+Noncombinational area:          332640.000000
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                475569.000000
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area              Local cell area
+                                  --------------------  -------------------------------- 
+Hierarchical cell                 Absolute     Percent  Combi-       Noncombi-    Black-
+                                  Total        Total    national     national     boxes   Design
+--------------------------------  -----------  -------  -----------  -----------  ------  ---------
+axi_lite_baseline                 475569.0000    100.0  142929.0000  332640.0000  0.0000  axi_lite_baseline
+--------------------------------  -----------  -------  -----------  -----------  ------  ---------
+Total                                                   142929.0000  332640.0000  0.0000
+
+1

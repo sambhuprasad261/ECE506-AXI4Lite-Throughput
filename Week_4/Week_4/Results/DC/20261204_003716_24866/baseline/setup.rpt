@@ -1,0 +1,104 @@
+DUT: axi_lite_baseline
+Target DB: /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/osu05_stdcells.db
+Compile command: compile
+Clock period: 10.0
+Maximum input/output delays: 1.0
+Minimum input/output delays: 0
+Input transition: 0.1
+Setup uncertainty: 0.2
+Output load: 0.01
+Timing and load values use target library units.
+Reset input is excluded from normal-operation timing.
+Logical Libraries:
+-------------------------------------------------------------------------
+Library		File			Path
+-------		----			----
+  osu05_stdcells osu05_stdcells.db	/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4
+  gtech		gtech.db		/pkgs/synopsys/2020/design_compiler/syn/Q-2019.12-SP3/libraries/syn
+  standard.sldb	standard.sldb		/pkgs/synopsys/2020/design_compiler/syn/Q-2019.12-SP3/libraries/syn
+Information: Updating design information... (UID-85)
+ 
+****************************************
+Report : design
+Design : axi_lite_baseline
+Version: Q-2019.12-SP3
+Date   : Fri Dec  4 00:37:22 2026
+****************************************
+
+Design allows ideal nets on clock nets.
+
+Library(s) Used:
+
+    osu05_stdcells (File: /u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/osu05_stdcells.db)
+
+Local Link Library:
+
+    {/u/sambhup/Documents/ECE506-AXI4Lite-Throughput/Week_4/osu05_stdcells.db}
+
+Flip-Flop Types:
+
+    No flip-flop types specified.
+
+Latch Types:
+
+    No latch types specified.
+
+Operating Conditions:
+
+
+    Operating Condition Name : typical
+    Library : osu05_stdcells
+    Process :   1.00
+    Temperature :  25.00
+    Voltage :   5.00
+
+Wire Loading Model:
+
+    No wire loading specified.
+
+
+Wire Loading Model Mode: top.
+
+Timing Ranges:
+
+    No timing ranges specified.
+
+Pin Input Delays:
+
+    None specified.
+
+Pin Output Delays:
+
+    None specified.
+
+Disabled Timing Arcs:
+
+    No arcs disabled.
+
+Required Licenses:
+
+    None Required
+
+Design Parameters:
+
+    None specified.
+ 
+****************************************
+Report : clocks
+Design : axi_lite_baseline
+Version: Q-2019.12-SP3
+Date   : Fri Dec  4 00:37:22 2026
+****************************************
+
+Attributes:
+    d - dont_touch_network
+    f - fix_hold
+    p - propagated_clock
+    G - generated_clock
+    g - lib_generated_clock
+
+Clock          Period   Waveform            Attrs     Sources
+--------------------------------------------------------------------------------
+aclk            10.00   {0 5}                         {aclk}
+--------------------------------------------------------------------------------
+1
