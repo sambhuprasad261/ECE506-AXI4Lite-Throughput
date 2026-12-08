@@ -1,0 +1,15 @@
+# Run-specific folders. Retain the empty result destinations.
+**/Results/*/*
+!**/Results/*/.gitkeep
+
+# Default local tool state if a GUI is opened from the source tree.
+**/work/
+**/modelsim.ini
+**/transcript
+**/*.wlf
+**/*.ucdb
+**/*.vcd
+**/command.log
+**/jgproject/
+**/vcst_rtdb/
+**/verdiLog/
